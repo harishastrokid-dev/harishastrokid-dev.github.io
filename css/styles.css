@@ -2626,6 +2626,48 @@ kbd {
 }
 
 /* ==========================================================================
+   SETTINGS ROWS
+   ========================================================================== */
+.settings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+}
+
+.setting-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.setting-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.setting-desc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.account-setting-row {
+  margin-bottom: 14px;
+  padding: 10px 14px;
+}
+
+/* ==========================================================================
    RESPONSIVE BREAKPOINTS
    ========================================================================== */
 @media (max-width: 960px) {
@@ -2651,6 +2693,7 @@ kbd {
     text-align: center;
   }
   .save-score-bar, .account-rename-row { flex-direction: column; }
+  .setting-row { flex-wrap: wrap; }
   .two-col-fields { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
   .hud-stats { width: 100%; justify-content: space-between; }

@@ -39,7 +39,7 @@
         <a href="#categories" class="nav-link" data-nav="categories">Categories</a>
         <a href="#create" class="nav-link" data-nav="create">Create Quiz</a>
         <a href="#leaderboard" class="nav-link" data-nav="leaderboard">Leaderboard</a>
-        <a href="#about" class="nav-link" data-nav="about">Rules &amp; FAQ</a>
+        <a href="#about" class="nav-link" data-nav="about">Settings</a>
       </nav>
 
       <div class="header-actions">
@@ -99,7 +99,7 @@
       <a href="#categories" class="mobile-nav-link" data-nav="categories">Categories</a>
       <a href="#create" class="mobile-nav-link" data-nav="create">Create Quiz</a>
       <a href="#leaderboard" class="mobile-nav-link" data-nav="leaderboard">Leaderboard &amp; Stats</a>
-      <a href="#about" class="mobile-nav-link" data-nav="about">Rules &amp; FAQ</a>
+      <a href="#about" class="mobile-nav-link" data-nav="about">Settings</a>
       <button type="button" id="mobile-auth-btn" class="btn btn-outline btn-sm mobile-auth-btn">Sign In / Account</button>
     </div>
   </header>
@@ -746,8 +746,46 @@
       <div class="container narrow-container">
         <div class="page-intro">
           <span class="eyebrow">Guide &amp; Settings</span>
-          <h1 id="about-page-title" class="page-title">Rules, Scoring &amp; FAQ</h1>
-          <p class="page-subtitle">Everything you need to know about how TriviaPulse calculates points, tracks streaks, and stores your data.</p>
+          <h1 id="about-page-title" class="page-title">Settings, Rules &amp; FAQ</h1>
+          <p class="page-subtitle">Customize your theme and audio preferences, learn the scoring rules, or manage your local data.</p>
+        </div>
+
+        <div class="panel-card">
+          <h2 class="section-title studio-heading">Appearance &amp; Preferences</h2>
+          <div class="settings-list">
+            <div class="setting-row">
+              <div class="setting-info">
+                <div class="setting-title">Appearance</div>
+                <div class="setting-desc">Switch between Light Mode and Dark Mode across the entire site.</div>
+              </div>
+              <button type="button" id="settings-theme-switch" class="switch-btn" role="switch" aria-checked="false" aria-label="Toggle Dark Mode">
+                <span class="switch-track"><span class="switch-thumb"></span></span>
+                <span id="settings-theme-label" class="switch-text">Light Mode</span>
+              </button>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <div class="setting-title">Sound Effects</div>
+                <div class="setting-desc">Play subtle chimes for answers, streaks, countdown ticks, and badges.</div>
+              </div>
+              <button type="button" id="settings-sound-switch" class="switch-btn active" role="switch" aria-checked="true" aria-label="Toggle Sound Effects">
+                <span class="switch-track"><span class="switch-thumb"></span></span>
+                <span id="settings-sound-label" class="switch-text">On</span>
+              </button>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <div class="setting-title">20s Question Timer</div>
+                <div class="setting-desc">Enable countdown timers and speed bonuses during quiz runs.</div>
+              </div>
+              <button type="button" id="settings-timer-switch" class="switch-btn active" role="switch" aria-checked="true" aria-label="Toggle 20-Second Timer">
+                <span class="switch-track"><span class="switch-thumb"></span></span>
+                <span id="settings-timer-label" class="switch-text">On</span>
+              </button>
+            </div>
+          </div>
         </div>
 
         <div class="panel-card">
@@ -837,7 +875,7 @@
           <li><a href="#categories" data-nav="categories">Categories</a></li>
           <li><a href="#create" data-nav="create">Create Quiz</a></li>
           <li><a href="#leaderboard" data-nav="leaderboard">Leaderboard</a></li>
-          <li><a href="#about" data-nav="about">Rules &amp; FAQ</a></li>
+          <li><a href="#about" data-nav="about">Settings</a></li>
         </ul>
       </div>
 
@@ -991,6 +1029,16 @@
           <input type="text" id="account-name-input" class="text-input" placeholder="Update display name" maxlength="40" required />
           <button type="submit" id="account-rename-btn" class="btn btn-secondary btn-sm">Update Name</button>
         </form>
+
+        <div class="setting-row account-setting-row">
+          <div class="setting-info">
+            <div class="setting-title">Dark Mode</div>
+          </div>
+          <button type="button" id="account-theme-switch" class="switch-btn" role="switch" aria-checked="false" aria-label="Toggle Dark Mode">
+            <span class="switch-track"><span class="switch-thumb"></span></span>
+            <span id="account-theme-label" class="switch-text">Light</span>
+          </button>
+        </div>
 
         <div class="account-actions">
           <button type="button" id="account-goto-stats-btn" class="btn btn-outline btn-block">View My Stats &amp; Badges</button>

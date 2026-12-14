@@ -237,6 +237,16 @@
     accountRenameBtn: $('account-rename-btn'),
     accountGotoStatsBtn: $('account-goto-stats-btn'),
     accountSignoutBtn: $('account-signout-btn'),
+
+    // Settings Switches
+    settingsThemeSwitch: $('settings-theme-switch'),
+    settingsThemeLabel: $('settings-theme-label'),
+    settingsSoundSwitch: $('settings-sound-switch'),
+    settingsSoundLabel: $('settings-sound-label'),
+    settingsTimerSwitch: $('settings-timer-switch'),
+    settingsTimerLabel: $('settings-timer-label'),
+    accountThemeSwitch: $('account-theme-switch'),
+    accountThemeLabel: $('account-theme-label'),
   };
 
   // ======================== APP STATE ========================
@@ -354,24 +364,52 @@
     });
   }
 
-  // ======================== THEME & SOUND ========================
+  // ======================== THEME, SOUND & PREFS ========================
   function applyTheme(theme) {
-    state.theme = theme;
-    document.documentElement.setAttribute('data-theme', theme);
-    const isDark = theme === 'dark';
+    state.theme = theme === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', state.theme);
+    const isDark = state.theme === 'dark';
+
     els.themeSunIcon.classList.toggle('hidden', !isDark);
     els.themeMoonIcon.classList.toggle('hidden', isDark);
     els.themeToggleBtn.setAttribute('aria-pressed', String(isDark));
-    Storage.savePrefs({ theme });
+
+    els.settingsThemeSwitch.classList.toggle('active', isDark);
+    els.settingsThemeSwitch.setAttribute('aria-checked', String(isDark));
+    els.settingsThemeLabel.textContent = isDark ? 'Dark Mode' : 'Light Mode';
+
+    els.accountThemeSwitch.classList.toggle('active', isDark);
+    els.accountThemeSwitch.setAttribute('aria-checked', String(isDark));
+    els.accountThemeLabel.textContent = isDark ? 'Dark' : 'Light';
+
+    Storage.savePrefs({ theme: state.theme });
   }
 
   function applySound(enabled) {
-    state.soundEnabled = enabled;
-    Sound.setEnabled(enabled);
-    els.soundOnIcon.classList.toggle('hidden', !enabled);
-    els.soundOffIcon.classList.toggle('hidden', enabled);
-    els.soundToggleBtn.setAttribute('aria-pressed', String(enabled));
-    Storage.savePrefs({ soundEnabled: enabled });
+    state.soundEnabled = Boolean(enabled);
+    Sound.setEnabled(state.soundEnabled);
+    els.soundOnIcon.classList.toggle('hidden', !state.soundEnabled);
+    els.soundOffIcon.classList.toggle('hidden', state.soundEnabled);
+    els.soundToggleBtn.setAttribute('aria-pressed', String(state.soundEnabled));
+
+    els.settingsSoundSwitch.classList.toggle('active', state.soundEnabled);
+    els.settingsSoundSwitch.setAttribute('aria-checked', String(state.soundEnabled));
+    els.settingsSoundLabel.textContent = state.soundEnabled ? 'On' : 'Off';
+
+    Storage.savePrefs({ soundEnabled: state.soundEnabled });
+  }
+
+  function applyTimerPref(enabled) {
+    state.timerEnabled = Boolean(enabled);
+    els.timerToggleBtn.classList.toggle('active', state.timerEnabled);
+    els.timerToggleBtn.setAttribute('aria-checked', String(state.timerEnabled));
+    els.timerToggleLabel.textContent = state.timerEnabled ? 'On (Speed Bonus)' : 'Off (Untimed)';
+
+    els.settingsTimerSwitch.classList.toggle('active', state.timerEnabled);
+    els.settingsTimerSwitch.setAttribute('aria-checked', String(state.timerEnabled));
+    els.settingsTimerLabel.textContent = state.timerEnabled ? 'On' : 'Off';
+
+    Storage.savePrefs({ timerEnabled: state.timerEnabled });
   }
 
   // ======================== AUTH & CLOUD SYNC ========================
@@ -541,8 +579,13 @@
     return true;
   }
 
+  function resolvePageTarget(pageName) {
+    if (pageName === 'settings') return 'about';
+    return VALID_PAGES.includes(pageName) ? pageName : 'home';
+  }
+
   function navigateTo(pageName, { skipConfirm = false, arenaSubView = null } = {}) {
-    const target = VALID_PAGES.includes(pageName) ? pageName : 'home';
+    const target = resolvePageTarget(pageName);
     if (!skipConfirm && target !== state.activePage && !canLeaveActiveQuiz()) {
       return false;
     }
@@ -794,9 +837,7 @@
       });
     }
 
-    els.timerToggleBtn.classList.toggle('active', state.timerEnabled);
-    els.timerToggleBtn.setAttribute('aria-checked', String(state.timerEnabled));
-    els.timerToggleLabel.textContent = state.timerEnabled ? 'On (Speed Bonus)' : 'Off (Untimed)';
+    applyTimerPref(state.timerEnabled);
 
     if (!isDaily) {
       renderArenaCategoryGrid();
@@ -1863,7 +1904,8 @@
 
     // Hashchange support (browser back/forward)
     window.addEventListener('hashchange', () => {
-      const hashPage = window.location.hash.replace('#', '') || 'home';
+      const rawHash = window.location.hash.replace('#', '') || 'home';
+      const hashPage = resolvePageTarget(rawHash);
       if (hashPage !== state.activePage) {
         navigateTo(hashPage, { skipConfirm: true });
       }
@@ -1876,8 +1918,18 @@
       els.mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
     });
 
-    // Theme & Sound
+    // Theme, Sound & Settings Switches
     els.themeToggleBtn.addEventListener('click', () => {
+      Sound.playClick();
+      applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+    });
+
+    els.settingsThemeSwitch.addEventListener('click', () => {
+      Sound.playClick();
+      applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+    });
+
+    els.accountThemeSwitch.addEventListener('click', () => {
       Sound.playClick();
       applyTheme(state.theme === 'dark' ? 'light' : 'dark');
     });
@@ -1885,6 +1937,19 @@
     els.soundToggleBtn.addEventListener('click', () => {
       applySound(!state.soundEnabled);
       if (state.soundEnabled) Sound.playClick();
+    });
+
+    els.settingsSoundSwitch.addEventListener('click', () => {
+      applySound(!state.soundEnabled);
+      if (state.soundEnabled) Sound.playClick();
+    });
+
+    els.settingsTimerSwitch.addEventListener('click', () => {
+      Sound.playClick();
+      applyTimerPref(!state.timerEnabled);
+      if (state.activePage === 'play' && state.arenaSubView === 'setup') {
+        syncArenaSetupControls();
+      }
     });
 
     // Quick Play CTA buttons
@@ -1936,8 +2001,7 @@
 
     els.timerToggleBtn.addEventListener('click', () => {
       Sound.playClick();
-      state.timerEnabled = !state.timerEnabled;
-      Storage.savePrefs({ timerEnabled: state.timerEnabled });
+      applyTimerPref(!state.timerEnabled);
       syncArenaSetupControls();
     });
 
@@ -2199,6 +2263,7 @@
   function init() {
     applyTheme(state.theme);
     applySound(state.soundEnabled);
+    applyTimerPref(state.timerEnabled);
     bindEvents();
 
     if (window.QuizAuth) {
@@ -2208,7 +2273,7 @@
     }
 
     const initialHash = window.location.hash.replace('#', '');
-    navigateTo(VALID_PAGES.includes(initialHash) ? initialHash : 'home', { skipConfirm: true });
+    navigateTo(resolvePageTarget(initialHash), { skipConfirm: true });
   }
 
   init();
