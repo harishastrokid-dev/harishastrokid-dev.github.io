@@ -1,0 +1,151 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Collection: users
+    // Document ID: {userId} (matches Firebase Auth UID)
+    // Fields:
+    //   - displayName: string (optional, size <= 40) - user display name
+    //   - stats: map (optional, keys <= 30) - lifetime quiz statistics & achievements
+    //   - customQuizzes: list (optional, size <= 50) - user-created custom quiz packs
+    //   - updatedAt: string (optional, size <= 64) - ISO 8601 timestamp of last sync
+    //
+    // Collection: leaderboard
+    // Document ID: {entryId} (auto-generated)
+    // Fields:
+    //   - uid: string (required, immutable, == request.auth.uid) - creator's Auth UID
+    //   - name: string (required, size 1..30) - player nickname shown on leaderboard
+    //   - mode: string (required, in ['survival', 'classic', 'daily']) - quiz mode
+    //   - score: int (required, 0..500000) - final run score
+    //   - correct: int (required, >= 0) - number of correct answers
+    //   - total: int (required, >= 0) - total questions answered
+    //   - accuracy: int (required, 0..100) - accuracy percentage
+    //   - streak: int (required, >= 0) - best streak achieved in the run
+    //   - category: string (required, size 1..100) - category ID
+    //   - categoryLabel: string (optional, size <= 100) - human-readable category label
+    //   - difficulty: string (required, size 1..32) - difficulty filter
+    //   - date: string (required, size 1..64) - ISO 8601 date string
+    //
+    // ===============================================================
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the request is from an authenticated user
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if the authenticated user owns the user-scoped document
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Check if the authenticated user owns the document via its uid field
+    function isDocOwner() {
+      return isAuthenticated() &&
+             'uid' in resource.data &&
+             resource.data.uid is string &&
+             request.auth.uid == resource.data.uid;
+    }
+
+    // Verify uid field on create matches the authenticated user
+    function uidUnchanged() {
+      return !('uid' in request.resource.data) ||
+             request.resource.data.uid == request.auth.uid;
+    }
+
+    // Ensure uid field is not modified on update
+    function uidNotModified() {
+      return !('uid' in request.resource.data) ||
+             request.resource.data.uid == resource.data.uid;
+    }
+
+    // Validate required fields exist
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    // Validate that the document contains only allowed fields
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // Validate optional string field length if present
+    function isValidOptionalString(field, minLen, maxLen) {
+      return !(field in request.resource.data) ||
+             (request.resource.data[field] is string &&
+              request.resource.data[field].size() >= minLen &&
+              request.resource.data[field].size() <= maxLen);
+    }
+
+    // ===============================================================
+    // Domain Validators
+    // ===============================================================
+
+    // Validate user profile & cloud sync document on create and update
+    function isValidUser(data) {
+      return hasOnlyAllowedFields(['displayName', 'stats', 'customQuizzes', 'updatedAt']) &&
+             isValidOptionalString('displayName', 0, 40) &&
+             (!('stats' in data) || (data.stats is map && data.stats.keys().size() <= 30)) &&
+             (!('customQuizzes' in data) || (data.customQuizzes is list && data.customQuizzes.size() <= 50)) &&
+             isValidOptionalString('updatedAt', 0, 64);
+    }
+
+    // Validate global leaderboard entry on create
+    function isValidLeaderboardEntry(data) {
+      return hasRequiredFields([
+               'uid', 'name', 'mode', 'score', 'correct',
+               'total', 'accuracy', 'streak', 'category', 'difficulty', 'date'
+             ]) &&
+             hasOnlyAllowedFields([
+               'uid', 'name', 'mode', 'score', 'correct',
+               'total', 'accuracy', 'streak', 'category', 'categoryLabel', 'difficulty', 'date'
+             ]) &&
+             data.uid is string && data.uid == request.auth.uid &&
+             data.name is string && data.name.size() >= 1 && data.name.size() <= 30 &&
+             data.mode in ['survival', 'classic', 'daily'] &&
+             data.score is int && data.score >= 0 && data.score <= 500000 &&
+             data.correct is int && data.correct >= 0 &&
+             data.total is int && data.total >= 0 &&
+             data.accuracy is int && data.accuracy >= 0 && data.accuracy <= 100 &&
+             data.streak is int && data.streak >= 0 &&
+             data.category is string && data.category.size() >= 1 && data.category.size() <= 100 &&
+             isValidOptionalString('categoryLabel', 0, 100) &&
+             data.difficulty is string && data.difficulty.size() >= 1 && data.difficulty.size() <= 32 &&
+             data.date is string && data.date.size() >= 1 && data.date.size() <= 64;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // Private per-user profile, stats, and custom quizzes
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create, update: if isOwner(userId) && isValidUser(request.resource.data);
+      allow delete: if isOwner(userId);
+    }
+
+    // Public global leaderboard (create-once by owner, immutable, owner-deletable)
+    match /leaderboard/{entryId} {
+      allow read: if true;
+      allow create: if isAuthenticated() &&
+                       uidUnchanged() &&
+                       isValidLeaderboardEntry(request.resource.data);
+      allow update: if false;
+      allow delete: if isDocOwner();
+    }
+
+    // Default deny for all other paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

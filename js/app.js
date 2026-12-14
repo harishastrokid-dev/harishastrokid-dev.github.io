@@ -191,6 +191,52 @@
 
     // About Page
     resetAllDataBtn: $('reset-all-data-btn'),
+
+    // Auth & Account UI
+    authOpenBtn: $('auth-open-btn'),
+    authUserBtn: $('auth-user-btn'),
+    authUserAvatar: $('auth-user-avatar'),
+    authUserName: $('auth-user-name'),
+    mobileAuthBtn: $('mobile-auth-btn'),
+    homeAccountBanner: $('home-account-banner'),
+    lbSourceBadge: $('lb-source-badge'),
+
+    // Auth Modal
+    authModal: $('auth-modal'),
+    closeAuthModalBtn: $('close-auth-modal-btn'),
+    firebaseSetupNotice: $('firebase-setup-notice'),
+    firebasePasteForm: $('firebase-paste-form'),
+    firebaseConfigTextarea: $('firebase-config-textarea'),
+    firebasePasteSaveBtn: $('firebase-paste-save-btn'),
+    firebasePasteClearBtn: $('firebase-paste-clear-btn'),
+    authTabSignin: $('auth-tab-signin'),
+    authTabSignup: $('auth-tab-signup'),
+    googleSigninBtn: $('google-signin-btn'),
+    authErrorBox: $('auth-error-box'),
+    signinForm: $('signin-form'),
+    signinEmail: $('signin-email'),
+    signinPassword: $('signin-password'),
+    forgotPasswordBtn: $('forgot-password-btn'),
+    signinSubmitBtn: $('signin-submit-btn'),
+    signupForm: $('signup-form'),
+    signupName: $('signup-name'),
+    signupEmail: $('signup-email'),
+    signupPassword: $('signup-password'),
+    signupSubmitBtn: $('signup-submit-btn'),
+    continueGuestBtn: $('continue-guest-btn'),
+
+    // Account Modal
+    accountModal: $('account-modal'),
+    closeAccountModalBtn: $('close-account-modal-btn'),
+    accountAvatarLg: $('account-avatar-lg'),
+    accountDisplayName: $('account-display-name'),
+    accountEmail: $('account-email'),
+    accountSyncPill: $('account-sync-pill'),
+    accountRenameForm: $('account-rename-form'),
+    accountNameInput: $('account-name-input'),
+    accountRenameBtn: $('account-rename-btn'),
+    accountGotoStatsBtn: $('account-goto-stats-btn'),
+    accountSignoutBtn: $('account-signout-btn'),
   };
 
   // ======================== APP STATE ========================
@@ -199,6 +245,10 @@
   const state = {
     activePage: 'home',
     arenaSubView: 'setup',
+    user: null,
+    authConnected: false,
+    authTab: 'signin',
+    lastSyncedUid: null,
 
     mode: ['survival', 'classic', 'daily'].includes(prefs.mode) ? prefs.mode : 'survival',
     category: prefs.category || 'all',
@@ -322,6 +372,160 @@
     els.soundOffIcon.classList.toggle('hidden', enabled);
     els.soundToggleBtn.setAttribute('aria-pressed', String(enabled));
     Storage.savePrefs({ soundEnabled: enabled });
+  }
+
+  // ======================== AUTH & CLOUD SYNC ========================
+  function getUserDisplayLabel(user) {
+    if (!user) return 'Guest';
+    if (user.displayName && user.displayName.trim()) return user.displayName.trim();
+    if (user.email) return user.email.split('@')[0];
+    return 'Player';
+  }
+
+  function renderAvatarElement(container, user) {
+    container.textContent = '';
+    if (user && user.photoURL && /^https:\/\//i.test(user.photoURL)) {
+      const img = document.createElement('img');
+      img.src = user.photoURL;
+      img.alt = getUserDisplayLabel(user);
+      img.referrerPolicy = 'no-referrer';
+      img.addEventListener('error', () => {
+        container.textContent = getUserDisplayLabel(user).charAt(0).toUpperCase();
+      });
+      container.appendChild(img);
+      return;
+    }
+    container.textContent = getUserDisplayLabel(user).charAt(0).toUpperCase();
+  }
+
+  function updateAuthUI(user) {
+    state.user = user || null;
+    const signedIn = Boolean(state.user);
+
+    els.authOpenBtn.classList.toggle('hidden', signedIn);
+    els.authUserBtn.classList.toggle('hidden', !signedIn);
+
+    if (signedIn) {
+      const label = getUserDisplayLabel(state.user);
+      els.authUserName.textContent = label;
+      renderAvatarElement(els.authUserAvatar, state.user);
+      els.mobileAuthBtn.textContent = `Account (${label})`;
+
+      els.homeAccountBanner.textContent = `Signed in as ${label} • Cloud sync active`;
+      els.homeAccountBanner.classList.remove('hidden');
+
+      els.accountDisplayName.textContent = label;
+      els.accountEmail.textContent = state.user.email || 'Signed in with Google';
+      els.accountNameInput.value = label;
+      renderAvatarElement(els.accountAvatarLg, state.user);
+      const dbReady = window.QuizAuth && window.QuizAuth.isCloudDbReady();
+      els.accountSyncPill.textContent = dbReady ? 'Cloud Sync Active' : 'Authenticated (Local Storage)';
+    } else {
+      els.mobileAuthBtn.textContent = 'Sign In / Account';
+      els.homeAccountBanner.classList.add('hidden');
+      els.homeAccountBanner.textContent = '';
+    }
+  }
+
+  function refreshActivePageView() {
+    if (state.activePage === 'home') renderHomePage();
+    if (state.activePage === 'play' && state.arenaSubView === 'setup') syncArenaSetupControls();
+    if (state.activePage === 'categories') renderCategoriesExplorer();
+    if (state.activePage === 'create') renderStudioPage();
+    if (state.activePage === 'leaderboard') renderLeaderboardPage();
+  }
+
+  async function syncCurrentProfileToCloud() {
+    if (!state.user || !window.QuizAuth) return;
+    const profile = Storage.exportLocalProfile();
+    await window.QuizAuth.saveUserCloudData(state.user.uid, {
+      displayName: getUserDisplayLabel(state.user),
+      stats: profile.stats,
+      customQuizzes: profile.customQuizzes,
+    });
+  }
+
+  function connectAuth() {
+    if (state.authConnected || !window.QuizAuth) return;
+    state.authConnected = true;
+
+    window.QuizAuth.onChange(async (user) => {
+      const prevUid = state.lastSyncedUid;
+      updateAuthUI(user);
+
+      if (user && user.uid !== prevUid) {
+        state.lastSyncedUid = user.uid;
+        const cloudData = await window.QuizAuth.loadUserCloudData(user.uid);
+        if (cloudData) {
+          Storage.mergeCloudProfile(cloudData);
+        }
+        await syncCurrentProfileToCloud();
+        refreshActivePageView();
+      } else if (!user) {
+        state.lastSyncedUid = null;
+      }
+    });
+  }
+
+  function clearAuthAlert() {
+    els.authErrorBox.classList.add('hidden');
+    els.authErrorBox.classList.remove('is-error', 'is-success');
+    els.authErrorBox.textContent = '';
+  }
+
+  function showAuthAlert(message, type = 'error') {
+    els.authErrorBox.textContent = message;
+    els.authErrorBox.classList.remove('hidden', 'is-error', 'is-success');
+    els.authErrorBox.classList.add(type === 'success' ? 'is-success' : 'is-error');
+  }
+
+  function setAuthTab(tab) {
+    state.authTab = tab === 'signup' ? 'signup' : 'signin';
+    const isSignIn = state.authTab === 'signin';
+    els.authTabSignin.classList.toggle('active', isSignIn);
+    els.authTabSignup.classList.toggle('active', !isSignIn);
+    els.authTabSignin.setAttribute('aria-selected', String(isSignIn));
+    els.authTabSignup.setAttribute('aria-selected', String(!isSignIn));
+    els.signinForm.classList.toggle('hidden', !isSignIn);
+    els.signupForm.classList.toggle('hidden', isSignIn);
+    clearAuthAlert();
+  }
+
+  function setAuthBusy(busy) {
+    els.googleSigninBtn.disabled = busy;
+    els.signinSubmitBtn.disabled = busy;
+    els.signupSubmitBtn.disabled = busy;
+  }
+
+  function syncFirebaseSetupNotice() {
+    const configured = Boolean(window.QuizAuth && window.QuizAuth.isConfigured());
+    els.firebaseSetupNotice.classList.toggle('hidden', configured);
+  }
+
+  function openAuthModal(tab = 'signin') {
+    Sound.playClick();
+    setAuthTab(tab);
+    syncFirebaseSetupNotice();
+    els.authModal.classList.remove('hidden');
+  }
+
+  function closeAuthModal() {
+    els.authModal.classList.add('hidden');
+    clearAuthAlert();
+  }
+
+  function openAccountModal() {
+    if (!state.user) {
+      openAuthModal('signin');
+      return;
+    }
+    Sound.playClick();
+    updateAuthUI(state.user);
+    els.accountModal.classList.remove('hidden');
+  }
+
+  function closeAccountModal() {
+    els.accountModal.classList.add('hidden');
   }
 
   // ======================== ROUTING ========================
@@ -1000,11 +1204,15 @@
       });
     });
 
-    els.playerNameInput.value = Storage.getPrefs().playerName || '';
+    els.playerNameInput.value = state.user
+      ? getUserDisplayLabel(state.user)
+      : (Storage.getPrefs().playerName || '');
     els.saveScoreBtn.disabled = false;
     els.saveScoreBtn.textContent = 'Save to Leaderboard';
     els.saveScoreStatus.classList.add('hidden');
     els.saveScoreStatus.textContent = '';
+
+    syncCurrentProfileToCloud();
 
     renderReviewList();
     switchArenaSubView('results');
@@ -1070,17 +1278,17 @@
     });
   }
 
-  function handleSaveScore(e) {
+  async function handleSaveScore(e) {
     e.preventDefault();
     if (state.scoreSavedForRun) return;
 
-    const name = els.playerNameInput.value.trim() || 'Player';
+    const name = els.playerNameInput.value.trim() || getUserDisplayLabel(state.user);
     Storage.savePrefs({ playerName: name });
     const customPack = getActiveCustomPack();
     const totalAttempted = state.history.length;
     const accuracy = totalAttempted > 0 ? Math.round((state.correctCount / totalAttempted) * 100) : 0;
 
-    Storage.addHighScore({
+    const scoreEntry = {
       name,
       mode: state.mode,
       score: state.score,
@@ -1091,7 +1299,9 @@
       category: state.mode === 'daily' ? 'all' : state.category,
       categoryLabel: customPack ? customPack.title : '',
       difficulty: state.mode === 'daily' || customPack ? 'all' : state.difficulty,
-    });
+    };
+
+    Storage.addHighScore(scoreEntry);
 
     state.scoreSavedForRun = true;
     els.saveScoreBtn.disabled = true;
@@ -1100,6 +1310,14 @@
     els.saveScoreStatus.classList.remove('hidden');
     Sound.playCorrect();
     showToast('Score Saved!', `${state.score.toLocaleString()} pts recorded for ${name}.`, 'success');
+
+    if (state.user && window.QuizAuth && window.QuizAuth.isConfigured()) {
+      const published = await window.QuizAuth.publishCloudScore(scoreEntry);
+      if (published) {
+        const cloudList = await window.QuizAuth.fetchCloudLeaderboard(50);
+        Storage.setCloudScores(cloudList);
+      }
+    }
   }
 
   // ======================== PAGE 3: CATEGORIES EXPLORER ========================
@@ -1396,6 +1614,7 @@
 
     Sound.playCorrect();
     notifyNewAchievements(newlyUnlocked);
+    syncCurrentProfileToCloud();
     showToast('Quiz Pack Saved!', `"${record.title}" is ready to play in Until You Lose or Classic mode.`, 'success');
     resetDraft();
     renderSavedPacksList();
@@ -1465,13 +1684,28 @@
     els.profileBestStreak.textContent = String(stats.bestSurvivalStreak);
     els.profileHighScore.textContent = stats.highestScore.toLocaleString();
 
+    const cloudConfigured = Boolean(window.QuizAuth && window.QuizAuth.isConfigured());
+    els.lbSourceBadge.textContent = cloudConfigured ? 'Cloud + Local Scores' : 'Local Scores';
+
     renderLeaderboardList();
     renderCategoryMastery(stats);
     renderAchievements(stats);
+
+    if (cloudConfigured) {
+      window.QuizAuth.fetchCloudLeaderboard(50).then((cloudScores) => {
+        Storage.setCloudScores(cloudScores);
+        if (state.activePage === 'leaderboard') {
+          if (cloudScores.length > 0) {
+            els.lbSourceBadge.textContent = 'Global Cloud + Local';
+          }
+          renderLeaderboardList();
+        }
+      }).catch(() => {});
+    }
   }
 
   function renderLeaderboardList() {
-    const allScores = Storage.getHighScores();
+    const allScores = Storage.getCombinedHighScores();
     const filtered = allScores.filter((item) => {
       const modeVal = item.mode || 'survival';
       const matchMode = state.lbMode === 'all' || modeVal === state.lbMode;
@@ -1772,8 +2006,178 @@
       showToast('Data Reset', 'All local scores, stats, and custom packs were cleared.', 'warning');
     });
 
-    // Keyboard shortcuts during Quiz
+    // Auth & Account Modal Events
+    els.authOpenBtn.addEventListener('click', () => openAuthModal('signin'));
+    els.authUserBtn.addEventListener('click', openAccountModal);
+    els.mobileAuthBtn.addEventListener('click', () => {
+      els.mobileNavDrawer.classList.add('hidden');
+      els.mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      if (state.user) openAccountModal();
+      else openAuthModal('signin');
+    });
+
+    els.closeAuthModalBtn.addEventListener('click', closeAuthModal);
+    els.continueGuestBtn.addEventListener('click', closeAuthModal);
+    els.authModal.addEventListener('click', (e) => {
+      if (e.target === els.authModal) closeAuthModal();
+    });
+
+    els.authTabSignin.addEventListener('click', () => setAuthTab('signin'));
+    els.authTabSignup.addEventListener('click', () => setAuthTab('signup'));
+
+    els.firebasePasteForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      clearAuthAlert();
+      try {
+        const parsed = window.QuizFirebaseConfig.parseConfigInput(els.firebaseConfigTextarea.value);
+        window.QuizFirebaseConfig.saveOverrideConfig(parsed);
+        if (window.QuizAuth) {
+          await window.QuizAuth.reinitialize();
+        }
+        syncFirebaseSetupNotice();
+        showAuthAlert('Firebase connected! You can now sign in with Google or Email.', 'success');
+        showToast('Firebase Connected', 'Your browser is connected to Firebase Auth.', 'success');
+      } catch (err) {
+        showAuthAlert(err.message || 'Invalid Firebase config.');
+      }
+    });
+
+    els.firebasePasteClearBtn.addEventListener('click', async () => {
+      window.QuizFirebaseConfig.clearOverrideConfig();
+      els.firebaseConfigTextarea.value = '';
+      if (window.QuizAuth) {
+        await window.QuizAuth.reinitialize();
+      }
+      syncFirebaseSetupNotice();
+      showAuthAlert('Cleared browser Firebase config override.', 'success');
+    });
+
+    els.googleSigninBtn.addEventListener('click', async () => {
+      clearAuthAlert();
+      if (!window.QuizAuth || !window.QuizAuth.isConfigured()) {
+        showAuthAlert('Add your Firebase config first (see setup instructions above).');
+        return;
+      }
+      setAuthBusy(true);
+      try {
+        const user = await window.QuizAuth.signInWithGoogle();
+        closeAuthModal();
+        showToast('Signed In!', `Welcome back, ${getUserDisplayLabel(user)}.`, 'success');
+      } catch (err) {
+        showAuthAlert(window.QuizAuth.mapAuthError(err));
+      } finally {
+        setAuthBusy(false);
+      }
+    });
+
+    els.signinForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      clearAuthAlert();
+      if (!window.QuizAuth || !window.QuizAuth.isConfigured()) {
+        showAuthAlert('Add your Firebase config first (see setup instructions above).');
+        return;
+      }
+      setAuthBusy(true);
+      try {
+        const user = await window.QuizAuth.signInWithEmail(els.signinEmail.value, els.signinPassword.value);
+        els.signinForm.reset();
+        closeAuthModal();
+        showToast('Signed In!', `Welcome back, ${getUserDisplayLabel(user)}.`, 'success');
+      } catch (err) {
+        showAuthAlert(window.QuizAuth.mapAuthError(err));
+      } finally {
+        setAuthBusy(false);
+      }
+    });
+
+    els.signupForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      clearAuthAlert();
+      if (!window.QuizAuth || !window.QuizAuth.isConfigured()) {
+        showAuthAlert('Add your Firebase config first (see setup instructions above).');
+        return;
+      }
+      setAuthBusy(true);
+      try {
+        const user = await window.QuizAuth.signUpWithEmail(
+          els.signupName.value,
+          els.signupEmail.value,
+          els.signupPassword.value
+        );
+        els.signupForm.reset();
+        closeAuthModal();
+        showToast('Account Created!', `Welcome to TriviaPulse, ${getUserDisplayLabel(user)}!`, 'success');
+      } catch (err) {
+        showAuthAlert(window.QuizAuth.mapAuthError(err));
+      } finally {
+        setAuthBusy(false);
+      }
+    });
+
+    els.forgotPasswordBtn.addEventListener('click', async () => {
+      clearAuthAlert();
+      if (!window.QuizAuth || !window.QuizAuth.isConfigured()) {
+        showAuthAlert('Add your Firebase config first before resetting passwords.');
+        return;
+      }
+      const email = els.signinEmail.value.trim();
+      if (!email) {
+        showAuthAlert('Enter your email address above first, then click Forgot password.');
+        return;
+      }
+      try {
+        await window.QuizAuth.sendPasswordReset(email);
+        showAuthAlert(`Password reset email sent to ${email}.`, 'success');
+      } catch (err) {
+        showAuthAlert(window.QuizAuth.mapAuthError(err));
+      }
+    });
+
+    els.closeAccountModalBtn.addEventListener('click', closeAccountModal);
+    els.accountModal.addEventListener('click', (e) => {
+      if (e.target === els.accountModal) closeAccountModal();
+    });
+
+    els.accountRenameForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!window.QuizAuth || !state.user) return;
+      const newName = els.accountNameInput.value.trim();
+      if (!newName) return;
+      els.accountRenameBtn.disabled = true;
+      try {
+        await window.QuizAuth.updateDisplayName(newName);
+        showToast('Name Updated', `Display name set to "${newName}".`, 'success');
+      } catch (err) {
+        showToast('Update Failed', window.QuizAuth.mapAuthError(err), 'warning');
+      } finally {
+        els.accountRenameBtn.disabled = false;
+      }
+    });
+
+    els.accountGotoStatsBtn.addEventListener('click', () => {
+      closeAccountModal();
+      navigateTo('leaderboard');
+    });
+
+    els.accountSignoutBtn.addEventListener('click', async () => {
+      if (!window.QuizAuth) return;
+      await window.QuizAuth.signOutUser();
+      closeAccountModal();
+      showToast('Signed Out', 'You are now playing as a Guest.');
+    });
+
+    // Keyboard shortcuts during Quiz & Modals
     document.addEventListener('keydown', (e) => {
+      const authOpen = !els.authModal.classList.contains('hidden');
+      const accountOpen = !els.accountModal.classList.contains('hidden');
+      if (authOpen || accountOpen) {
+        if (e.key === 'Escape') {
+          closeAuthModal();
+          closeAccountModal();
+        }
+        return;
+      }
+
       if (state.activePage !== 'play' || state.arenaSubView !== 'quiz') return;
       if (e.target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
 
@@ -1796,6 +2200,12 @@
     applyTheme(state.theme);
     applySound(state.soundEnabled);
     bindEvents();
+
+    if (window.QuizAuth) {
+      connectAuth();
+    } else {
+      window.addEventListener('quizauth:ready', connectAuth, { once: true });
+    }
 
     const initialHash = window.location.hash.replace('#', '');
     navigateTo(VALID_PAGES.includes(initialHash) ? initialHash : 'home', { skipConfirm: true });

@@ -283,6 +283,104 @@ window.QuizStorage = (() => {
     safeWrite(KEYS.CUSTOM, list);
   }
 
+  let cloudScoresCache = [];
+
+  function exportLocalProfile() {
+    return {
+      stats: getStats(),
+      customQuizzes: getCustomQuizzes(),
+    };
+  }
+
+  function mergeCloudProfile(cloudData) {
+    if (!cloudData || typeof cloudData !== 'object') {
+      return exportLocalProfile();
+    }
+
+    const localStats = getStats();
+    const cs = cloudData.stats && typeof cloudData.stats === 'object' ? cloudData.stats : {};
+
+    const mergedCatStats = { ...localStats.categoryStats };
+    if (cs.categoryStats && typeof cs.categoryStats === 'object') {
+      for (const [catId, remoteEntry] of Object.entries(cs.categoryStats)) {
+        if (!remoteEntry || typeof remoteEntry !== 'object') continue;
+        const localEntry = mergedCatStats[catId];
+        const remoteAns = Number(remoteEntry.answered) || 0;
+        const remoteCor = Number(remoteEntry.correct) || 0;
+        if (!localEntry || remoteAns > (Number(localEntry.answered) || 0)) {
+          mergedCatStats[catId] = { answered: remoteAns, correct: remoteCor };
+        }
+      }
+    }
+
+    const mergedStats = {
+      gamesPlayed: Math.max(localStats.gamesPlayed, Number(cs.gamesPlayed) || 0),
+      totalAnswered: Math.max(localStats.totalAnswered, Number(cs.totalAnswered) || 0),
+      totalCorrect: Math.max(localStats.totalCorrect, Number(cs.totalCorrect) || 0),
+      bestSurvivalStreak: Math.max(localStats.bestSurvivalStreak, Number(cs.bestSurvivalStreak) || 0),
+      highestScore: Math.max(localStats.highestScore, Number(cs.highestScore) || 0),
+      dailyCompletedDates: Array.from(new Set([
+        ...localStats.dailyCompletedDates,
+        ...(Array.isArray(cs.dailyCompletedDates) ? cs.dailyCompletedDates : []),
+      ])),
+      categoriesPlayed: Array.from(new Set([
+        ...localStats.categoriesPlayed,
+        ...(Array.isArray(cs.categoriesPlayed) ? cs.categoriesPlayed : []),
+      ])),
+      categoryStats: mergedCatStats,
+      achievements: Array.from(new Set([
+        ...localStats.achievements,
+        ...(Array.isArray(cs.achievements) ? cs.achievements : []),
+      ])),
+    };
+
+    saveStats(mergedStats);
+
+    const localPacks = getCustomQuizzes();
+    const remotePacks = Array.isArray(cloudData.customQuizzes) ? cloudData.customQuizzes : [];
+    const byId = new Map();
+    for (const p of [...localPacks, ...remotePacks]) {
+      if (p && p.id && !byId.has(p.id)) {
+        byId.set(p.id, p);
+      }
+    }
+    const mergedPacks = Array.from(byId.values()).slice(0, 50);
+    safeWrite(KEYS.CUSTOM, mergedPacks);
+
+    return { stats: mergedStats, customQuizzes: mergedPacks };
+  }
+
+  function setCloudScores(scores) {
+    cloudScoresCache = Array.isArray(scores) ? scores : [];
+  }
+
+  function getCombinedHighScores() {
+    const combined = [...cloudScoresCache, ...getHighScores()];
+    const seenIds = new Set();
+    const seenSigs = new Set();
+    const deduped = [];
+
+    for (const item of combined) {
+      if (!item) continue;
+      if (item.id && seenIds.has(item.id)) continue;
+      const sig = `${item.name || ''}|${Number(item.score) || 0}|${item.date || ''}`;
+      if (seenSigs.has(sig)) continue;
+      if (item.id) seenIds.add(item.id);
+      seenSigs.add(sig);
+      deduped.push(item);
+    }
+
+    deduped.sort((a, b) => {
+      const scoreDiff = (Number(b.score) || 0) - (Number(a.score) || 0);
+      if (scoreDiff !== 0) return scoreDiff;
+      const correctDiff = (Number(b.correct) || 0) - (Number(a.correct) || 0);
+      if (correctDiff !== 0) return correctDiff;
+      return new Date(b.date || 0) - new Date(a.date || 0);
+    });
+
+    return deduped;
+  }
+
   return {
     ACHIEVEMENTS,
     getPrefs,
@@ -298,5 +396,9 @@ window.QuizStorage = (() => {
     getCustomQuizzes,
     saveCustomQuiz,
     deleteCustomQuiz,
+    exportLocalProfile,
+    mergeCloudProfile,
+    setCloudScores,
+    getCombinedHighScores,
   };
 })();
