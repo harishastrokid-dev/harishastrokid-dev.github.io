@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TriviaPulse — Endless Trivia, Daily Challenges & Quiz Studio</title>
+  <meta name="description" content="Play TriviaPulse: endless Until You Lose trivia, daily challenges, 6 categories, custom quiz builder, achievements, and high score leaderboards." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/questions.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/sound.js"></script>
+  <script defer src="js/confetti.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <canvas id="confetti-canvas" class="confetti-canvas" aria-hidden="true"></canvas>
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ==================== STICKY SITE NAVBAR ==================== -->
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="#home" class="brand" data-nav="home" aria-label="TriviaPulse Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">TriviaPulse</span>
+          <span class="brand-tag">Endless Quiz Hub</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-nav="home">Home</a>
+        <a href="#play" class="nav-link" data-nav="play">Play</a>
+        <a href="#categories" class="nav-link" data-nav="categories">Categories</a>
+        <a href="#create" class="nav-link" data-nav="create">Create Quiz</a>
+        <a href="#leaderboard" class="nav-link" data-nav="leaderboard">Leaderboard</a>
+        <a href="#about" class="nav-link" data-nav="about">Rules &amp; FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="nav-quick-play-btn" class="btn btn-primary btn-sm header-cta">
+          <span>Quick Play</span>
+        </button>
+
+        <button type="button" id="sound-toggle-btn" class="icon-btn" aria-label="Toggle Sound Effects" aria-pressed="true" title="Toggle Sound">
+          <svg id="sound-on-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg id="sound-off-icon" class="hidden" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="22" y1="9" x2="16" y2="15"></line>
+            <line x1="16" y1="9" x2="22" y2="15"></line>
+          </svg>
+        </button>
+
+        <button type="button" id="theme-toggle-btn" class="icon-btn" aria-label="Toggle Dark Mode" aria-pressed="false" title="Toggle Theme">
+          <svg id="theme-sun-icon" class="hidden" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path><path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path><path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg id="theme-moon-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open Navigation Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="mobile-nav hidden" aria-label="Mobile Navigation">
+      <a href="#home" class="mobile-nav-link" data-nav="home">Home</a>
+      <a href="#play" class="mobile-nav-link" data-nav="play">Play Arena</a>
+      <a href="#categories" class="mobile-nav-link" data-nav="categories">Categories</a>
+      <a href="#create" class="mobile-nav-link" data-nav="create">Create Quiz</a>
+      <a href="#leaderboard" class="mobile-nav-link" data-nav="leaderboard">Leaderboard &amp; Stats</a>
+      <a href="#about" class="mobile-nav-link" data-nav="about">Rules &amp; FAQ</a>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN SITE CONTENT ==================== -->
+  <main class="site-main">
+
+    <!-- ==================== PAGE 1: HOME LANDING PAGE ==================== -->
+    <section id="page-home" class="page page-active" aria-labelledby="landing-hero-title">
+      <!-- Hero Banner -->
+      <div class="landing-hero">
+        <div class="container hero-grid">
+          <div class="hero-left">
+            <div class="hero-badge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Endless Survival Mode • One Miss Ends the Run</span>
+            </div>
+            <h1 id="landing-hero-title" class="landing-title">
+              Every newest question keeps going <span class="text-gradient">until you lose.</span>
+            </h1>
+            <p class="landing-subtitle">
+              Challenge yourself across 6 curated trivia worlds, tackle today's Daily Challenge, or craft your own custom quiz packs—right in your browser with instant stats and leaderboards.
+            </p>
+            <div class="hero-cta-row">
+              <button type="button" id="hero-play-survival-btn" class="btn btn-primary btn-lg">
+                <span>Start Until You Lose</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </button>
+              <button type="button" id="hero-daily-btn" class="btn btn-outline btn-lg">
+                <span>Play Daily Challenge</span>
+              </button>
+            </div>
+
+            <div class="hero-personal-strip" id="hero-personal-strip">
+              <div class="strip-item">
+                <strong id="home-stat-streak">0</strong>
+                <span>Best Survival Streak</span>
+              </div>
+              <div class="strip-divider" aria-hidden="true"></div>
+              <div class="strip-item">
+                <strong id="home-stat-games">0</strong>
+                <span>Runs Completed</span>
+              </div>
+              <div class="strip-divider" aria-hidden="true"></div>
+              <div class="strip-item">
+                <strong id="home-stat-badges">0 / 8</strong>
+                <span>Badges Unlocked</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="feature-spotlight-card">
+              <div class="spotlight-top">
+                <span class="mode-pill mode-pill-hot">Daily Challenge</span>
+                <span id="daily-date-label" class="muted-chip">Today</span>
+              </div>
+              <h2 class="spotlight-title">10 Hand-Picked Daily Questions</h2>
+              <p class="spotlight-desc">
+                A fresh deterministic trivia set generated every day across all 6 categories. Beat the clock for speed bonuses and earn the Daily Challenger badge.
+              </p>
+              <div class="spotlight-meta">
+                <span id="daily-status-pill" class="daily-status-pill">Not completed today</span>
+                <span class="spotlight-points">20s Timer • Speed Bonus</span>
+              </div>
+              <button type="button" id="card-daily-start-btn" class="btn btn-secondary btn-block">
+                Launch Today's Challenge
+              </button>
+            </div>
+
+            <div class="mini-highlights-row">
+              <div class="mini-highlight">
+                <span class="mini-hl-num">90</span>
+                <span class="mini-hl-label">Curated Questions</span>
+              </div>
+              <div class="mini-highlight">
+                <span class="mini-hl-num">6</span>
+                <span class="mini-hl-label">Trivia Worlds</span>
+              </div>
+              <div class="mini-highlight">
+                <span class="mini-hl-num">∞</span>
+                <span class="mini-hl-label">Survival Loop</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Categories Section -->
+      <div class="section-band">
+        <div class="container">
+          <div class="band-header">
+            <div>
+              <span class="eyebrow">Explore Topics</span>
+              <h2 class="band-title">Pick a World &amp; Jump Right In</h2>
+            </div>
+            <a href="#categories" class="btn btn-outline btn-sm" data-nav="categories">Browse All Categories</a>
+          </div>
+          <div id="home-categories-grid" class="showcase-grid">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Game Modes & Features Section -->
+      <div class="section-band section-band-alt">
+        <div class="container">
+          <div class="band-header center-header">
+            <span class="eyebrow">Built for Replayability</span>
+            <h2 class="band-title">Three Ways to Play &amp; Create</h2>
+            <p class="band-subtitle">Whether you want white-knuckle sudden death, a quick daily test, or custom quizzes for friends.</p>
+          </div>
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <div class="pillar-icon pillar-icon-danger">∞</div>
+              <h3>Until You Lose Survival</h3>
+              <p>Fresh questions keep rolling non-stop with randomized options. Answer accurately to stack streak multipliers—one miss or timeout ends your run.</p>
+              <button type="button" class="text-link-btn" data-launch-mode="survival">Play Survival →</button>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-icon pillar-icon-primary">10</div>
+              <h3>Classic &amp; Daily Rounds</h3>
+              <p>Play focused 5, 10, or 15-question rounds or take on the unique Daily Challenge. Review detailed explanations after every question.</p>
+              <button type="button" class="text-link-btn" data-launch-mode="classic">Play Classic →</button>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-icon pillar-icon-success">+</div>
+              <h3>Custom Quiz Studio</h3>
+              <p>Write your own trivia packs, play them in Until You Lose or Classic mode, and export or import packs as portable JSON files.</p>
+              <a href="#create" class="text-link-btn" data-nav="create">Open Quiz Studio →</a>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Builder CTA Banner -->
+      <div class="section-band">
+        <div class="container">
+          <div class="cta-banner">
+            <div class="cta-banner-copy">
+              <h2>Want to quiz yourself on your own notes or favorite fandom?</h2>
+              <p>Create custom trivia packs in seconds with our built-in Quiz Studio—saved directly in your browser.</p>
+            </div>
+            <div class="cta-banner-actions">
+              <a href="#create" class="btn btn-primary btn-lg" data-nav="create">Create a Custom Quiz</a>
+              <a href="#leaderboard" class="btn btn-outline btn-lg" data-nav="leaderboard">View Leaderboard</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: PLAY ARENA ==================== -->
+    <section id="page-play" class="page" aria-label="Quiz Arena">
+      <div class="container arena-container">
+        <!-- SUB-VIEW A: ARENA SETUP -->
+        <div id="arena-setup" class="subview subview-active">
+          <div class="page-intro">
+            <span class="eyebrow">Quiz Arena</span>
+            <h1 id="arena-hero-title" class="page-title">Configure Your Run</h1>
+            <p id="arena-hero-subtitle" class="page-subtitle">Endless Survival is active by default—questions keep coming until you lose.</p>
+          </div>
+
+          <div class="panel-card">
+            <div class="section-header">
+              <h2 class="section-title">1. Select Game Mode</h2>
+            </div>
+            <div class="mode-grid mode-grid-3" role="radiogroup" aria-label="Game Mode">
+              <button type="button" class="mode-card selected" data-mode="survival" role="radio" aria-checked="true">
+                <div class="mode-card-top">
+                  <span class="mode-pill mode-pill-hot">Sudden Death</span>
+                  <span class="mode-check" aria-hidden="true"></span>
+                </div>
+                <div class="mode-title">Until You Lose</div>
+                <p class="mode-desc">Endless newest questions until a wrong answer or timeout ends your streak.</p>
+              </button>
+
+              <button type="button" class="mode-card" data-mode="classic" role="radio" aria-checked="false">
+                <div class="mode-card-top">
+                  <span class="mode-pill">Fixed Round</span>
+                  <span class="mode-check" aria-hidden="true"></span>
+                </div>
+                <div class="mode-title">Classic Quiz</div>
+                <p class="mode-desc">Choose 5, 10, or 15 questions and aim for 100% accuracy and top points.</p>
+              </button>
+
+              <button type="button" class="mode-card" data-mode="daily" role="radio" aria-checked="false">
+                <div class="mode-card-top">
+                  <span class="mode-pill mode-pill-primary">Daily Seed</span>
+                  <span class="mode-check" aria-hidden="true"></span>
+                </div>
+                <div class="mode-title">Daily Challenge</div>
+                <p class="mode-desc">Today's fixed set of 10 mixed questions across every category.</p>
+              </button>
+            </div>
+          </div>
+
+          <div class="panel-card" id="arena-category-panel">
+            <div class="section-header">
+              <h2 class="section-title">2. Choose Category or Custom Pack</h2>
+              <span id="available-count-badge" class="muted-chip">90 questions ready</span>
+            </div>
+            <div id="category-grid" class="category-grid" role="radiogroup" aria-label="Quiz Category">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+
+          <div class="panel-card setup-card">
+            <div class="setup-controls">
+              <div class="control-group" id="difficulty-group">
+                <label class="control-label">Difficulty</label>
+                <div class="segmented-control" id="difficulty-control" role="radiogroup" aria-label="Difficulty">
+                  <button type="button" class="seg-btn selected" data-difficulty="all">All</button>
+                  <button type="button" class="seg-btn" data-difficulty="easy">Easy</button>
+                  <button type="button" class="seg-btn" data-difficulty="medium">Medium</button>
+                  <button type="button" class="seg-btn" data-difficulty="hard">Hard</button>
+                </div>
+              </div>
+
+              <div class="control-group" id="question-count-group">
+                <label class="control-label">Questions</label>
+                <div class="segmented-control" id="count-control" role="radiogroup" aria-label="Number of questions">
+                  <button type="button" class="seg-btn" data-count="5">5</button>
+                  <button type="button" class="seg-btn selected" data-count="10">10</button>
+                  <button type="button" class="seg-btn" data-count="15">15</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <label class="control-label">20s Timer</label>
+                <button type="button" id="timer-toggle-btn" class="switch-btn active" role="switch" aria-checked="true">
+                  <span class="switch-track"><span class="switch-thumb"></span></span>
+                  <span id="timer-toggle-label" class="switch-text">On (Speed Bonus)</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="launch-row">
+              <div class="launch-meta">
+                <span id="launch-summary" class="launch-summary">Until You Lose • All Categories • All Difficulties</span>
+                <span class="shortcut-hint">Shortcuts: <kbd>1</kbd>–<kbd>4</kbd> or <kbd>A</kbd>–<kbd>D</kbd> to answer, <kbd>Enter</kbd> for next</span>
+              </div>
+              <button type="button" id="start-quiz-btn" class="btn btn-primary btn-lg">
+                <span>Start Quiz</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUB-VIEW B: ACTIVE QUIZ -->
+        <div id="arena-quiz" class="subview" aria-live="polite">
+          <div class="quiz-hud">
+            <div class="hud-left">
+              <button type="button" id="quit-quiz-btn" class="btn btn-ghost btn-sm" aria-label="Quit Quiz">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m15 18-6-6 6-6"></path>
+                </svg>
+                <span>Exit</span>
+              </button>
+              <div class="hud-badges">
+                <span id="hud-category-pill" class="category-pill">Science</span>
+                <span id="hud-mode-pill" class="mode-hud-pill">Until You Lose</span>
+              </div>
+            </div>
+
+            <div class="hud-stats">
+              <div class="hud-stat">
+                <span class="hud-stat-label" id="hud-progress-label">Question</span>
+                <span class="hud-stat-value" id="hud-progress-value">#1</span>
+              </div>
+              <div class="hud-stat">
+                <span class="hud-stat-label">Streak</span>
+                <span class="hud-stat-value streak-val" id="hud-streak-value">0</span>
+              </div>
+              <div class="hud-stat">
+                <span class="hud-stat-label">Score</span>
+                <span class="hud-stat-value" id="hud-score-value">0</span>
+              </div>
+
+              <div id="timer-widget" class="timer-ring-wrap" aria-label="Time remaining">
+                <svg class="timer-ring" viewBox="0 0 48 48">
+                  <circle class="timer-ring-bg" cx="24" cy="24" r="20"></circle>
+                  <circle id="timer-ring-progress" class="timer-ring-fg" cx="24" cy="24" r="20"></circle>
+                </svg>
+                <span id="timer-seconds" class="timer-text">20</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="progress-track" aria-hidden="true">
+            <div id="quiz-progress-bar" class="progress-fill" style="width: 10%"></div>
+          </div>
+
+          <article id="question-card" class="panel-card question-card">
+            <div class="question-meta-row">
+              <span id="question-difficulty-badge" class="diff-badge diff-easy">Easy</span>
+              <span id="question-topic-tag" class="topic-tag">Science &amp; Nature</span>
+            </div>
+
+            <h2 id="question-text" class="question-text">Loading question...</h2>
+
+            <div id="options-list" class="options-grid" role="list"></div>
+
+            <div id="feedback-box" class="feedback-box hidden" role="status">
+              <div class="feedback-header">
+                <div class="feedback-title-group">
+                  <span id="feedback-icon" class="feedback-icon" aria-hidden="true"></span>
+                  <strong id="feedback-heading" class="feedback-heading">Correct!</strong>
+                </div>
+                <span id="feedback-points" class="feedback-points">+120 pts</span>
+              </div>
+              <p id="feedback-explanation" class="feedback-explanation"></p>
+              <div class="feedback-actions">
+                <span class="shortcut-hint">Press <kbd>Enter</kbd> or <kbd>Space</kbd> to continue</span>
+                <button type="button" id="next-question-btn" class="btn btn-primary">
+                  <span id="next-btn-label">Next Question</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- SUB-VIEW C: RESULTS -->
+        <div id="arena-results" class="subview" aria-labelledby="results-title">
+          <div class="panel-card results-hero">
+            <div id="new-record-banner" class="record-banner hidden">New Personal Best!</div>
+
+            <div class="results-top-grid">
+              <div class="accuracy-gauge-wrap">
+                <svg class="accuracy-gauge" viewBox="0 0 120 120">
+                  <circle class="gauge-bg" cx="60" cy="60" r="50"></circle>
+                  <circle id="gauge-fg" class="gauge-fg" cx="60" cy="60" r="50"></circle>
+                </svg>
+                <div class="gauge-center">
+                  <span id="results-primary-metric" class="gauge-value">0</span>
+                  <span id="results-primary-label" class="gauge-label">Survived</span>
+                </div>
+              </div>
+
+              <div class="results-copy">
+                <span id="results-rank-badge" class="rank-badge">Sharp Mind</span>
+                <h2 id="results-title" class="results-title">Great Run!</h2>
+                <p id="results-subtitle" class="results-subtitle">You survived 0 questions before your run ended.</p>
+
+                <div class="results-stats-row">
+                  <div class="result-stat-box">
+                    <span class="stat-label">Total Score</span>
+                    <span id="res-score" class="stat-val">0</span>
+                  </div>
+                  <div class="result-stat-box">
+                    <span class="stat-label">Correct</span>
+                    <span id="res-correct" class="stat-val">0 / 0</span>
+                  </div>
+                  <div class="result-stat-box">
+                    <span class="stat-label">Best Streak</span>
+                    <span id="res-streak" class="stat-val">0</span>
+                  </div>
+                  <div class="result-stat-box">
+                    <span class="stat-label">Avg Time</span>
+                    <span id="res-avg-time" class="stat-val">0.0s</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <form id="save-score-form" class="save-score-bar">
+              <div class="save-score-input-wrap">
+                <label for="player-name-input" class="sr-only">Your Name</label>
+                <input type="text" id="player-name-input" class="text-input" placeholder="Enter your name for the leaderboard..." maxlength="24" autocomplete="nickname" />
+              </div>
+              <button type="submit" id="save-score-btn" class="btn btn-secondary">Save to Leaderboard</button>
+            </form>
+            <p id="save-score-status" class="save-status hidden" role="status"></p>
+
+            <div class="results-actions">
+              <button type="button" id="play-again-btn" class="btn btn-primary btn-lg">Play Again</button>
+              <button type="button" id="change-setup-btn" class="btn btn-outline">Change Mode / Category</button>
+              <a href="#leaderboard" class="btn btn-ghost" data-nav="leaderboard">View Leaderboard</a>
+            </div>
+          </div>
+
+          <div class="panel-card review-card">
+            <div class="section-header">
+              <h3 class="section-title">Answer Review</h3>
+              <span id="review-count-badge" class="muted-chip">0 questions</span>
+            </div>
+            <div id="review-list" class="review-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: CATEGORIES EXPLORER ==================== -->
+    <section id="page-categories" class="page" aria-labelledby="categories-page-title">
+      <div class="container">
+        <div class="page-intro page-intro-split">
+          <div>
+            <span class="eyebrow">Question Vault</span>
+            <h1 id="categories-page-title" class="page-title">Explore Categories</h1>
+            <p class="page-subtitle">Browse all 6 trivia worlds, see your personal accuracy in each, and launch straight into Until You Lose or Classic mode.</p>
+          </div>
+          <div class="search-box-wrap">
+            <label for="category-search-input" class="sr-only">Filter categories</label>
+            <input type="search" id="category-search-input" class="text-input" placeholder="Search categories or topics..." />
+          </div>
+        </div>
+
+        <div id="categories-explorer-grid" class="explorer-grid">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="subsection-block">
+          <div class="band-header">
+            <div>
+              <span class="eyebrow">Community &amp; Personal</span>
+              <h2 class="band-title">Your Custom Quiz Packs</h2>
+            </div>
+            <a href="#create" class="btn btn-primary btn-sm" data-nav="create">+ Create New Pack</a>
+          </div>
+          <div id="categories-custom-grid" class="explorer-grid">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 4: CREATE QUIZ STUDIO ==================== -->
+    <section id="page-create" class="page" aria-labelledby="create-page-title">
+      <div class="container">
+        <div class="page-intro page-intro-split">
+          <div>
+            <span class="eyebrow">Quiz Studio</span>
+            <h1 id="create-page-title" class="page-title">Create Your Own Quiz</h1>
+            <p class="page-subtitle">Build custom trivia packs and play them in Until You Lose or Classic mode. Everything saves locally and exports cleanly to JSON.</p>
+          </div>
+          <div class="studio-top-actions">
+            <label class="btn btn-outline btn-sm import-label">
+              <span>Import JSON</span>
+              <input type="file" id="import-quiz-file" accept=".json,application/json" class="sr-only" />
+            </label>
+            <button type="button" id="reset-draft-btn" class="btn btn-ghost btn-sm">New Empty Pack</button>
+          </div>
+        </div>
+
+        <div class="studio-grid">
+          <!-- Left: Composer -->
+          <div class="panel-card">
+            <h2 class="section-title studio-heading">Pack Details</h2>
+            <div class="form-stack">
+              <div class="field-group">
+                <label class="field-label" for="custom-pack-title">Quiz Pack Title</label>
+                <input type="text" id="custom-pack-title" class="text-input" placeholder="e.g., Space Exploration 101" maxlength="60" />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="custom-pack-desc">Short Description</label>
+                <input type="text" id="custom-pack-desc" class="text-input" placeholder="e.g., Rockets, planets, and historic missions" maxlength="140" />
+              </div>
+            </div>
+
+            <hr class="divider" />
+
+            <h2 class="section-title studio-heading">Add a Question</h2>
+            <form id="question-composer-form" class="form-stack">
+              <div class="field-group">
+                <label class="field-label" for="composer-question">Question Prompt</label>
+                <textarea id="composer-question" class="text-input textarea-input" rows="2" placeholder="Write your trivia question..." required></textarea>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label">Answer Options (select the correct one)</label>
+                <div class="composer-options">
+                  <div class="composer-opt-row">
+                    <input type="radio" name="composer-correct" value="0" checked aria-label="Option A is correct" />
+                    <input type="text" id="composer-opt-0" class="text-input" placeholder="Option A" required />
+                  </div>
+                  <div class="composer-opt-row">
+                    <input type="radio" name="composer-correct" value="1" aria-label="Option B is correct" />
+                    <input type="text" id="composer-opt-1" class="text-input" placeholder="Option B" required />
+                  </div>
+                  <div class="composer-opt-row">
+                    <input type="radio" name="composer-correct" value="2" aria-label="Option C is correct" />
+                    <input type="text" id="composer-opt-2" class="text-input" placeholder="Option C" required />
+                  </div>
+                  <div class="composer-opt-row">
+                    <input type="radio" name="composer-correct" value="3" aria-label="Option D is correct" />
+                    <input type="text" id="composer-opt-3" class="text-input" placeholder="Option D" required />
+                  </div>
+                </div>
+              </div>
+
+              <div class="two-col-fields">
+                <div class="field-group">
+                  <label class="field-label" for="composer-difficulty">Difficulty</label>
+                  <select id="composer-difficulty" class="select-input">
+                    <option value="easy">Easy</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="hard">Hard</option>
+                  </select>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="composer-explanation">Explanation (optional)</label>
+                  <input type="text" id="composer-explanation" class="text-input" placeholder="Why is this answer right?" />
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-secondary">+ Add Question to Pack</button>
+            </form>
+          </div>
+
+          <!-- Right: Draft Preview & Saved Packs -->
+          <div class="studio-sidebar">
+            <div class="panel-card">
+              <div class="section-header">
+                <h2 class="section-title">Current Draft</h2>
+                <span id="draft-count-badge" class="muted-chip">0 questions</span>
+              </div>
+              <div id="draft-questions-list" class="draft-list">
+                <!-- Populated by app.js -->
+              </div>
+              <div class="draft-actions">
+                <button type="button" id="save-custom-pack-btn" class="btn btn-primary btn-block" disabled>
+                  Save Quiz Pack
+                </button>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <div class="section-header">
+                <h2 class="section-title">Saved Custom Packs</h2>
+                <span id="saved-packs-count" class="muted-chip">0 packs</span>
+              </div>
+              <div id="saved-packs-list" class="saved-packs-list">
+                <!-- Populated by app.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 5: LEADERBOARD & PROFILE STATS ==================== -->
+    <section id="page-leaderboard" class="page" aria-labelledby="leaderboard-page-title">
+      <div class="container">
+        <div class="page-intro page-intro-split">
+          <div>
+            <span class="eyebrow">Hall of Fame &amp; Analytics</span>
+            <h1 id="leaderboard-page-title" class="page-title">Leaderboard &amp; Stats</h1>
+            <p class="page-subtitle">Track your lifetime accuracy, highest survival streaks, category mastery, and unlockable badges.</p>
+          </div>
+          <button type="button" id="lb-clear-scores-btn" class="btn btn-danger-ghost btn-sm">Clear Leaderboard</button>
+        </div>
+
+        <!-- Lifetime Overview Cards -->
+        <div class="stats-overview-grid">
+          <div class="overview-stat-card">
+            <span class="stat-label">Runs Played</span>
+            <strong id="profile-games" class="overview-stat-num">0</strong>
+          </div>
+          <div class="overview-stat-card">
+            <span class="stat-label">Lifetime Accuracy</span>
+            <strong id="profile-accuracy" class="overview-stat-num">0%</strong>
+          </div>
+          <div class="overview-stat-card">
+            <span class="stat-label">Best Survival Streak</span>
+            <strong id="profile-best-streak" class="overview-stat-num">0</strong>
+          </div>
+          <div class="overview-stat-card">
+            <span class="stat-label">Highest Score</span>
+            <strong id="profile-high-score" class="overview-stat-num">0</strong>
+          </div>
+        </div>
+
+        <!-- Hall of Fame Podium + Filters + Table -->
+        <div class="panel-card">
+          <div class="lb-controls-bar">
+            <div class="segmented-control" id="lb-mode-filter">
+              <button type="button" class="seg-btn selected" data-lb-mode="all">All Modes</button>
+              <button type="button" class="seg-btn" data-lb-mode="survival">Until You Lose</button>
+              <button type="button" class="seg-btn" data-lb-mode="classic">Classic</button>
+              <button type="button" class="seg-btn" data-lb-mode="daily">Daily</button>
+            </div>
+            <label class="sr-only" for="lb-category-filter">Filter by category</label>
+            <select id="lb-category-filter" class="select-input lb-select">
+              <option value="all-filter">All Categories</option>
+              <option value="all">Mixed</option>
+              <option value="science">Science &amp; Nature</option>
+              <option value="tech">Technology</option>
+              <option value="history">World History</option>
+              <option value="geography">Geography</option>
+              <option value="culture">Pop Culture &amp; Arts</option>
+              <option value="sports">Sports &amp; Games</option>
+              <option value="custom">Custom Packs</option>
+            </select>
+          </div>
+
+          <div id="lb-podium" class="podium-grid hidden">
+            <!-- Top 3 podium cards -->
+          </div>
+
+          <div id="leaderboard-body" class="leaderboard-list">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <!-- Category Mastery & Achievements -->
+        <div class="analytics-two-col">
+          <div class="panel-card">
+            <div class="section-header">
+              <h2 class="section-title">Category Mastery</h2>
+              <span class="muted-chip">Lifetime Accuracy</span>
+            </div>
+            <div id="category-mastery-list" class="mastery-list">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="section-header">
+              <h2 class="section-title">Achievements</h2>
+              <span id="achievements-progress-chip" class="muted-chip">0 / 8 unlocked</span>
+            </div>
+            <div id="achievements-grid" class="achievements-grid">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 6: ABOUT / RULES & FAQ ==================== -->
+    <section id="page-about" class="page" aria-labelledby="about-page-title">
+      <div class="container narrow-container">
+        <div class="page-intro">
+          <span class="eyebrow">Guide &amp; Settings</span>
+          <h1 id="about-page-title" class="page-title">Rules, Scoring &amp; FAQ</h1>
+          <p class="page-subtitle">Everything you need to know about how TriviaPulse calculates points, tracks streaks, and stores your data.</p>
+        </div>
+
+        <div class="panel-card">
+          <h2 class="section-title studio-heading">Scoring Breakdown</h2>
+          <div class="rules-grid">
+            <div class="rule-box">
+              <h3>Base Difficulty Points</h3>
+              <p><strong>Easy:</strong> 100 pts<br /><strong>Medium:</strong> 150 pts<br /><strong>Hard:</strong> 200 pts</p>
+            </div>
+            <div class="rule-box">
+              <h3>Speed Bonus</h3>
+              <p>With the 20s timer enabled, earn up to <strong>+50 extra points</strong> per question based on how quickly you lock in the right answer.</p>
+            </div>
+            <div class="rule-box">
+              <h3>Streak Multiplier</h3>
+              <p>Consecutive correct answers grant <strong>+20 bonus points per streak step</strong> (up to +200 per question on a 10+ streak!).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <h2 class="section-title studio-heading">Keyboard Shortcuts</h2>
+          <div class="shortcuts-list">
+            <div class="shortcut-row"><span>Select Answer A / B / C / D</span><span><kbd>1</kbd>–<kbd>4</kbd> or <kbd>A</kbd>–<kbd>D</kbd></span></div>
+            <div class="shortcut-row"><span>Advance to Next Question / Results</span><span><kbd>Enter</kbd> or <kbd>Space</kbd></span></div>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <h2 class="section-title studio-heading">Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>How does "Until You Lose" mode work?</summary>
+              <p>Every question is drawn randomly from your chosen category and difficulty with shuffled answer choices. As long as you keep answering correctly before time runs out, new questions keep coming endlessly—even cycling a fresh reshuffled deck if you beat every single question in the pool! One wrong answer or timeout ends the run.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How does the Daily Challenge work?</summary>
+              <p>Each calendar day generates a deterministic 10-question mix drawn from all 6 categories. Everyone opening TriviaPulse on the same day gets the exact same 10-question lineup.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Where are my high scores and custom quizzes stored?</summary>
+              <p>All scores, lifetime stats, achievements, and custom quiz packs are stored locally in your browser's <code>localStorage</code>. Nothing is sent to external servers, and it works completely offline.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I share a custom quiz with friends?</summary>
+              <p>Yes! In the <strong>Create Quiz</strong> studio, click <strong>Export</strong> on any saved pack to download a <code>.json</code> file. Anyone can upload that file using <strong>Import JSON</strong> to play your pack immediately.</p>
+            </details>
+          </div>
+        </div>
+
+        <div class="panel-card danger-zone-card">
+          <div class="danger-zone-copy">
+            <h3>Reset Local Data</h3>
+            <p>Clear all saved high scores, lifetime stats, achievements, and custom quiz packs from this browser.</p>
+          </div>
+          <button type="button" id="reset-all-data-btn" class="btn btn-danger-ghost">Reset Everything</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FULL SITE FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#home" class="brand" data-nav="home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">TriviaPulse</span>
+            <span class="brand-tag">Endless Quiz Hub</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          A fast, zero-dependency interactive trivia platform featuring Until You Lose survival runs, daily challenges, and a custom quiz builder.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#home" data-nav="home">Home</a></li>
+          <li><a href="#play" data-nav="play">Play Arena</a></li>
+          <li><a href="#categories" data-nav="categories">Categories</a></li>
+          <li><a href="#create" data-nav="create">Create Quiz</a></li>
+          <li><a href="#leaderboard" data-nav="leaderboard">Leaderboard</a></li>
+          <li><a href="#about" data-nav="about">Rules &amp; FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Trivia Worlds</h4>
+        <ul>
+          <li><button type="button" class="footer-link-btn" data-quick-cat="science">Science &amp; Nature</button></li>
+          <li><button type="button" class="footer-link-btn" data-quick-cat="tech">Technology</button></li>
+          <li><button type="button" class="footer-link-btn" data-quick-cat="history">World History</button></li>
+          <li><button type="button" class="footer-link-btn" data-quick-cat="geography">Geography</button></li>
+          <li><button type="button" class="footer-link-btn" data-quick-cat="culture">Pop Culture &amp; Arts</button></li>
+          <li><button type="button" class="footer-link-btn" data-quick-cat="sports">Sports &amp; Games</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Privacy &amp; Offline</h4>
+        <p class="footer-note">
+          Runs 100% client-side with zero tracking. Your high scores, badges, and custom packs stay safely in your browser.
+        </p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 TriviaPulse. Built with pure HTML, CSS &amp; JavaScript.</span>
+      <span>Tip: Press <kbd>1</kbd>–<kbd>4</kbd> during quizzes for rapid-fire play.</span>
+    </div>
+  </footer>
+</body>
+</html>
