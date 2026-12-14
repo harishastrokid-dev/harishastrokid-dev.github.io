@@ -13,18 +13,16 @@ A complete, multi-page interactive trivia website built with vanilla HTML, CSS, 
 - **Categories Explorer (`#categories`):** Browse and search all **6 trivia worlds** (**90 curated questions**: Science & Nature, Technology, World History, Geography, Pop Culture & Arts, Sports & Games) plus your own custom packs.
 - **Create Quiz Studio (`#create`):** Build, edit, save, play, and export/import custom trivia packs as `.json` files.
 - **Leaderboard & Analytics (`#leaderboard`):** Hall of Fame Top 3 podium, filterable full leaderboard, lifetime profile stats, per-category accuracy mastery bars, and **8 unlockable achievement badges**.
-- **Firebase Authentication & Cloud Sync:** Optional Email/Password + Google Sign-In with automatic Firestore sync for user stats, achievements, custom quiz packs, and global leaderboard entries (gracefully falls back to Guest mode when unconfigured).
-- **Rules & FAQ (`#about`):** Scoring formula breakdown, keyboard shortcuts (`1`–`4`, `A`–`D`, `Enter`/`Space`), FAQ accordion, and local data reset.
+- **Google Sign-In (Google Identity Services):** Optional direct Google OAuth 2.0 sign-in with per-account local stats, badges, and custom quiz packs (zero backend or Firebase needed; falls back cleanly to Guest mode).
+- **Settings, Rules & FAQ (`#about` / `#settings`):** Light/Dark mode switch, sound and timer toggles, scoring formula breakdown, keyboard shortcuts (`1`–`4`, `A`–`D`, `Enter`/`Space`), FAQ accordion, and local data reset.
 
-## Firebase Setup (Login & Cloud Leaderboard)
+## Google Sign-In Setup
 
-TriviaPulse works immediately in Guest mode with zero configuration. To enable **Email/Password & Google Sign-In** and **Cloud Firestore sync**:
+TriviaPulse works immediately in Guest mode with zero configuration. To enable **Sign In with Google** directly on GitHub Pages:
 
-1. Create a project in the [Firebase Console](https://console.firebase.google.com/) and register a **Web App**.
-2. Go to **Authentication → Sign-in method** and enable **Email/Password** and **Google**.
-3. Go to **Authentication → Settings → Authorized domains** and add your GitHub Pages domain (`harishastrokid-dev.github.io`), plus `localhost` for local testing.
-4. Copy your `firebaseConfig` object into `js/firebase-config.js` (or paste it directly inside the Sign In modal's quick-test box).
-5. *(Optional for cloud sync & global leaderboard)* Create a **Cloud Firestore** database and apply the rules from `firestore.rules` (via the Firebase Console **Firestore → Rules** tab or `firebase deploy --only firestore:rules`).
+1. Open [Google Cloud Console → Credentials](https://console.cloud.google.com/apis/credentials) and create an **OAuth client ID** (**Web application**).
+2. Under **Authorized JavaScript origins**, add `https://harishastrokid-dev.github.io` (and `http://localhost` for local testing).
+3. Paste your Client ID (`...apps.googleusercontent.com`) into `js/google-config.js` (or paste it inside the Sign In modal's quick-test box).
 
 ## How to Run
 

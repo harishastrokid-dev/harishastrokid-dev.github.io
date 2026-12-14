@@ -1,358 +1,287 @@
 /**
- * Firebase Authentication & Cloud Firestore Sync Module for TriviaPulse
- * Loads Firebase v11.6.0 SDK modules dynamically only when configured.
+ * Direct Google Sign-In (Google Identity Services / OAuth 2.0) for TriviaPulse
  */
-const FIREBASE_SDK_VERSION = '11.6.0';
-const SDK_BASE = `https://www.gstatic.com/firebasejs/${FIREBASE_SDK_VERSION}`;
+window.QuizAuth = (() => {
+  const USER_KEY = 'triviapulse_google_user_v1';
+  const NAMES_KEY = 'triviapulse_google_names_v1';
 
-let sdk = null;
-let firebaseApp = null;
-let auth = null;
-let db = null;
-let authUnsubscribe = null;
-let currentUser = null;
-let initPromise = null;
-const listeners = new Set();
+  let currentUser = null;
+  let initializedClientId = null;
+  let initPromise = null;
+  const listeners = new Set();
 
-function normalizeUser(fbUser) {
-  if (!fbUser) return null;
-  const providerData = Array.isArray(fbUser.providerData) && fbUser.providerData.length > 0
-    ? fbUser.providerData[0]
-    : null;
-  return {
-    uid: fbUser.uid,
-    email: fbUser.email || '',
-    displayName: fbUser.displayName || '',
-    photoURL: fbUser.photoURL || '',
-    providerId: providerData ? providerData.providerId : 'password',
-  };
-}
-
-function notifyListeners() {
-  for (const fn of listeners) {
+  function safeReadJson(key, fallback) {
     try {
-      fn(currentUser);
+      const raw = window.localStorage.getItem(key);
+      if (!raw) return fallback;
+      const parsed = JSON.parse(raw);
+      return parsed ?? fallback;
     } catch {
-      // Isolate listener errors
+      return fallback;
     }
   }
-}
 
-async function loadFirebaseSdk() {
-  if (sdk) return sdk;
-  const [appMod, authMod, fsMod] = await Promise.all([
-    import(`${SDK_BASE}/firebase-app.js`),
-    import(`${SDK_BASE}/firebase-auth.js`),
-    import(`${SDK_BASE}/firebase-firestore.js`),
-  ]);
-  sdk = { appMod, authMod, fsMod };
-  return sdk;
-}
-
-async function initInternal(forceReinit = false) {
-  const cfgHelper = window.QuizFirebaseConfig;
-  const config = cfgHelper ? cfgHelper.getActiveConfig() : null;
-  if (!config) {
-    currentUser = null;
-    notifyListeners();
-    return false;
-  }
-
-  const loaded = await loadFirebaseSdk();
-  const { initializeApp, getApps, deleteApp } = loaded.appMod;
-  const { getAuth, onAuthStateChanged } = loaded.authMod;
-  const { getFirestore } = loaded.fsMod;
-
-  if (forceReinit && firebaseApp) {
-    if (authUnsubscribe) {
-      authUnsubscribe();
-      authUnsubscribe = null;
-    }
+  function safeWriteJson(key, value) {
     try {
-      await deleteApp(firebaseApp);
+      window.localStorage.setItem(key, JSON.stringify(value));
     } catch {
-      // Ignore cleanup error
-    }
-    firebaseApp = null;
-    auth = null;
-    db = null;
-  }
-
-  if (!firebaseApp) {
-    const existing = getApps();
-    firebaseApp = existing.length > 0 ? existing[0] : initializeApp(config);
-    auth = getAuth(firebaseApp);
-    try {
-      db = getFirestore(firebaseApp);
-    } catch {
-      db = null;
-    }
-
-    authUnsubscribe = onAuthStateChanged(auth, (fbUser) => {
-      currentUser = normalizeUser(fbUser);
-      notifyListeners();
-    });
-  }
-
-  return true;
-}
-
-function init() {
-  if (!initPromise) {
-    initPromise = initInternal(false).catch((err) => {
-      initPromise = null;
-      throw err;
-    });
-  }
-  return initPromise;
-}
-
-async function reinitialize() {
-  initPromise = initInternal(true).catch((err) => {
-    initPromise = null;
-    throw err;
-  });
-  return initPromise;
-}
-
-function isConfigured() {
-  return Boolean(window.QuizFirebaseConfig && window.QuizFirebaseConfig.isConfigured());
-}
-
-function isCloudDbReady() {
-  return Boolean(db);
-}
-
-function getUser() {
-  return currentUser;
-}
-
-function onChange(listener) {
-  if (typeof listener !== 'function') return () => {};
-  listeners.add(listener);
-  listener(currentUser);
-  return () => listeners.delete(listener);
-}
-
-async function ensureAuthReady() {
-  if (!isConfigured()) {
-    throw new Error('Firebase is not configured yet. Add your Firebase Web App config first.');
-  }
-  await init();
-  if (!auth || !sdk) {
-    throw new Error('Firebase Authentication failed to initialize.');
-  }
-}
-
-async function signInWithGoogle() {
-  await ensureAuthReady();
-  const { GoogleAuthProvider, signInWithPopup } = sdk.authMod;
-  const provider = new GoogleAuthProvider();
-  provider.setCustomParameters({ prompt: 'select_account' });
-  const cred = await signInWithPopup(auth, provider);
-  currentUser = normalizeUser(cred.user);
-  notifyListeners();
-  return currentUser;
-}
-
-async function signInWithEmail(email, password) {
-  await ensureAuthReady();
-  const { signInWithEmailAndPassword } = sdk.authMod;
-  const cred = await signInWithEmailAndPassword(auth, email.trim(), password);
-  currentUser = normalizeUser(cred.user);
-  notifyListeners();
-  return currentUser;
-}
-
-async function signUpWithEmail(displayName, email, password) {
-  await ensureAuthReady();
-  const { createUserWithEmailAndPassword, updateProfile } = sdk.authMod;
-  const cred = await createUserWithEmailAndPassword(auth, email.trim(), password);
-  const cleanName = (displayName || '').trim().slice(0, 40);
-  if (cleanName) {
-    await updateProfile(cred.user, { displayName: cleanName });
-  }
-  currentUser = normalizeUser(cred.user);
-  if (cleanName && currentUser) {
-    currentUser.displayName = cleanName;
-  }
-  notifyListeners();
-  return currentUser;
-}
-
-async function sendPasswordReset(email) {
-  await ensureAuthReady();
-  const { sendPasswordResetEmail } = sdk.authMod;
-  await sendPasswordResetEmail(auth, email.trim());
-}
-
-async function updateDisplayName(newName) {
-  await ensureAuthReady();
-  if (!auth.currentUser) throw new Error('No user is signed in.');
-  const { updateProfile } = sdk.authMod;
-  const cleanName = (newName || '').trim().slice(0, 40);
-  if (!cleanName) throw new Error('Display name cannot be empty.');
-  await updateProfile(auth.currentUser, { displayName: cleanName });
-  currentUser = normalizeUser(auth.currentUser);
-  if (currentUser) currentUser.displayName = cleanName;
-  notifyListeners();
-
-  if (db && currentUser) {
-    try {
-      const { doc, setDoc } = sdk.fsMod;
-      await setDoc(
-        doc(db, 'users', currentUser.uid),
-        { displayName: cleanName, updatedAt: new Date().toISOString() },
-        { merge: true }
-      );
-    } catch {
-      // Ignore Firestore write error if DB isn't provisioned yet
+      // Ignore quota / privacy mode errors
     }
   }
-  return currentUser;
-}
 
-async function signOutUser() {
-  if (!auth || !sdk) {
-    currentUser = null;
-    notifyListeners();
-    return;
+  function getSavedCustomName(uid) {
+    const map = safeReadJson(NAMES_KEY, {});
+    return uid && typeof map[uid] === 'string' ? map[uid] : '';
   }
-  const { signOut } = sdk.authMod;
-  await signOut(auth);
-  currentUser = null;
-  notifyListeners();
-}
 
-async function loadUserCloudData(uid) {
-  if (!uid || !db || !sdk) return null;
-  try {
-    const { doc, getDoc } = sdk.fsMod;
-    const snap = await getDoc(doc(db, 'users', uid));
-    return snap.exists() ? snap.data() : null;
-  } catch {
-    return null;
+  function saveCustomName(uid, name) {
+    if (!uid) return;
+    const map = safeReadJson(NAMES_KEY, {});
+    map[uid] = name;
+    safeWriteJson(NAMES_KEY, map);
   }
-}
 
-async function saveUserCloudData(uid, { displayName, stats, customQuizzes }) {
-  if (!uid || !db || !sdk) return false;
-  try {
-    const { doc, setDoc } = sdk.fsMod;
-    const payload = {
-      updatedAt: new Date().toISOString(),
+  function restoreSession() {
+    const saved = safeReadJson(USER_KEY, null);
+    if (saved && typeof saved === 'object' && typeof saved.uid === 'string' && saved.uid) {
+      const customName = getSavedCustomName(saved.uid) || saved.customName || '';
+      currentUser = {
+        uid: saved.uid,
+        email: saved.email || '',
+        displayName: customName || saved.displayName || '',
+        photoURL: saved.photoURL || '',
+        customName,
+      };
+    } else {
+      currentUser = null;
+    }
+  }
+
+  function notifyListeners() {
+    for (const fn of listeners) {
+      try {
+        fn(currentUser);
+      } catch {
+        // Isolate listener errors
+      }
+    }
+  }
+
+  /**
+   * Decodes the payload segment of a JWT using UTF-8-safe base64url decoding.
+   */
+  function decodeJwtPayload(token) {
+    if (typeof token !== 'string') {
+      throw new Error('Invalid credential token.');
+    }
+    const parts = token.split('.');
+    if (parts.length !== 3 || !parts[1]) {
+      throw new Error('Malformed JWT credential.');
+    }
+    let base64 = parts[1].replace(/-/g, '+').replace(/_/g, '/');
+    const pad = base64.length % 4;
+    if (pad) {
+      base64 += '='.repeat(4 - pad);
+    }
+    const binary = atob(base64);
+    const bytes = new Uint8Array(binary.length);
+    for (let i = 0; i < binary.length; i++) {
+      bytes[i] = binary.charCodeAt(i);
+    }
+    const jsonStr = new TextDecoder().decode(bytes);
+    return JSON.parse(jsonStr);
+  }
+
+  function handleCredentialResponse(response) {
+    if (!response || !response.credential) return;
+    const payload = decodeJwtPayload(response.credential);
+    const uid = String(payload.sub || '');
+    if (!uid) return;
+
+    const customName = getSavedCustomName(uid);
+    const baseName = String(payload.name || '');
+    currentUser = {
+      uid,
+      email: String(payload.email || ''),
+      displayName: customName || baseName,
+      photoURL: String(payload.picture || ''),
+      customName,
     };
-    if (typeof displayName === 'string' && displayName.trim()) {
-      payload.displayName = displayName.trim().slice(0, 40);
-    }
-    if (stats && typeof stats === 'object') {
-      payload.stats = stats;
-    }
-    if (Array.isArray(customQuizzes)) {
-      payload.customQuizzes = customQuizzes.slice(0, 50);
-    }
-    await setDoc(doc(db, 'users', uid), payload, { merge: true });
-    return true;
-  } catch {
-    return false;
-  }
-}
-
-async function publishCloudScore(entry) {
-  if (!db || !sdk || !currentUser) return null;
-  try {
-    const { collection, addDoc } = sdk.fsMod;
-    const docPayload = {
+    safeWriteJson(USER_KEY, {
       uid: currentUser.uid,
-      name: (entry.name || currentUser.displayName || 'Player').trim().slice(0, 30) || 'Player',
-      mode: ['survival', 'classic', 'daily'].includes(entry.mode) ? entry.mode : 'survival',
-      score: Math.max(0, Math.min(500000, Math.round(Number(entry.score) || 0))),
-      correct: Math.max(0, Math.round(Number(entry.correct) || 0)),
-      total: Math.max(0, Math.round(Number(entry.total) || 0)),
-      accuracy: Math.max(0, Math.min(100, Math.round(Number(entry.accuracy) || 0))),
-      streak: Math.max(0, Math.round(Number(entry.streak) || 0)),
-      category: String(entry.category || 'all'),
-      categoryLabel: String(entry.categoryLabel || ''),
-      difficulty: String(entry.difficulty || 'all'),
-      date: entry.date || new Date().toISOString(),
+      email: currentUser.email,
+      displayName: baseName || currentUser.displayName,
+      photoURL: currentUser.photoURL,
+      customName,
+    });
+    notifyListeners();
+  }
+
+  function isConfigured() {
+    return Boolean(window.QuizGoogleConfig && window.QuizGoogleConfig.isConfigured());
+  }
+
+  function waitForGoogleGsi(maxAttempts = 30, intervalMs = 200) {
+    return new Promise((resolve) => {
+      if (window.google && window.google.accounts && window.google.accounts.id) {
+        resolve(true);
+        return;
+      }
+      let attempts = 0;
+      const timer = window.setInterval(() => {
+        attempts += 1;
+        if (window.google && window.google.accounts && window.google.accounts.id) {
+          window.clearInterval(timer);
+          resolve(true);
+        } else if (attempts >= maxAttempts) {
+          window.clearInterval(timer);
+          resolve(false);
+        }
+      }, intervalMs);
+    });
+  }
+
+  async function initInternal(force = false) {
+    restoreSession();
+    notifyListeners();
+
+    if (!isConfigured()) {
+      initializedClientId = null;
+      return false;
+    }
+
+    const clientId = window.QuizGoogleConfig.getClientId();
+    if (!force && initializedClientId === clientId) {
+      return true;
+    }
+
+    const ready = await waitForGoogleGsi();
+    if (!ready) {
+      return false;
+    }
+
+    window.google.accounts.id.initialize({
+      client_id: clientId,
+      callback: handleCredentialResponse,
+      auto_select: false,
+    });
+    initializedClientId = clientId;
+    return true;
+  }
+
+  function init() {
+    if (!initPromise) {
+      initPromise = initInternal(false).catch(() => false);
+    }
+    return initPromise;
+  }
+
+  function reinitialize() {
+    initializedClientId = null;
+    initPromise = initInternal(true).catch(() => false);
+    return initPromise;
+  }
+
+  function renderSignInButton(containerEl, theme) {
+    if (!containerEl) return false;
+    containerEl.innerHTML = '';
+
+    if (!isConfigured()) {
+      return false;
+    }
+
+    if (
+      initializedClientId === window.QuizGoogleConfig.getClientId()
+      && window.google
+      && window.google.accounts
+      && window.google.accounts.id
+    ) {
+      window.google.accounts.id.renderButton(containerEl, {
+        theme: theme === 'dark' ? 'filled_black' : 'outline',
+        size: 'large',
+        type: 'standard',
+        shape: 'pill',
+        text: 'continue_with',
+        width: 320,
+      });
+      return true;
+    }
+
+    init().then((ok) => {
+      if (ok && isConfigured() && window.google && window.google.accounts && window.google.accounts.id) {
+        containerEl.innerHTML = '';
+        window.google.accounts.id.renderButton(containerEl, {
+          theme: theme === 'dark' ? 'filled_black' : 'outline',
+          size: 'large',
+          type: 'standard',
+          shape: 'pill',
+          text: 'continue_with',
+          width: 320,
+        });
+      }
+    });
+    return false;
+  }
+
+  function getUser() {
+    return currentUser;
+  }
+
+  function onChange(listener) {
+    if (typeof listener !== 'function') return () => {};
+    listeners.add(listener);
+    listener(currentUser);
+    return () => listeners.delete(listener);
+  }
+
+  function updateDisplayName(newName) {
+    if (!currentUser) {
+      throw new Error('No user is signed in.');
+    }
+    const cleanName = (newName || '').trim().slice(0, 40);
+    if (!cleanName) {
+      throw new Error('Display name cannot be empty.');
+    }
+    saveCustomName(currentUser.uid, cleanName);
+    currentUser = {
+      ...currentUser,
+      displayName: cleanName,
+      customName: cleanName,
     };
-    const docRef = await addDoc(collection(db, 'leaderboard'), docPayload);
-    return { id: docRef.id, ...docPayload };
-  } catch {
-    return null;
+    const saved = safeReadJson(USER_KEY, {});
+    safeWriteJson(USER_KEY, { ...saved, customName: cleanName });
+    notifyListeners();
+    return currentUser;
   }
-}
 
-async function fetchCloudLeaderboard(maxCount = 50) {
-  if (!isConfigured()) return [];
-  try {
-    await init();
-  } catch {
-    return [];
+  function signOutUser() {
+    try {
+      if (window.google && window.google.accounts && window.google.accounts.id) {
+        window.google.accounts.id.disableAutoSelect();
+      }
+    } catch {
+      // Ignore GIS cleanup errors
+    }
+    try {
+      window.localStorage.removeItem(USER_KEY);
+    } catch {
+      // Ignore storage errors
+    }
+    currentUser = null;
+    notifyListeners();
   }
-  if (!db || !sdk) return [];
-  try {
-    const { collection, query, orderBy, limit, getDocs } = sdk.fsMod;
-    const q = query(collection(db, 'leaderboard'), orderBy('score', 'desc'), limit(maxCount));
-    const snap = await getDocs(q);
-    return snap.docs.map((d) => ({ id: d.id, ...d.data(), isCloud: true }));
-  } catch {
-    return [];
-  }
-}
 
-function mapAuthError(err) {
-  const code = err && err.code ? String(err.code) : '';
-  switch (code) {
-    case 'auth/invalid-credential':
-    case 'auth/wrong-password':
-    case 'auth/user-not-found':
-      return 'Incorrect email or password. Please check your credentials and try again.';
-    case 'auth/email-already-in-use':
-      return 'An account with this email already exists. Try signing in instead.';
-    case 'auth/weak-password':
-      return 'Password is too weak. Please use at least 6 characters.';
-    case 'auth/invalid-email':
-      return 'Please enter a valid email address.';
-    case 'auth/popup-closed-by-user':
-      return 'Sign-in popup was closed before completing.';
-    case 'auth/popup-blocked':
-      return 'Browser blocked the sign-in popup. Please allow popups for this site and try again.';
-    case 'auth/unauthorized-domain':
-      return 'This domain is not authorized in Firebase. Add harishastrokid-dev.github.io (and localhost) in Firebase Console → Authentication → Settings → Authorized domains.';
-    case 'auth/operation-not-allowed':
-      return 'This sign-in method is not enabled yet in Firebase Console → Authentication → Sign-in method.';
-    case 'auth/too-many-requests':
-      return 'Too many attempts. Please wait a moment and try again.';
-    case 'auth/network-request-failed':
-      return 'Network error while contacting Firebase. Check your internet connection.';
-    default:
-      return (err && err.message) ? err.message : 'Authentication failed. Please try again.';
-  }
-}
+  restoreSession();
 
-window.QuizAuth = {
-  init,
-  reinitialize,
-  isConfigured,
-  isCloudDbReady,
-  getUser,
-  onChange,
-  signInWithGoogle,
-  signInWithEmail,
-  signUpWithEmail,
-  sendPasswordReset,
-  updateDisplayName,
-  signOutUser,
-  loadUserCloudData,
-  saveUserCloudData,
-  publishCloudScore,
-  fetchCloudLeaderboard,
-  mapAuthError,
-};
-
-if (isConfigured()) {
-  init().catch(() => {});
-}
-
-window.dispatchEvent(new CustomEvent('quizauth:ready'));
+  return {
+    init,
+    reinitialize,
+    isConfigured,
+    getUser,
+    onChange,
+    renderSignInButton,
+    updateDisplayName,
+    signOutUser,
+    decodeJwtPayload,
+  };
+})();

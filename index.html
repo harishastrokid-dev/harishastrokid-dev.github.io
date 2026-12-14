@@ -10,9 +10,10 @@
   <script defer src="js/storage.js"></script>
   <script defer src="js/sound.js"></script>
   <script defer src="js/confetti.js"></script>
-  <script defer src="js/firebase-config.js"></script>
+  <script defer src="js/google-config.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script defer src="js/auth.js"></script>
   <script defer src="js/app.js"></script>
-  <script type="module" src="js/auth.js"></script>
 </head>
 <body>
   <canvas id="confetti-canvas" class="confetti-canvas" aria-hidden="true"></canvas>
@@ -658,10 +659,7 @@
             <h1 id="leaderboard-page-title" class="page-title">Leaderboard &amp; Stats</h1>
             <p class="page-subtitle">Track your lifetime accuracy, highest survival streaks, category mastery, and unlockable badges.</p>
           </div>
-          <div class="lb-header-actions">
-            <span id="lb-source-badge" class="muted-chip">Local Scores</span>
-            <button type="button" id="lb-clear-scores-btn" class="btn btn-danger-ghost btn-sm">Clear Leaderboard</button>
-          </div>
+          <button type="button" id="lb-clear-scores-btn" class="btn btn-danger-ghost btn-sm">Clear Leaderboard</button>
         </div>
 
         <!-- Lifetime Overview Cards -->
@@ -904,13 +902,13 @@
     </div>
   </footer>
 
-  <!-- ==================== AUTHENTICATION MODAL ==================== -->
+  <!-- ==================== GOOGLE SIGN-IN MODAL ==================== -->
   <div id="auth-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
     <div class="modal-card auth-modal-card">
       <div class="modal-header">
         <div>
-          <h2 id="auth-modal-title" class="modal-title">Sign In to TriviaPulse</h2>
-          <p class="modal-subtitle">Sync your stats, badges, custom quizzes, and scores across devices</p>
+          <h2 id="auth-modal-title" class="modal-title">Sign In with Google</h2>
+          <p class="modal-subtitle">Use your Google account to save your profile, stats, badges, and custom quizzes</p>
         </div>
         <button type="button" id="close-auth-modal-btn" class="icon-btn" aria-label="Close Sign In Modal">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -920,77 +918,32 @@
       </div>
 
       <div class="modal-body">
-        <!-- Setup Notice shown when js/firebase-config.js still has placeholder values -->
-        <div id="firebase-setup-notice" class="setup-notice-box hidden">
-          <div class="setup-notice-title">Firebase Setup Required for Cloud Login</div>
+        <!-- Setup Notice shown when js/google-config.js still has placeholder Client ID -->
+        <div id="google-setup-notice" class="setup-notice-box hidden">
+          <div class="setup-notice-title">Google OAuth Client ID Required</div>
           <ol class="setup-steps">
-            <li>Create a Web App in the <a href="https://console.firebase.google.com/" target="_blank" rel="noopener noreferrer">Firebase Console</a>.</li>
-            <li>Enable <strong>Email/Password</strong> &amp; <strong>Google</strong> in Authentication, and add <code>harishastrokid-dev.github.io</code> under <em>Authorized domains</em>.</li>
-            <li>Paste your <code>firebaseConfig</code> into <code>js/firebase-config.js</code> (or test right now below).</li>
+            <li>Open <a href="https://console.cloud.google.com/apis/credentials" target="_blank" rel="noopener noreferrer">Google Cloud Console → Credentials</a> and create an <strong>OAuth client ID</strong> (<em>Web application</em>).</li>
+            <li>Add <code>https://harishastrokid-dev.github.io</code> (and <code>http://localhost</code> for local testing) under <em>Authorized JavaScript origins</em>.</li>
+            <li>Paste your Client ID (<code>...apps.googleusercontent.com</code>) into <code>js/google-config.js</code> — or test it below right now.</li>
           </ol>
           <details class="setup-paste-details">
-            <summary>Quick Test: Paste Firebase Config Here</summary>
-            <form id="firebase-paste-form" class="form-stack">
-              <textarea id="firebase-config-textarea" class="text-input textarea-input" rows="4" placeholder='Paste const firebaseConfig = { apiKey: "...", authDomain: "...", projectId: "...", appId: "..." };'></textarea>
+            <summary>Quick Test: Paste Google Client ID Here</summary>
+            <form id="google-clientid-form" class="form-stack">
+              <input type="text" id="google-clientid-input" class="text-input" placeholder="1234567890-abc.apps.googleusercontent.com" />
               <div class="setup-paste-actions">
-                <button type="submit" id="firebase-paste-save-btn" class="btn btn-primary btn-sm">Save &amp; Connect</button>
-                <button type="button" id="firebase-paste-clear-btn" class="btn btn-ghost btn-sm">Clear Override</button>
+                <button type="submit" id="google-clientid-save-btn" class="btn btn-primary btn-sm">Save &amp; Connect</button>
+                <button type="button" id="google-clientid-clear-btn" class="btn btn-ghost btn-sm">Clear Override</button>
               </div>
             </form>
           </details>
         </div>
 
-        <div class="auth-tabs" role="tablist">
-          <button type="button" id="auth-tab-signin" class="auth-tab active" role="tab" aria-selected="true">Sign In</button>
-          <button type="button" id="auth-tab-signup" class="auth-tab" role="tab" aria-selected="false">Create Account</button>
-        </div>
-
-        <button type="button" id="google-signin-btn" class="google-btn">
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-            <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
-            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/>
-            <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/>
-            <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/>
-          </svg>
-          <span>Continue with Google</span>
-        </button>
-
-        <div class="auth-divider"><span>or continue with email</span></div>
-
         <div id="auth-error-box" class="auth-alert hidden" role="alert"></div>
 
-        <!-- Sign In Form -->
-        <form id="signin-form" class="form-stack">
-          <div class="field-group">
-            <label class="field-label" for="signin-email">Email</label>
-            <input type="email" id="signin-email" class="text-input" placeholder="you@example.com" autocomplete="email" required />
-          </div>
-          <div class="field-group">
-            <div class="field-label-row">
-              <label class="field-label" for="signin-password">Password</label>
-              <button type="button" id="forgot-password-btn" class="text-link-btn field-link">Forgot password?</button>
-            </div>
-            <input type="password" id="signin-password" class="text-input" placeholder="••••••••" autocomplete="current-password" required />
-          </div>
-          <button type="submit" id="signin-submit-btn" class="btn btn-primary btn-block">Sign In</button>
-        </form>
-
-        <!-- Sign Up Form -->
-        <form id="signup-form" class="form-stack hidden">
-          <div class="field-group">
-            <label class="field-label" for="signup-name">Display Name</label>
-            <input type="text" id="signup-name" class="text-input" placeholder="Your leaderboard name" maxlength="40" autocomplete="name" required />
-          </div>
-          <div class="field-group">
-            <label class="field-label" for="signup-email">Email</label>
-            <input type="email" id="signup-email" class="text-input" placeholder="you@example.com" autocomplete="email" required />
-          </div>
-          <div class="field-group">
-            <label class="field-label" for="signup-password">Password</label>
-            <input type="password" id="signup-password" class="text-input" placeholder="At least 6 characters" minlength="6" autocomplete="new-password" required />
-          </div>
-          <button type="submit" id="signup-submit-btn" class="btn btn-primary btn-block">Create Account</button>
-        </form>
+        <div id="google-btn-slot" class="google-btn-slot"></div>
+        <p id="google-unconfigured-hint" class="google-unconfigured-hint hidden">
+          Configure your Google OAuth Client ID above to render the Google Sign-In button.
+        </p>
 
         <div class="auth-guest-row">
           <button type="button" id="continue-guest-btn" class="btn btn-ghost btn-sm btn-block">Continue as Guest</button>
@@ -1005,7 +958,7 @@
       <div class="modal-header">
         <div>
           <h2 id="account-modal-title" class="modal-title">Your Account</h2>
-          <p class="modal-subtitle">Manage your profile and cloud sync</p>
+          <p class="modal-subtitle">Signed in with Google</p>
         </div>
         <button type="button" id="close-account-modal-btn" class="icon-btn" aria-label="Close Account Modal">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1020,7 +973,7 @@
           <div class="account-profile-info">
             <div id="account-display-name" class="account-name">Player</div>
             <div id="account-email" class="account-email">player@example.com</div>
-            <span id="account-sync-pill" class="sync-pill">Cloud Sync Ready</span>
+            <span id="account-sync-pill" class="sync-pill">Google Account</span>
           </div>
         </div>
 
