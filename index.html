@@ -7,6 +7,7 @@
   <meta name="description" content="Play TriviaPulse: endless Until You Lose trivia, daily challenges, 6 categories, custom quiz builder, achievements, and high score leaderboards." />
   <link rel="stylesheet" href="css/styles.css" />
   <script defer src="js/questions.js"></script>
+  <script defer src="js/web-facts.js"></script>
   <script defer src="js/storage.js"></script>
   <script defer src="js/sound.js"></script>
   <script defer src="js/confetti.js"></script>
@@ -176,7 +177,7 @@
 
             <div class="mini-highlights-row">
               <div class="mini-highlight">
-                <span class="mini-hl-num">90</span>
+                <span id="home-total-questions-num" class="mini-hl-num">90</span>
                 <span class="mini-hl-label">Curated Questions</span>
               </div>
               <div class="mini-highlight">
@@ -188,6 +189,26 @@
                 <span class="mini-hl-label">Survival Loop</span>
               </div>
             </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Daily Web Facts Section -->
+      <div class="section-band section-band-alt" id="web-facts-band">
+        <div class="container">
+          <div class="band-header">
+            <div>
+              <span class="eyebrow">Daily Web Discovery</span>
+              <h2 class="band-title">Fresh Facts Searched Today</h2>
+            </div>
+            <div class="web-facts-header-actions">
+              <span id="web-facts-status-chip" class="muted-chip">Searching web...</span>
+              <button type="button" id="refresh-web-facts-btn" class="btn btn-outline btn-sm">Search Web Now</button>
+              <button type="button" id="play-web-facts-btn" class="btn btn-primary btn-sm">Play Today's Web Trivia</button>
+            </div>
+          </div>
+          <div id="web-facts-grid" class="web-facts-grid">
+            <!-- Populated by app.js -->
           </div>
         </div>
       </div>
@@ -402,7 +423,10 @@
 
           <article id="question-card" class="panel-card question-card">
             <div class="question-meta-row">
-              <span id="question-difficulty-badge" class="diff-badge diff-easy">Easy</span>
+              <div class="question-badges-left">
+                <span id="question-difficulty-badge" class="diff-badge diff-easy">Easy</span>
+                <span id="question-web-badge" class="web-fact-badge hidden">Fresh from Web</span>
+              </div>
               <span id="question-topic-tag" class="topic-tag">Science &amp; Nature</span>
             </div>
 
@@ -419,6 +443,7 @@
                 <span id="feedback-points" class="feedback-points">+120 pts</span>
               </div>
               <p id="feedback-explanation" class="feedback-explanation"></p>
+              <a id="feedback-source-link" class="source-link hidden" target="_blank" rel="noopener noreferrer">Read source on Wikipedia ↗</a>
               <div class="feedback-actions">
                 <span class="shortcut-hint">Press <kbd>Enter</kbd> or <kbd>Space</kbd> to continue</span>
                 <button type="button" id="next-question-btn" class="btn btn-primary">
@@ -782,6 +807,20 @@
                 <span class="switch-track"><span class="switch-thumb"></span></span>
                 <span id="settings-timer-label" class="switch-text">On</span>
               </button>
+            </div>
+
+            <div class="setting-row">
+              <div class="setting-info">
+                <div class="setting-title">Daily Web Fact Search</div>
+                <div class="setting-desc">Automatically fetch fresh daily facts &amp; trivia from Open Trivia DB and Wikipedia.</div>
+              </div>
+              <div class="setting-controls-inline">
+                <button type="button" id="settings-refresh-web-btn" class="btn btn-outline btn-sm">Search Now</button>
+                <button type="button" id="settings-webfacts-switch" class="switch-btn active" role="switch" aria-checked="true" aria-label="Toggle Daily Web Fact Search">
+                  <span class="switch-track"><span class="switch-thumb"></span></span>
+                  <span id="settings-webfacts-label" class="switch-text">On</span>
+                </button>
+              </div>
             </div>
           </div>
         </div>

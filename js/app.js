@@ -6,11 +6,15 @@
   const {
     CATEGORIES,
     QUESTIONS,
+    setWebQuestions,
+    getWebQuestions,
+    getAllQuestions,
     getCategoryById,
     countQuestions,
     getTodayKey,
     getDailyQuestions,
   } = window.QuizData;
+  const WebFacts = window.QuizWebFacts;
   const Storage = window.QuizStorage;
   const Sound = window.QuizSound;
   const Confetti = window.QuizConfetti;
@@ -88,6 +92,11 @@
     homeStatStreak: $('home-stat-streak'),
     homeStatGames: $('home-stat-games'),
     homeStatBadges: $('home-stat-badges'),
+    homeTotalQuestionsNum: $('home-total-questions-num'),
+    webFactsStatusChip: $('web-facts-status-chip'),
+    refreshWebFactsBtn: $('refresh-web-facts-btn'),
+    playWebFactsBtn: $('play-web-facts-btn'),
+    webFactsGrid: $('web-facts-grid'),
     homeCategoriesGrid: $('home-categories-grid'),
 
     // Play Arena Setup
@@ -119,6 +128,7 @@
     timerSeconds: $('timer-seconds'),
     quizProgressBar: $('quiz-progress-bar'),
     questionDifficultyBadge: $('question-difficulty-badge'),
+    questionWebBadge: $('question-web-badge'),
     questionTopicTag: $('question-topic-tag'),
     questionText: $('question-text'),
     optionsList: $('options-list'),
@@ -127,6 +137,7 @@
     feedbackHeading: $('feedback-heading'),
     feedbackPoints: $('feedback-points'),
     feedbackExplanation: $('feedback-explanation'),
+    feedbackSourceLink: $('feedback-source-link'),
     nextQuestionBtn: $('next-question-btn'),
     nextBtnLabel: $('next-btn-label'),
 
@@ -233,6 +244,9 @@
     settingsSoundLabel: $('settings-sound-label'),
     settingsTimerSwitch: $('settings-timer-switch'),
     settingsTimerLabel: $('settings-timer-label'),
+    settingsWebfactsSwitch: $('settings-webfacts-switch'),
+    settingsWebfactsLabel: $('settings-webfacts-label'),
+    settingsRefreshWebBtn: $('settings-refresh-web-btn'),
     accountThemeSwitch: $('account-theme-switch'),
     accountThemeLabel: $('account-theme-label'),
   };
@@ -253,6 +267,9 @@
     questionCount: prefs.questionCount || 10,
     timerEnabled: prefs.timerEnabled !== false,
     soundEnabled: prefs.soundEnabled !== false,
+    webFactsEnabled: prefs.webFactsEnabled !== false,
+    webFactsData: null,
+    webOnlyRun: false,
     theme: prefs.theme === 'dark' ? 'dark' : 'light',
 
     // Active run
@@ -400,6 +417,125 @@
     els.settingsTimerLabel.textContent = state.timerEnabled ? 'On' : 'Off';
 
     Storage.savePrefs({ timerEnabled: state.timerEnabled });
+  }
+
+  function applyWebFactsPref(enabled) {
+    state.webFactsEnabled = Boolean(enabled);
+    els.settingsWebfactsSwitch.classList.toggle('active', state.webFactsEnabled);
+    els.settingsWebfactsSwitch.setAttribute('aria-checked', String(state.webFactsEnabled));
+    els.settingsWebfactsLabel.textContent = state.webFactsEnabled ? 'On' : 'Off';
+    Storage.savePrefs({ webFactsEnabled: state.webFactsEnabled });
+
+    if (state.webFactsEnabled && state.webFactsData && Array.isArray(state.webFactsData.questions)) {
+      setWebQuestions(state.webFactsData.questions);
+    } else if (!state.webFactsEnabled) {
+      setWebQuestions([]);
+    }
+
+    updateTotalQuestionsHighlight();
+    refreshActivePageView();
+  }
+
+  function updateTotalQuestionsHighlight() {
+    const total = getAllQuestions(state.webFactsEnabled).length;
+    els.homeTotalQuestionsNum.textContent = String(total);
+  }
+
+  function renderWebFactsSection() {
+    const data = state.webFactsData;
+    const facts = data && Array.isArray(data.facts) ? data.facts : [];
+    const webQCount = getWebQuestions().length;
+
+    updateTotalQuestionsHighlight();
+
+    if (!state.webFactsEnabled) {
+      els.webFactsStatusChip.textContent = 'Web search paused in Settings';
+    } else if (data) {
+      els.webFactsStatusChip.textContent = `${data.date} • ${webQCount} web Qs (${data.origin})`;
+    } else {
+      els.webFactsStatusChip.textContent = 'Searching web...';
+    }
+
+    els.playWebFactsBtn.disabled = !state.webFactsEnabled || webQCount === 0;
+    els.webFactsGrid.innerHTML = '';
+
+    if (facts.length === 0) {
+      const empty = document.createElement('div');
+      empty.className = 'panel-card empty-state';
+      empty.style.gridColumn = '1 / -1';
+      empty.textContent = 'Daily web facts will appear here once connected to the internet (click "Search Web Now").';
+      els.webFactsGrid.appendChild(empty);
+      return;
+    }
+
+    facts.slice(0, 6).forEach((fact) => {
+      const card = document.createElement('article');
+      card.className = 'web-fact-card';
+
+      const yearBadge = document.createElement('span');
+      yearBadge.className = 'web-fact-year';
+      yearBadge.textContent = fact.year ? `On This Day • ${fact.year}` : 'Daily Fact';
+
+      const title = document.createElement('h3');
+      title.className = 'web-fact-title';
+      title.textContent = fact.title || 'Historic Highlight';
+
+      const summary = document.createElement('p');
+      summary.className = 'web-fact-summary';
+      summary.textContent = fact.summary || '';
+
+      card.append(yearBadge, title, summary);
+
+      if (fact.url && /^https:\/\//i.test(fact.url)) {
+        const link = document.createElement('a');
+        link.className = 'web-fact-link';
+        link.href = fact.url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = 'Read on Wikipedia ↗';
+        card.appendChild(link);
+      }
+
+      els.webFactsGrid.appendChild(card);
+    });
+  }
+
+  async function loadWebFacts(forceRefresh = false) {
+    if (!WebFacts) return;
+    els.refreshWebFactsBtn.disabled = true;
+    els.refreshWebFactsBtn.textContent = 'Searching...';
+    els.settingsRefreshWebBtn.disabled = true;
+    els.settingsRefreshWebBtn.textContent = 'Searching...';
+    if (forceRefresh) {
+      els.webFactsStatusChip.textContent = 'Searching OpenTDB & Wikipedia...';
+    }
+
+    try {
+      const data = await WebFacts.loadDailyWebFacts({ forceRefresh });
+      state.webFactsData = data;
+      if (!state.webFactsEnabled) {
+        setWebQuestions([]);
+      }
+      renderWebFactsSection();
+      refreshActivePageView();
+      if (forceRefresh) {
+        showToast(
+          'Web Search Complete',
+          `Loaded ${data.facts.length} daily facts and ${getWebQuestions().length} fresh web questions.`,
+          'success'
+        );
+      }
+    } catch {
+      renderWebFactsSection();
+      if (forceRefresh) {
+        showToast('Web Search Unavailable', 'Could not reach live trivia APIs right now.', 'warning');
+      }
+    } finally {
+      els.refreshWebFactsBtn.disabled = false;
+      els.refreshWebFactsBtn.textContent = 'Search Web Now';
+      els.settingsRefreshWebBtn.disabled = false;
+      els.settingsRefreshWebBtn.textContent = 'Search Now';
+    }
   }
 
   // ======================== GOOGLE AUTH & PROFILE ========================
@@ -600,12 +736,13 @@
     });
   }
 
-  function launchQuickRun({ mode = 'survival', category = 'all', customQuizId = null, difficulty = 'all' } = {}) {
+  function launchQuickRun({ mode = 'survival', category = 'all', customQuizId = null, difficulty = 'all', webOnly = false } = {}) {
     if (!canLeaveActiveQuiz()) return;
     state.mode = mode;
     state.category = customQuizId ? 'custom' : category;
     state.customQuizId = customQuizId;
     state.difficulty = difficulty;
+    state.webOnlyRun = Boolean(webOnly);
     Storage.savePrefs({ mode: mode === 'daily' ? state.mode : mode, category: state.category });
     navigateTo('play', { skipConfirm: true, arenaSubView: 'quiz' });
     startQuiz();
@@ -635,11 +772,13 @@
     els.dailyStatusPill.classList.toggle('done', dailyDone);
     els.cardDailyStartBtn.textContent = dailyDone ? 'Replay Today\'s Challenge' : 'Launch Today\'s Challenge';
 
+    renderWebFactsSection();
+
     // Featured 6 categories (exclude 'all')
     els.homeCategoriesGrid.innerHTML = '';
     const subjectCats = CATEGORIES.filter((c) => c.id !== 'all');
     subjectCats.forEach((cat) => {
-      const count = countQuestions(cat.id, 'all');
+      const count = countQuestions(cat.id, 'all', state.webFactsEnabled);
       const best = Storage.getBestScoreForCategory(cat.id);
       const card = document.createElement('article');
       card.className = 'showcase-card';
@@ -677,7 +816,7 @@
 
     // Built-in categories
     for (const cat of CATEGORIES) {
-      const count = countQuestions(cat.id, state.difficulty);
+      const count = countQuestions(cat.id, state.difficulty, state.webFactsEnabled);
       const best = Storage.getBestScoreForCategory(cat.id);
       const selected = !state.customQuizId && state.category === cat.id;
 
@@ -787,7 +926,7 @@
       ? 10
       : customPack
         ? customPack.questions.length
-        : countQuestions(state.category, state.difficulty);
+        : countQuestions(state.category, state.difficulty, state.webFactsEnabled);
 
     els.availableCountBadge.textContent = `${available} question${available === 1 ? '' : 's'} ready`;
 
@@ -831,8 +970,12 @@
   }
 
   function buildMatchingPool() {
+    if (state.webOnlyRun) {
+      const webPool = getWebQuestions();
+      return webPool.length > 0 ? webPool : getAllQuestions(true);
+    }
     if (state.mode === 'daily') {
-      return getDailyQuestions(10);
+      return getDailyQuestions(10, state.webFactsEnabled);
     }
     const customPack = getActiveCustomPack();
     if (customPack) {
@@ -843,7 +986,7 @@
         customPackTitle: customPack.title,
       }));
     }
-    return QUESTIONS.filter((q) => {
+    return getAllQuestions(state.webFactsEnabled).filter((q) => {
       const matchCat = state.category === 'all' || q.category === state.category;
       const matchDiff = state.difficulty === 'all' || q.difficulty === state.difficulty;
       return matchCat && matchDiff;
@@ -851,7 +994,16 @@
   }
 
   function refillDeck(avoidId) {
-    const fresh = state.mode === 'daily' ? state.pool.slice() : shuffle(state.pool);
+    let fresh;
+    if (state.mode === 'daily') {
+      fresh = state.pool.slice();
+    } else if (state.mode === 'survival' && !state.webOnlyRun) {
+      const webPart = shuffle(state.pool.filter((q) => q.isWebFact));
+      const basePart = shuffle(state.pool.filter((q) => !q.isWebFact));
+      fresh = [...webPart, ...basePart];
+    } else {
+      fresh = shuffle(state.pool);
+    }
     if (state.mode !== 'daily' && fresh.length > 1 && avoidId && fresh[0].id === avoidId) {
       const swapIdx = fresh.length - 1;
       [fresh[0], fresh[swapIdx]] = [fresh[swapIdx], fresh[0]];
@@ -885,11 +1037,13 @@
     state.scoreSavedForRun = false;
 
     const customPack = getActiveCustomPack();
-    els.hudCategoryPill.textContent = state.mode === 'daily'
-      ? 'Daily Mix'
-      : customPack
-        ? customPack.title
-        : getCategoryById(state.category).shortName;
+    els.hudCategoryPill.textContent = state.webOnlyRun
+      ? 'Today\'s Web Facts'
+      : state.mode === 'daily'
+        ? 'Daily Mix'
+        : customPack
+          ? customPack.title
+          : getCategoryById(state.category).shortName;
 
     els.hudModePill.textContent = state.mode === 'survival'
       ? 'Until You Lose'
@@ -952,6 +1106,12 @@
     const diff = q.difficulty || 'medium';
     els.questionDifficultyBadge.textContent = capitalize(diff);
     els.questionDifficultyBadge.className = `diff-badge diff-${diff}`;
+    if (q.isWebFact) {
+      els.questionWebBadge.textContent = q.source || 'Fresh from Web';
+      els.questionWebBadge.classList.remove('hidden');
+    } else {
+      els.questionWebBadge.classList.add('hidden');
+    }
     els.questionTopicTag.textContent = q.customPackTitle || getCategoryById(q.category).name;
     els.questionText.textContent = q.question;
 
@@ -981,6 +1141,7 @@
 
     els.feedbackBox.classList.add('hidden');
     els.feedbackBox.classList.remove('is-correct', 'is-wrong');
+    els.feedbackSourceLink.classList.add('hidden');
   }
 
   function startTimer() {
@@ -1128,6 +1289,13 @@
     }
 
     els.feedbackExplanation.textContent = q.explanation || 'Keep going!';
+    if (q.sourceUrl && /^https:\/\//i.test(q.sourceUrl)) {
+      els.feedbackSourceLink.href = q.sourceUrl;
+      els.feedbackSourceLink.textContent = `Read source on ${q.source || 'Web'} ↗`;
+      els.feedbackSourceLink.classList.remove('hidden');
+    } else {
+      els.feedbackSourceLink.classList.add('hidden');
+    }
     const isLastStep = state.runEnded || (state.mode !== 'survival' && state.questionNumber >= state.totalPlanned);
     els.nextBtnLabel.textContent = isLastStep ? 'See Final Results' : 'Next Question';
     els.nextQuestionBtn.focus({ preventScroll: true });
@@ -1331,10 +1499,10 @@
       els.categoriesExplorerGrid.innerHTML = `<div class="empty-state">No built-in categories match "${query}".</div>`;
     } else {
       filteredCats.forEach((cat) => {
-        const total = countQuestions(cat.id, 'all');
-        const easy = countQuestions(cat.id, 'easy');
-        const med = countQuestions(cat.id, 'medium');
-        const hard = countQuestions(cat.id, 'hard');
+        const total = countQuestions(cat.id, 'all', state.webFactsEnabled);
+        const easy = countQuestions(cat.id, 'easy', state.webFactsEnabled);
+        const med = countQuestions(cat.id, 'medium', state.webFactsEnabled);
+        const hard = countQuestions(cat.id, 'hard', state.webFactsEnabled);
         const best = Storage.getBestScoreForCategory(cat.id);
         const catStat = stats.categoryStats[cat.id];
         const acc = catStat && catStat.answered > 0
@@ -1891,6 +2059,27 @@
       }
     });
 
+    els.settingsWebfactsSwitch.addEventListener('click', () => {
+      Sound.playClick();
+      applyWebFactsPref(!state.webFactsEnabled);
+    });
+
+    els.refreshWebFactsBtn.addEventListener('click', () => {
+      Sound.playClick();
+      if (!state.webFactsEnabled) applyWebFactsPref(true);
+      loadWebFacts(true);
+    });
+
+    els.settingsRefreshWebBtn.addEventListener('click', () => {
+      Sound.playClick();
+      if (!state.webFactsEnabled) applyWebFactsPref(true);
+      loadWebFacts(true);
+    });
+
+    els.playWebFactsBtn.addEventListener('click', () => {
+      launchQuickRun({ mode: 'survival', category: 'all', webOnly: true });
+    });
+
     // Quick Play CTA buttons
     els.navQuickPlayBtn.addEventListener('click', () => launchQuickRun({ mode: 'survival', category: 'all' }));
     els.heroPlaySurvivalBtn.addEventListener('click', () => launchQuickRun({ mode: 'survival', category: 'all' }));
@@ -1944,12 +2133,16 @@
       syncArenaSetupControls();
     });
 
-    els.startQuizBtn.addEventListener('click', startQuiz);
+    els.startQuizBtn.addEventListener('click', () => {
+      state.webOnlyRun = false;
+      startQuiz();
+    });
 
     // Arena Active Quiz & Results
     els.quitQuizBtn.addEventListener('click', () => {
       if (!canLeaveActiveQuiz()) return;
       stopTimer();
+      state.webOnlyRun = false;
       switchArenaSubView('setup');
       syncArenaSetupControls();
     });
@@ -1959,6 +2152,7 @@
     els.playAgainBtn.addEventListener('click', startQuiz);
     els.changeSetupBtn.addEventListener('click', () => {
       Sound.playClick();
+      state.webOnlyRun = false;
       switchArenaSubView('setup');
       syncArenaSetupControls();
     });
@@ -2115,6 +2309,7 @@
     applyTheme(state.theme);
     applySound(state.soundEnabled);
     applyTimerPref(state.timerEnabled);
+    applyWebFactsPref(state.webFactsEnabled);
     bindEvents();
 
     if (window.QuizAuth) {
@@ -2125,6 +2320,8 @@
 
     const initialHash = window.location.hash.replace('#', '');
     navigateTo(resolvePageTarget(initialHash), { skipConfirm: true });
+
+    loadWebFacts(false);
   }
 
   init();

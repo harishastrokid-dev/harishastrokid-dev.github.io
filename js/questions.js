@@ -921,12 +921,45 @@ window.QuizData = (() => {
     },
   ];
 
+  let webQuestions = [];
+
+  function setWebQuestions(list) {
+    if (!Array.isArray(list)) {
+      webQuestions = [];
+      return webQuestions;
+    }
+    const basePrompts = new Set(
+      QUESTIONS.map((q) => String(q.question || '').toLowerCase().trim())
+    );
+    const seen = new Set();
+    webQuestions = list.filter((q) => {
+      if (!q || typeof q.question !== 'string' || !Array.isArray(q.options) || q.options.length !== 4) {
+        return false;
+      }
+      const norm = q.question.toLowerCase().trim();
+      if (!norm || basePrompts.has(norm) || seen.has(norm)) return false;
+      seen.add(norm);
+      return true;
+    });
+    return webQuestions;
+  }
+
+  function getWebQuestions() {
+    return webQuestions.slice();
+  }
+
+  function getAllQuestions(includeWeb = true) {
+    return includeWeb && webQuestions.length > 0
+      ? [...webQuestions, ...QUESTIONS]
+      : QUESTIONS.slice();
+  }
+
   function getCategoryById(id) {
     return CATEGORIES.find((cat) => cat.id === id) || CATEGORIES[0];
   }
 
-  function countQuestions(categoryId, difficulty) {
-    return QUESTIONS.filter((q) => {
+  function countQuestions(categoryId, difficulty, includeWeb = true) {
+    return getAllQuestions(includeWeb).filter((q) => {
       const matchCat = categoryId === 'all' || q.category === categoryId;
       const matchDiff = difficulty === 'all' || q.difficulty === difficulty;
       return matchCat && matchDiff;
@@ -944,24 +977,36 @@ window.QuizData = (() => {
     return `${y}-${m}-${d}`;
   }
 
-  function getDailyQuestions(count = 10) {
-    const key = getTodayKey();
+  function seededShuffle(list, seedKey) {
     let seed = 0;
-    for (let i = 0; i < key.length; i++) {
-      seed = (seed * 31 + key.charCodeAt(i)) >>> 0;
+    for (let i = 0; i < seedKey.length; i++) {
+      seed = (seed * 31 + seedKey.charCodeAt(i)) >>> 0;
     }
-    const pool = QUESTIONS.slice();
+    const pool = list.slice();
     for (let i = pool.length - 1; i > 0; i--) {
       seed = (seed * 1664525 + 1013904223) >>> 0;
       const j = seed % (i + 1);
       [pool[i], pool[j]] = [pool[j], pool[i]];
     }
-    return pool.slice(0, count);
+    return pool;
+  }
+
+  function getDailyQuestions(count = 10, includeWeb = true) {
+    const key = getTodayKey();
+    if (includeWeb && webQuestions.length > 0) {
+      const webPick = seededShuffle(webQuestions, `${key}-web`).slice(0, Math.min(5, count));
+      const basePick = seededShuffle(QUESTIONS, key).slice(0, Math.max(0, count - webPick.length));
+      return seededShuffle([...webPick, ...basePick], `${key}-mix`).slice(0, count);
+    }
+    return seededShuffle(QUESTIONS, key).slice(0, count);
   }
 
   return {
     CATEGORIES,
     QUESTIONS,
+    setWebQuestions,
+    getWebQuestions,
+    getAllQuestions,
     getCategoryById,
     countQuestions,
     getTodayKey,

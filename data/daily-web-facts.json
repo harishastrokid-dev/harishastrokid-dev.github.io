@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T18:45:00.000Z",
+  "sources": [
+    "Wikipedia On This Day",
+    "Open Trivia DB"
+  ],
+  "facts": [
+    {
+      "id": "fact-seed-1",
+      "year": 1911,
+      "title": "First Expedition Reaches the South Pole",
+      "summary": "Norwegian explorer Roald Amundsen and his four companions became the first humans to reach the geographic South Pole.",
+      "url": "https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "fact-seed-2",
+      "year": 1900,
+      "title": "Max Planck Introduces Quantum Theory",
+      "summary": "German physicist Max Planck presented his black-body radiation law to the German Physical Society, marking the birth of quantum physics.",
+      "url": "https://en.wikipedia.org/wiki/Planck%27s_law",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "fact-seed-3",
+      "year": 1962,
+      "title": "Mariner 2 Completes First Venus Flyby",
+      "summary": "NASA's Mariner 2 spacecraft became the first robotic probe to conduct a successful planetary encounter, flying past Venus.",
+      "url": "https://en.wikipedia.org/wiki/Mariner_2",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "fact-seed-4",
+      "year": 1972,
+      "title": "Apollo 17 Departs the Lunar Surface",
+      "summary": "Eugene Cernan and Harrison Schmitt lifted off from the Moon aboard Apollo 17, concluding the Apollo lunar landing program.",
+      "url": "https://en.wikipedia.org/wiki/Apollo_17",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "fact-seed-5",
+      "year": 1939,
+      "title": "First Flight of the P-39 Airacobra",
+      "summary": "Aerospace engineers tested innovative mid-engine fuselage layouts that influenced mid-century aviation design.",
+      "url": "https://en.wikipedia.org/wiki/Bell_P-39_Airacobra",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "fact-seed-6",
+      "year": 1995,
+      "title": "Dayton Agreement Signed in Paris",
+      "summary": "The formal peace treaty ending the three-and-a-half-year Bosnian War was signed at the Élysée Palace in Paris.",
+      "url": "https://en.wikipedia.org/wiki/Dayton_Agreement",
+      "date": "2026-12-14"
+    }
+  ],
+  "questions": [
+    {
+      "id": "web-seed-1",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "In which year did Roald Amundsen's expedition become the first to reach the geographic South Pole?",
+      "options": ["1901", "1911", "1921", "1931"],
+      "correctIndex": 1,
+      "explanation": "Roald Amundsen and his team reached the South Pole on December 14, 1911.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition",
+      "fetchedDate": "2026-12-14"
+    },
+    {
+      "id": "web-seed-2",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "Which physicist laid the foundation of quantum theory in 1900 with his black-body radiation law?",
+      "options": ["Niels Bohr", "Max Planck", "Werner Heisenberg", "Erwin Schrödinger"],
+      "correctIndex": 1,
+      "explanation": "Max Planck introduced energy quanta in December 1900 to explain black-body radiation.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Planck%27s_law",
+      "fetchedDate": "2026-12-14"
+    },
+    {
+      "id": "web-seed-3",
+      "category": "tech",
+      "difficulty": "medium",
+      "question": "Which NASA spacecraft completed the first successful flyby of another planet (Venus) in 1962?",
+      "options": ["Voyager 1", "Pioneer 10", "Mariner 2", "Viking 1"],
+      "correctIndex": 2,
+      "explanation": "Mariner 2 passed within 34,800 km of Venus in 1962, confirming its scorching surface temperatures.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mariner_2",
+      "fetchedDate": "2026-12-14"
+    },
+    {
+      "id": "web-seed-4",
+      "category": "science",
+      "difficulty": "easy",
+      "question": "What is the most abundant gas in Earth's atmosphere?",
+      "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Argon"],
+      "correctIndex": 2,
+      "explanation": "Dry air on Earth is composed of roughly 78% nitrogen and 21% oxygen.",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-14"
+    },
+    {
+      "id": "web-seed-5",
+      "category": "geography",
+      "difficulty": "medium",
+      "question": "Which European country is home to the world's oldest continuously operating university, the University of Bologna?",
+      "options": ["France", "Italy", "Spain", "United Kingdom"],
+      "correctIndex": 1,
+      "explanation": "Founded in 1088, the University of Bologna in Italy is the oldest university in continuous operation.",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-14"
+    },
+    {
+      "id": "web-seed-6",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Which musical instrument is nicknamed the 'King of Instruments' due to its vast range of pipes and stops?",
+      "options": ["Grand Piano", "Pipe Organ", "Harp", "Cello"],
+      "correctIndex": 1,
+      "explanation": "Wolfgang Amadeus Mozart famously called the pipe organ the 'king of instruments'.",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-14"
+    }
+  ]
+}

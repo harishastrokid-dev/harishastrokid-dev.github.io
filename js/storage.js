@@ -14,6 +14,7 @@ window.QuizStorage = (() => {
     theme: 'light',
     soundEnabled: true,
     timerEnabled: true,
+    webFactsEnabled: true,
     mode: 'survival',
     category: 'all',
     difficulty: 'all',

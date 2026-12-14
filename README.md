@@ -13,8 +13,9 @@ A complete, multi-page interactive trivia website built with vanilla HTML, CSS, 
 - **Categories Explorer (`#categories`):** Browse and search all **6 trivia worlds** (**90 curated questions**: Science & Nature, Technology, World History, Geography, Pop Culture & Arts, Sports & Games) plus your own custom packs.
 - **Create Quiz Studio (`#create`):** Build, edit, save, play, and export/import custom trivia packs as `.json` files.
 - **Leaderboard & Analytics (`#leaderboard`):** Hall of Fame Top 3 podium, filterable full leaderboard, lifetime profile stats, per-category accuracy mastery bars, and **8 unlockable achievement badges**.
+- **Daily Web Fact Search (Live + Automated):** Searches Open Trivia Database and Wikipedia "On This Day" daily for fresh facts and quiz questions, plus an automated GitHub Actions workflow (`.github/workflows/daily-facts.yml`) that refreshes `data/daily-web-facts.json` and redeploys GitHub Pages every day at 06:00 UTC.
 - **Google Sign-In (Google Identity Services):** Optional direct Google OAuth 2.0 sign-in with per-account local stats, badges, and custom quiz packs (zero backend or Firebase needed; falls back cleanly to Guest mode).
-- **Settings, Rules & FAQ (`#about` / `#settings`):** Light/Dark mode switch, sound and timer toggles, scoring formula breakdown, keyboard shortcuts (`1`–`4`, `A`–`D`, `Enter`/`Space`), FAQ accordion, and local data reset.
+- **Settings, Rules & FAQ (`#about` / `#settings`):** Light/Dark mode switch, sound, timer, and daily web search toggles, scoring formula breakdown, keyboard shortcuts (`1`–`4`, `A`–`D`, `Enter`/`Space`), FAQ accordion, and local data reset.
 
 ## Google Sign-In Setup
 
