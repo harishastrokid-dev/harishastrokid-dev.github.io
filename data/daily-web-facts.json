@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T02:11:25.001Z",
+  "updatedAt": "2026-12-16T17:00:26.728Z",
   "sources": [
     "Wikipedia On This Day",
     "Open Trivia DB"
@@ -62,12 +62,12 @@
       "difficulty": "medium",
       "question": "On December 16 in which year did this historic event happen: \"A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.\"?",
       "options": [
-        "2014",
-        "1996",
         "2005",
-        "1979"
+        "1979",
+        "2014",
+        "1996"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "This happened on December 16, 2014.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
@@ -80,12 +80,12 @@
       "difficulty": "medium",
       "question": "On December 16 in which year did this historic event happen: \"A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.\"?",
       "options": [
-        "1994",
-        "2003",
         "2012",
-        "1977"
+        "1977",
+        "1994",
+        "2003"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "This happened on December 16, 2012.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
@@ -98,9 +98,9 @@
       "difficulty": "medium",
       "question": "On December 16 in which year did this historic event happen: \"Striking oil workers and protesters clashed with police before planned Independence Day celebrations in Zhanaozen, Kazakhstan, leading to at least 14 deaths and dozens of injuries.\"?",
       "options": [
+        "2002",
         "1993",
         "1976",
-        "2002",
         "2011"
       ],
       "correctIndex": 3,
@@ -116,12 +116,12 @@
       "difficulty": "medium",
       "question": "On December 16 in which year did this historic event happen: \"Amid an outbreak of bovine spongiform encephalopathy, the British government banned the sale of beef on the bone for human consumption.\"?",
       "options": [
+        "1979",
         "1988",
-        "1997",
         "1962",
-        "1979"
+        "1997"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "This happened on December 16, 1997.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
@@ -131,50 +131,50 @@
     {
       "id": "web-otdb-2026-12-16-0",
       "category": "culture",
-      "difficulty": "hard",
-      "question": "Which of these Nickelodeon game shows aired first?",
+      "difficulty": "medium",
+      "question": "Who is credited with having created the world's first video game Easter Egg?",
       "options": [
-        "Double Dare",
-        "Nickelodeon Guts",
-        "Finders Keepers",
-        "Nick Arcade"
+        "Don Woods",
+        "Will Crowther",
+        "Julius Smith",
+        "Warren Robinett"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Double Dare (Topic: Entertainment: Television).",
+      "correctIndex": 3,
+      "explanation": "Correct answer: Warren Robinett (Topic: Entertainment: Video Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-1",
-      "category": "geography",
-      "difficulty": "medium",
-      "question": "What is the capital of Lithuania?",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "What are the cylinder-like parts that pump up and down within the engine?",
       "options": [
-        "Helsinki",
-        "Riga",
-        "Vilnius",
-        "Tallinn"
+        "ABS",
+        "Pistons",
+        "Radiators",
+        "Leaf Springs"
       ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Vilnius (Topic: Geography).",
+      "correctIndex": 1,
+      "explanation": "Correct answer: Pistons (Topic: Vehicles).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-2",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Which movie did NOT feature the late actor John Candy?",
+      "category": "geography",
+      "difficulty": "medium",
+      "question": "What is the capital of Chile?",
       "options": [
-        "Home Alone",
-        "Ghostbusters",
-        "Little Shop Of Horrors",
-        "Planes Trains and Automobiles"
+        "Antofagasta",
+        "Santiago",
+        "Valparaíso",
+        "Copiapó"
       ],
       "correctIndex": 1,
-      "explanation": "Correct answer: Ghostbusters (Topic: Entertainment: Film).",
+      "explanation": "Correct answer: Santiago (Topic: Geography).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
@@ -182,33 +182,33 @@
     {
       "id": "web-otdb-2026-12-16-3",
       "category": "culture",
-      "difficulty": "easy",
-      "question": "Which Elite Four member from the first generation of Pokémon became the champion in the next generation?",
+      "difficulty": "medium",
+      "question": "What was George Michael's chart-topping 1987 debut studio album?",
       "options": [
-        "Lorelei",
-        "Lance",
-        "Bruno",
-        "Agatha"
+        "Songs from the Last Century",
+        "Faith",
+        "Patience",
+        "Older"
       ],
       "correctIndex": 1,
-      "explanation": "Correct answer: Lance (Topic: Entertainment: Video Games).",
+      "explanation": "Correct answer: Faith (Topic: Entertainment: Music).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-4",
-      "category": "culture",
+      "category": "history",
       "difficulty": "medium",
-      "question": "What is the name of the popular animatronic singing fish prop, singing such hits such as \"Don't Worry, Be Happy\"?",
+      "question": "As poverty and racial tensions pushed African-Americans out of the southern US, many of them moved north in an event known as what?",
       "options": [
-        "Big Billy Bass",
-        "Big Mouth Billy Bass",
-        "Sardeen",
-        "Singing Fish"
+        "The Great Awakening",
+        "The Resettlement",
+        "The Great Migration",
+        "The Harlem Renaissance"
       ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Big Mouth Billy Bass (Topic: General Knowledge).",
+      "correctIndex": 2,
+      "explanation": "Correct answer: The Great Migration (Topic: History).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
@@ -217,100 +217,100 @@
       "id": "web-otdb-2026-12-16-5",
       "category": "culture",
       "difficulty": "medium",
-      "question": "In what year was \"Super Mario Sunshine\" released?",
+      "question": "In the anime \"Mr. Osomatsu\", how many brothers does Osomatsu-san have?",
       "options": [
-        "2002",
-        "2003",
-        "2004",
-        "2000"
+        "6",
+        "7",
+        "5",
+        "4"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: 2002 (Topic: Entertainment: Video Games).",
+      "correctIndex": 2,
+      "explanation": "Correct answer: 5 (Topic: Entertainment: Japanese Anime & Manga).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-6",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "Joseph Stalin had a criminal past doing what?",
+      "category": "science",
+      "difficulty": "hard",
+      "question": "The decimal number 31 in hexadecimal would be what?",
       "options": [
-        "Robbing Trains",
-        "Tax Evasion",
-        "Murder for Hire",
-        "Identity Fraud"
+        "2E",
+        "3D",
+        "1F",
+        "1B"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Robbing Trains (Topic: History).",
+      "correctIndex": 2,
+      "explanation": "Correct answer: 1F (Topic: Science: Mathematics).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-7",
-      "category": "culture",
+      "category": "history",
       "difficulty": "easy",
-      "question": "What Nationality is D.Va from Overwatch?",
+      "question": "Who discovered Penicillin?",
       "options": [
-        "Chinese",
-        "Japanese",
-        "Vietnamese",
-        "Korean"
+        "Louis Pasteur",
+        "Alexander Flemming",
+        "Alfred Nobel",
+        "Marie Curie"
       ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Korean (Topic: Entertainment: Video Games).",
+      "correctIndex": 1,
+      "explanation": "Correct answer: Alexander Flemming (Topic: History).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-8",
-      "category": "sports",
-      "difficulty": "easy",
-      "question": "Who won the UEFA Champions League in 2016?",
+      "category": "science",
+      "difficulty": "hard",
+      "question": "Which of the following famous mathematicians died in a duel at the age of 20?",
       "options": [
-        "Atletico Madrid",
-        "FC Bayern Munich",
-        "Manchester City F.C.",
-        "Real Madrid C.F."
+        "Abel",
+        "Galois",
+        "Gauss",
+        "Euler"
       ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Real Madrid C.F. (Topic: Sports).",
+      "correctIndex": 1,
+      "explanation": "Correct answer: Galois (Topic: Science: Mathematics).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-9",
-      "category": "history",
-      "difficulty": "easy",
-      "question": "Former United States President Bill Clinton famously played which instrument?",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Which of these video game series have NOT had a promotional item appear in Team Fortress 2?",
       "options": [
-        "Saxophone",
-        "Piano",
-        "Violin",
-        "Baritone horn"
+        "The Binding of Isaac",
+        "Quake",
+        "Fallout",
+        "Half-Life"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Saxophone (Topic: Politics).",
+      "correctIndex": 3,
+      "explanation": "Correct answer: Half-Life (Topic: Entertainment: Video Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-10",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Which of the following films was directed by Ivan Reitman, written by Gary Ross, featured Kevin Kline, and was released in 1993?",
+      "category": "tech",
+      "difficulty": "easy",
+      "question": "What does GHz stand for?",
       "options": [
-        "Carl",
-        "John",
-        "Dave",
-        "Will"
+        "Gigahatz",
+        "Gigahetz",
+        "Gigahertz",
+        "Gigahotz"
       ],
       "correctIndex": 2,
-      "explanation": "Correct answer: Dave (Topic: Entertainment: Film).",
+      "explanation": "Correct answer: Gigahertz (Topic: Science: Computers).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
@@ -318,33 +318,33 @@
     {
       "id": "web-otdb-2026-12-16-11",
       "category": "culture",
-      "difficulty": "easy",
-      "question": "What historical time period was the center of the Assassin’s Creed movie (2016)?",
+      "difficulty": "hard",
+      "question": "In the game Cry of Fear, which enemy can cause the player to kill themselves if they are wielding a loaded firearm?",
       "options": [
-        "Spanish Inquisition",
-        "Colonial America",
-        "Victorian England",
-        "French Revolution"
+        "Psycho",
+        "Drowned",
+        "Citalopram",
+        "Suicider"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Spanish Inquisition (Topic: Entertainment: Film).",
+      "correctIndex": 1,
+      "explanation": "Correct answer: Drowned (Topic: Entertainment: Video Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-12",
-      "category": "geography",
+      "category": "culture",
       "difficulty": "medium",
-      "question": "How many countries share a land border with Luxembourg?",
+      "question": "Which of the following bands is Tom DeLonge not a part of?",
       "options": [
-        "2",
-        "3",
-        "4",
-        "5"
+        "Box Car Racer",
+        "Blink-182",
+        "Angels & Airwaves",
+        "+44"
       ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: 3 (Topic: Geography).",
+      "correctIndex": 3,
+      "explanation": "Correct answer: +44 (Topic: Entertainment: Music).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
@@ -353,32 +353,32 @@
       "id": "web-otdb-2026-12-16-13",
       "category": "culture",
       "difficulty": "hard",
-      "question": "In the original \"Super Mario Bros.\", what is the acceleration of Mario if he was in free fall?",
+      "question": "Which of the following  British Monarchs never appeared on a circulated pound sterling coin?",
       "options": [
-        "4.4  m/s^2",
-        "110  m/s^2",
-        "91.28 m/s^2",
-        "9.42  m/s^2"
+        "Charles II",
+        "George VI",
+        "Victoria",
+        "Edward VIII"
       ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: 91.28 m/s^2 (Topic: Entertainment: Video Games).",
+      "correctIndex": 3,
+      "explanation": "Correct answer: Edward VIII (Topic: General Knowledge).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-14",
-      "category": "science",
+      "category": "culture",
       "difficulty": "easy",
-      "question": "What does DNA stand for?",
+      "question": "Who in Pulp Fiction says \"No, they got the metric system there, they wouldn't know what the f*** a Quarter Pounder is.\"",
       "options": [
-        "Deoxyribogenetic Acid",
-        "Deoxyribogenetic Atoms",
-        "Deoxyribonucleic Acid",
-        "Detoxic Acid"
+        "Jimmie Dimmick",
+        "Vincent Vega",
+        "Jules Winnfield",
+        "Butch Coolidge"
       ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Deoxyribonucleic Acid (Topic: Science & Nature).",
+      "correctIndex": 1,
+      "explanation": "Correct answer: Vincent Vega (Topic: Entertainment: Film).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
@@ -387,15 +387,15 @@
       "id": "web-otdb-2026-12-16-15",
       "category": "culture",
       "difficulty": "easy",
-      "question": "What is the perimeter of a circle more commonly known as?",
+      "question": "In Rust, how many Timed Explosive Charges does it take to destroy a Ladder Hatch?",
       "options": [
-        "Diameter",
-        "Radius",
-        "Arc",
-        "Circumference"
+        "5",
+        "2",
+        "3",
+        "1"
       ],
       "correctIndex": 3,
-      "explanation": "Correct answer: Circumference (Topic: General Knowledge).",
+      "explanation": "Correct answer: 1 (Topic: Entertainment: Video Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
@@ -404,32 +404,32 @@
       "id": "web-otdb-2026-12-16-16",
       "category": "culture",
       "difficulty": "medium",
-      "question": "What was Mountain Dew's original slogan?",
+      "question": "Which radio personality calls himself \"The King of All Media\"?",
       "options": [
-        "Get' that barefoot feelin' drinkin' Mountain Dew",
-        "Yahoo! Mountain Dew... It'll tickle your innards!",
-        "Do The Dew",
-        "Give Me A Dew"
+        "Rush Limbaugh",
+        "Howard Stern",
+        "Pete Tong",
+        "Ryan Seacrest"
       ],
       "correctIndex": 1,
-      "explanation": "Correct answer: Yahoo! Mountain Dew... It'll tickle your innards! (Topic: General Knowledge).",
+      "explanation": "Correct answer: Howard Stern (Topic: Celebrities).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-17",
-      "category": "geography",
-      "difficulty": "hard",
-      "question": "In 2012 the German-speaking microstate \"Liechtenstein\" in Central Europe had a population of how many inhabitants?",
+      "category": "sports",
+      "difficulty": "medium",
+      "question": "What country hosted the 2014 Winter Olympics?",
       "options": [
-        "90,000",
-        "323,400",
-        "2,400",
-        "36,600"
+        "United States",
+        "Germany",
+        "Russia",
+        "Canada"
       ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: 36,600 (Topic: Geography).",
+      "correctIndex": 2,
+      "explanation": "Correct answer: Russia (Topic: Sports).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
@@ -437,101 +437,101 @@
     {
       "id": "web-otdb-2026-12-16-18",
       "category": "history",
-      "difficulty": "medium",
-      "question": "What was the total length of the Titanic?",
+      "difficulty": "easy",
+      "question": "Former United States President Bill Clinton famously played which instrument?",
       "options": [
-        "882 ft | 268.8 m",
-        "759 ft | 231.3 m",
-        "1042 ft | 317.6 m",
-        "825 ft | 251.5 m"
+        "Piano",
+        "Baritone horn",
+        "Saxophone",
+        "Violin"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: 882 ft | 268.8 m (Topic: History).",
+      "correctIndex": 2,
+      "explanation": "Correct answer: Saxophone (Topic: Politics).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-19",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "When did Vesuvius destroy the city of Pompeii?",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "Who is a pioneer of \"Minimal Music\" in 1960s?",
       "options": [
-        "62 AD",
-        "31 BC",
-        "79 AD",
-        "54 BC"
+        "Brian Eno",
+        "Steve Reich",
+        "Wolfgang Amadeus Mozart",
+        "Sigur Rós"
       ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: 79 AD (Topic: History).",
+      "correctIndex": 1,
+      "explanation": "Correct answer: Steve Reich (Topic: Entertainment: Music).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-20",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Which animated movie was first to feature a celebrity as a voice actor?",
+      "category": "history",
+      "difficulty": "hard",
+      "question": "In what year did the Battle of Verdun take place?",
       "options": [
-        "Aladdin",
-        "Toy Story",
-        "James and the Giant Peach",
-        "The Hunchback of Notre Dame"
+        "1918",
+        "1915",
+        "1917",
+        "1916"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Aladdin (Topic: Entertainment: Film).",
+      "correctIndex": 3,
+      "explanation": "Correct answer: 1916 (Topic: History).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-21",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Who wrote the children's story \"The Little Match Girl\"?",
+      "category": "sports",
+      "difficulty": "easy",
+      "question": "How many players are there in an association football/soccer team?",
       "options": [
-        "Lewis Carroll",
-        "Hans Christian Andersen",
-        "Charles Dickens",
-        "Oscar Wilde"
+        "10",
+        "11",
+        "9",
+        "8"
       ],
       "correctIndex": 1,
-      "explanation": "Correct answer: Hans Christian Andersen (Topic: Entertainment: Books).",
+      "explanation": "Correct answer: 11 (Topic: Sports).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-22",
-      "category": "geography",
-      "difficulty": "easy",
-      "question": "Which of the following countries has a flag featuring a yellow lion wielding a sword on a dark red background?",
+      "category": "history",
+      "difficulty": "hard",
+      "question": "List the following Iranic empires in chronological order:",
       "options": [
-        "Sri Lanka",
-        "Kiribati",
-        "Bhutan",
-        "Scotland"
+        "Achaemenid, Median, Sassanid, Parthian",
+        "Median, Achaemenid, Sassanid, Parthian",
+        "Median, Achaemenid, Parthian, Sassanid",
+        "Achaemenid, Median, Parthian, Sassanid"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Sri Lanka (Topic: Geography).",
+      "correctIndex": 2,
+      "explanation": "Correct answer: Median, Achaemenid, Parthian, Sassanid (Topic: History).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
     },
     {
       "id": "web-otdb-2026-12-16-23",
-      "category": "culture",
+      "category": "science",
       "difficulty": "medium",
-      "question": "Who was the youngest member of The Beatles?",
+      "question": "What do you study if you are studying entomology?",
       "options": [
-        "Paul McCartney",
-        "John Lennon",
-        "Ringo Starr",
-        "George Harrison"
+        "Fish",
+        "the Brain",
+        "Insects",
+        "Humans"
       ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: George Harrison (Topic: Entertainment: Music).",
+      "correctIndex": 2,
+      "explanation": "Correct answer: Insects (Topic: Science & Nature).",
       "isWebFact": true,
       "source": "Open Trivia DB",
       "fetchedDate": "2026-12-16"
