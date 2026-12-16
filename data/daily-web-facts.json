@@ -1,135 +1,540 @@
 {
-  "date": "2026-12-14",
-  "updatedAt": "2026-12-14T18:45:00.000Z",
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-16T02:11:25.001Z",
   "sources": [
     "Wikipedia On This Day",
     "Open Trivia DB"
   ],
   "facts": [
     {
-      "id": "fact-seed-1",
-      "year": 1911,
-      "title": "First Expedition Reaches the South Pole",
-      "summary": "Norwegian explorer Roald Amundsen and his four companions became the first humans to reach the geographic South Pole.",
-      "url": "https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition",
-      "date": "2026-12-14"
+      "id": "fact-2026-12-16-0",
+      "year": 2014,
+      "title": "Lindt Cafe siege",
+      "summary": "A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.",
+      "url": "https://en.wikipedia.org/wiki/Lindt_Cafe_siege",
+      "date": "2026-12-16"
     },
     {
-      "id": "fact-seed-2",
-      "year": 1900,
-      "title": "Max Planck Introduces Quantum Theory",
-      "summary": "German physicist Max Planck presented his black-body radiation law to the German Physical Society, marking the birth of quantum physics.",
-      "url": "https://en.wikipedia.org/wiki/Planck%27s_law",
-      "date": "2026-12-14"
+      "id": "fact-2026-12-16-1",
+      "year": 2012,
+      "title": "2012 Delhi gang rape and murder",
+      "summary": "A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.",
+      "url": "https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder",
+      "date": "2026-12-16"
     },
     {
-      "id": "fact-seed-3",
-      "year": 1962,
-      "title": "Mariner 2 Completes First Venus Flyby",
-      "summary": "NASA's Mariner 2 spacecraft became the first robotic probe to conduct a successful planetary encounter, flying past Venus.",
-      "url": "https://en.wikipedia.org/wiki/Mariner_2",
-      "date": "2026-12-14"
+      "id": "fact-2026-12-16-2",
+      "year": 2011,
+      "title": "Zhanaozen massacre",
+      "summary": "Striking oil workers and protesters clashed with police before planned Independence Day celebrations in Zhanaozen, Kazakhstan, leading to at least 14 deaths and dozens of injuries.",
+      "url": "https://en.wikipedia.org/wiki/Zhanaozen_massacre",
+      "date": "2026-12-16"
     },
     {
-      "id": "fact-seed-4",
-      "year": 1972,
-      "title": "Apollo 17 Departs the Lunar Surface",
-      "summary": "Eugene Cernan and Harrison Schmitt lifted off from the Moon aboard Apollo 17, concluding the Apollo lunar landing program.",
-      "url": "https://en.wikipedia.org/wiki/Apollo_17",
-      "date": "2026-12-14"
+      "id": "fact-2026-12-16-3",
+      "year": 1997,
+      "title": "United Kingdom BSE outbreak",
+      "summary": "Amid an outbreak of bovine spongiform encephalopathy, the British government banned the sale of beef on the bone for human consumption.",
+      "url": "https://en.wikipedia.org/wiki/United_Kingdom_BSE_outbreak",
+      "date": "2026-12-16"
     },
     {
-      "id": "fact-seed-5",
-      "year": 1939,
-      "title": "First Flight of the P-39 Airacobra",
-      "summary": "Aerospace engineers tested innovative mid-engine fuselage layouts that influenced mid-century aviation design.",
-      "url": "https://en.wikipedia.org/wiki/Bell_P-39_Airacobra",
-      "date": "2026-12-14"
+      "id": "fact-2026-12-16-4",
+      "year": 1997,
+      "title": "Dennō Senshi Porygon",
+      "summary": "\"Dennō Senshi Porygon\", an episode of the Japanese television series Pokémon, induced epileptic seizures in 685 children.",
+      "url": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon",
+      "date": "2026-12-16"
     },
     {
-      "id": "fact-seed-6",
-      "year": 1995,
-      "title": "Dayton Agreement Signed in Paris",
-      "summary": "The formal peace treaty ending the three-and-a-half-year Bosnian War was signed at the Élysée Palace in Paris.",
-      "url": "https://en.wikipedia.org/wiki/Dayton_Agreement",
-      "date": "2026-12-14"
+      "id": "fact-2026-12-16-5",
+      "year": 1938,
+      "title": "Adolf Hitler",
+      "summary": "Adolf Hitler instituted the Cross of Honour of the German Mother, an order of merit for German mothers with at least four children.",
+      "url": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+      "date": "2026-12-16"
     }
   ],
   "questions": [
     {
-      "id": "web-seed-1",
+      "id": "web-wiki-2026-12-16-0",
       "category": "history",
       "difficulty": "medium",
-      "question": "In which year did Roald Amundsen's expedition become the first to reach the geographic South Pole?",
-      "options": ["1901", "1911", "1921", "1931"],
-      "correctIndex": 1,
-      "explanation": "Roald Amundsen and his team reached the South Pole on December 14, 1911.",
+      "question": "On December 16 in which year did this historic event happen: \"A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.\"?",
+      "options": [
+        "2014",
+        "1996",
+        "2005",
+        "1979"
+      ],
+      "correctIndex": 0,
+      "explanation": "This happened on December 16, 2014.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition",
-      "fetchedDate": "2026-12-14"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lindt_Cafe_siege",
+      "fetchedDate": "2026-12-16"
     },
     {
-      "id": "web-seed-2",
-      "category": "science",
+      "id": "web-wiki-2026-12-16-1",
+      "category": "history",
       "difficulty": "medium",
-      "question": "Which physicist laid the foundation of quantum theory in 1900 with his black-body radiation law?",
-      "options": ["Niels Bohr", "Max Planck", "Werner Heisenberg", "Erwin Schrödinger"],
-      "correctIndex": 1,
-      "explanation": "Max Planck introduced energy quanta in December 1900 to explain black-body radiation.",
+      "question": "On December 16 in which year did this historic event happen: \"A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.\"?",
+      "options": [
+        "1994",
+        "2003",
+        "2012",
+        "1977"
+      ],
+      "correctIndex": 2,
+      "explanation": "This happened on December 16, 2012.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Planck%27s_law",
-      "fetchedDate": "2026-12-14"
+      "sourceUrl": "https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder",
+      "fetchedDate": "2026-12-16"
     },
     {
-      "id": "web-seed-3",
-      "category": "tech",
+      "id": "web-wiki-2026-12-16-2",
+      "category": "history",
       "difficulty": "medium",
-      "question": "Which NASA spacecraft completed the first successful flyby of another planet (Venus) in 1962?",
-      "options": ["Voyager 1", "Pioneer 10", "Mariner 2", "Viking 1"],
-      "correctIndex": 2,
-      "explanation": "Mariner 2 passed within 34,800 km of Venus in 1962, confirming its scorching surface temperatures.",
+      "question": "On December 16 in which year did this historic event happen: \"Striking oil workers and protesters clashed with police before planned Independence Day celebrations in Zhanaozen, Kazakhstan, leading to at least 14 deaths and dozens of injuries.\"?",
+      "options": [
+        "1993",
+        "1976",
+        "2002",
+        "2011"
+      ],
+      "correctIndex": 3,
+      "explanation": "This happened on December 16, 2011.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Mariner_2",
-      "fetchedDate": "2026-12-14"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Zhanaozen_massacre",
+      "fetchedDate": "2026-12-16"
     },
     {
-      "id": "web-seed-4",
-      "category": "science",
-      "difficulty": "easy",
-      "question": "What is the most abundant gas in Earth's atmosphere?",
-      "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Argon"],
-      "correctIndex": 2,
-      "explanation": "Dry air on Earth is composed of roughly 78% nitrogen and 21% oxygen.",
+      "id": "web-wiki-2026-12-16-3",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 16 in which year did this historic event happen: \"Amid an outbreak of bovine spongiform encephalopathy, the British government banned the sale of beef on the bone for human consumption.\"?",
+      "options": [
+        "1988",
+        "1997",
+        "1962",
+        "1979"
+      ],
+      "correctIndex": 1,
+      "explanation": "This happened on December 16, 1997.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/United_Kingdom_BSE_outbreak",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-0",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "Which of these Nickelodeon game shows aired first?",
+      "options": [
+        "Double Dare",
+        "Nickelodeon Guts",
+        "Finders Keepers",
+        "Nick Arcade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Double Dare (Topic: Entertainment: Television).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-14"
+      "fetchedDate": "2026-12-16"
     },
     {
-      "id": "web-seed-5",
+      "id": "web-otdb-2026-12-16-1",
       "category": "geography",
       "difficulty": "medium",
-      "question": "Which European country is home to the world's oldest continuously operating university, the University of Bologna?",
-      "options": ["France", "Italy", "Spain", "United Kingdom"],
-      "correctIndex": 1,
-      "explanation": "Founded in 1088, the University of Bologna in Italy is the oldest university in continuous operation.",
+      "question": "What is the capital of Lithuania?",
+      "options": [
+        "Helsinki",
+        "Riga",
+        "Vilnius",
+        "Tallinn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Vilnius (Topic: Geography).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-14"
+      "fetchedDate": "2026-12-16"
     },
     {
-      "id": "web-seed-6",
+      "id": "web-otdb-2026-12-16-2",
       "category": "culture",
-      "difficulty": "medium",
-      "question": "Which musical instrument is nicknamed the 'King of Instruments' due to its vast range of pipes and stops?",
-      "options": ["Grand Piano", "Pipe Organ", "Harp", "Cello"],
+      "difficulty": "hard",
+      "question": "Which movie did NOT feature the late actor John Candy?",
+      "options": [
+        "Home Alone",
+        "Ghostbusters",
+        "Little Shop Of Horrors",
+        "Planes Trains and Automobiles"
+      ],
       "correctIndex": 1,
-      "explanation": "Wolfgang Amadeus Mozart famously called the pipe organ the 'king of instruments'.",
+      "explanation": "Correct answer: Ghostbusters (Topic: Entertainment: Film).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-14"
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-3",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Which Elite Four member from the first generation of Pokémon became the champion in the next generation?",
+      "options": [
+        "Lorelei",
+        "Lance",
+        "Bruno",
+        "Agatha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Lance (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-4",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "What is the name of the popular animatronic singing fish prop, singing such hits such as \"Don't Worry, Be Happy\"?",
+      "options": [
+        "Big Billy Bass",
+        "Big Mouth Billy Bass",
+        "Sardeen",
+        "Singing Fish"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Big Mouth Billy Bass (Topic: General Knowledge).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-5",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "In what year was \"Super Mario Sunshine\" released?",
+      "options": [
+        "2002",
+        "2003",
+        "2004",
+        "2000"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: 2002 (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-6",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "Joseph Stalin had a criminal past doing what?",
+      "options": [
+        "Robbing Trains",
+        "Tax Evasion",
+        "Murder for Hire",
+        "Identity Fraud"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Robbing Trains (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-7",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "What Nationality is D.Va from Overwatch?",
+      "options": [
+        "Chinese",
+        "Japanese",
+        "Vietnamese",
+        "Korean"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Korean (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-8",
+      "category": "sports",
+      "difficulty": "easy",
+      "question": "Who won the UEFA Champions League in 2016?",
+      "options": [
+        "Atletico Madrid",
+        "FC Bayern Munich",
+        "Manchester City F.C.",
+        "Real Madrid C.F."
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Real Madrid C.F. (Topic: Sports).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-9",
+      "category": "history",
+      "difficulty": "easy",
+      "question": "Former United States President Bill Clinton famously played which instrument?",
+      "options": [
+        "Saxophone",
+        "Piano",
+        "Violin",
+        "Baritone horn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Saxophone (Topic: Politics).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-10",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "Which of the following films was directed by Ivan Reitman, written by Gary Ross, featured Kevin Kline, and was released in 1993?",
+      "options": [
+        "Carl",
+        "John",
+        "Dave",
+        "Will"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Dave (Topic: Entertainment: Film).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-11",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "What historical time period was the center of the Assassin’s Creed movie (2016)?",
+      "options": [
+        "Spanish Inquisition",
+        "Colonial America",
+        "Victorian England",
+        "French Revolution"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Spanish Inquisition (Topic: Entertainment: Film).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-12",
+      "category": "geography",
+      "difficulty": "medium",
+      "question": "How many countries share a land border with Luxembourg?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: 3 (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-13",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "In the original \"Super Mario Bros.\", what is the acceleration of Mario if he was in free fall?",
+      "options": [
+        "4.4  m/s^2",
+        "110  m/s^2",
+        "91.28 m/s^2",
+        "9.42  m/s^2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: 91.28 m/s^2 (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-14",
+      "category": "science",
+      "difficulty": "easy",
+      "question": "What does DNA stand for?",
+      "options": [
+        "Deoxyribogenetic Acid",
+        "Deoxyribogenetic Atoms",
+        "Deoxyribonucleic Acid",
+        "Detoxic Acid"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Deoxyribonucleic Acid (Topic: Science & Nature).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-15",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "What is the perimeter of a circle more commonly known as?",
+      "options": [
+        "Diameter",
+        "Radius",
+        "Arc",
+        "Circumference"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Circumference (Topic: General Knowledge).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-16",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "What was Mountain Dew's original slogan?",
+      "options": [
+        "Get' that barefoot feelin' drinkin' Mountain Dew",
+        "Yahoo! Mountain Dew... It'll tickle your innards!",
+        "Do The Dew",
+        "Give Me A Dew"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Yahoo! Mountain Dew... It'll tickle your innards! (Topic: General Knowledge).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-17",
+      "category": "geography",
+      "difficulty": "hard",
+      "question": "In 2012 the German-speaking microstate \"Liechtenstein\" in Central Europe had a population of how many inhabitants?",
+      "options": [
+        "90,000",
+        "323,400",
+        "2,400",
+        "36,600"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: 36,600 (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-18",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "What was the total length of the Titanic?",
+      "options": [
+        "882 ft | 268.8 m",
+        "759 ft | 231.3 m",
+        "1042 ft | 317.6 m",
+        "825 ft | 251.5 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: 882 ft | 268.8 m (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-19",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "When did Vesuvius destroy the city of Pompeii?",
+      "options": [
+        "62 AD",
+        "31 BC",
+        "79 AD",
+        "54 BC"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: 79 AD (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-20",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Which animated movie was first to feature a celebrity as a voice actor?",
+      "options": [
+        "Aladdin",
+        "Toy Story",
+        "James and the Giant Peach",
+        "The Hunchback of Notre Dame"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Aladdin (Topic: Entertainment: Film).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-21",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Who wrote the children's story \"The Little Match Girl\"?",
+      "options": [
+        "Lewis Carroll",
+        "Hans Christian Andersen",
+        "Charles Dickens",
+        "Oscar Wilde"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Hans Christian Andersen (Topic: Entertainment: Books).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-22",
+      "category": "geography",
+      "difficulty": "easy",
+      "question": "Which of the following countries has a flag featuring a yellow lion wielding a sword on a dark red background?",
+      "options": [
+        "Sri Lanka",
+        "Kiribati",
+        "Bhutan",
+        "Scotland"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Sri Lanka (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
+    },
+    {
+      "id": "web-otdb-2026-12-16-23",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Who was the youngest member of The Beatles?",
+      "options": [
+        "Paul McCartney",
+        "John Lennon",
+        "Ringo Starr",
+        "George Harrison"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: George Harrison (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-16"
     }
   ]
 }
