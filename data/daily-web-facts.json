@@ -1,458 +1,288 @@
 {
-  "date": "2026-12-16",
-  "updatedAt": "2026-12-16T17:00:26.728Z",
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T12:49:57.470Z",
   "sources": [
     "Wikipedia On This Day",
     "Open Trivia DB"
   ],
   "facts": [
     {
-      "id": "fact-2026-12-16-0",
-      "year": 2014,
-      "title": "Lindt Cafe siege",
-      "summary": "A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.",
-      "url": "https://en.wikipedia.org/wiki/Lindt_Cafe_siege",
-      "date": "2026-12-16"
+      "id": "fact-2026-12-17-0",
+      "year": 2021,
+      "title": "2021 Osaka building fire",
+      "summary": "a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.",
+      "url": "https://en.wikipedia.org/wiki/2021_Osaka_building_fire",
+      "date": "2026-12-17"
     },
     {
-      "id": "fact-2026-12-16-1",
-      "year": 2012,
-      "title": "2012 Delhi gang rape and murder",
-      "summary": "A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.",
-      "url": "https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder",
-      "date": "2026-12-16"
+      "id": "fact-2026-12-17-1",
+      "year": 2016,
+      "title": "2016 Irkutsk mass methanol poisoning",
+      "summary": "The first victims of a mass methanol poisoning, which eventually killed more than 70 people in Irkutsk, Russia, began arriving at hospitals.",
+      "url": "https://en.wikipedia.org/wiki/2016_Irkutsk_mass_methanol_poisoning",
+      "date": "2026-12-17"
     },
     {
-      "id": "fact-2026-12-16-2",
-      "year": 2011,
-      "title": "Zhanaozen massacre",
-      "summary": "Striking oil workers and protesters clashed with police before planned Independence Day celebrations in Zhanaozen, Kazakhstan, leading to at least 14 deaths and dozens of injuries.",
-      "url": "https://en.wikipedia.org/wiki/Zhanaozen_massacre",
-      "date": "2026-12-16"
+      "id": "fact-2026-12-17-2",
+      "year": 2010,
+      "title": "Arab Spring",
+      "summary": "Arab Spring: Mohamed Bouazizi, a street vendor in Sidi Bouzid, set himself on fire in protest against police harassment, triggering the Tunisian revolution.",
+      "url": "https://en.wikipedia.org/wiki/Arab_Spring",
+      "date": "2026-12-17"
     },
     {
-      "id": "fact-2026-12-16-3",
-      "year": 1997,
-      "title": "United Kingdom BSE outbreak",
-      "summary": "Amid an outbreak of bovine spongiform encephalopathy, the British government banned the sale of beef on the bone for human consumption.",
-      "url": "https://en.wikipedia.org/wiki/United_Kingdom_BSE_outbreak",
-      "date": "2026-12-16"
+      "id": "fact-2026-12-17-3",
+      "year": 1990,
+      "title": "LGBTQ movements",
+      "summary": "American gay rights activist William E. Woods brought three same-sex couples to fill out marriage licenses in Honolulu.",
+      "url": "https://en.wikipedia.org/wiki/LGBTQ_movements",
+      "date": "2026-12-17"
     },
     {
-      "id": "fact-2026-12-16-4",
-      "year": 1997,
-      "title": "Dennō Senshi Porygon",
-      "summary": "\"Dennō Senshi Porygon\", an episode of the Japanese television series Pokémon, induced epileptic seizures in 685 children.",
-      "url": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon",
-      "date": "2026-12-16"
+      "id": "fact-2026-12-17-4",
+      "year": 1983,
+      "title": "The Troubles",
+      "summary": "The Troubles: The Provisional Irish Republican Army detonated a car bomb outside Harrods in London, killing six people and injuring about 90 others.",
+      "url": "https://en.wikipedia.org/wiki/The_Troubles",
+      "date": "2026-12-17"
     },
     {
-      "id": "fact-2026-12-16-5",
-      "year": 1938,
-      "title": "Adolf Hitler",
-      "summary": "Adolf Hitler instituted the Cross of Honour of the German Mother, an order of merit for German mothers with at least four children.",
-      "url": "https://en.wikipedia.org/wiki/Adolf_Hitler",
-      "date": "2026-12-16"
+      "id": "fact-2026-12-17-5",
+      "year": 1970,
+      "title": "December 1970 protests in Poland",
+      "summary": "Polish soldiers fired at workers (memorial pictured) emerging from trains in Gdynia, beginning the government's crackdown on mass anti-communist protests across the country.",
+      "url": "https://en.wikipedia.org/wiki/December_1970_protests_in_Poland",
+      "date": "2026-12-17"
     }
   ],
   "questions": [
     {
-      "id": "web-wiki-2026-12-16-0",
+      "id": "web-wiki-2026-12-17-0",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 16 in which year did this historic event happen: \"A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.\"?",
+      "question": "On December 17 in which year did this historic event happen: \"a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.\"?",
       "options": [
-        "2005",
-        "1979",
-        "2014",
-        "1996"
-      ],
-      "correctIndex": 2,
-      "explanation": "This happened on December 16, 2014.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Lindt_Cafe_siege",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-wiki-2026-12-16-1",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "On December 16 in which year did this historic event happen: \"A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.\"?",
-      "options": [
+        "2021",
+        "1986",
         "2012",
-        "1977",
-        "1994",
         "2003"
       ],
       "correctIndex": 0,
-      "explanation": "This happened on December 16, 2012.",
+      "explanation": "This happened on December 17, 2021.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2012_Delhi_gang_rape_and_murder",
-      "fetchedDate": "2026-12-16"
+      "sourceUrl": "https://en.wikipedia.org/wiki/2021_Osaka_building_fire",
+      "fetchedDate": "2026-12-17"
     },
     {
-      "id": "web-wiki-2026-12-16-2",
+      "id": "web-wiki-2026-12-17-1",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 16 in which year did this historic event happen: \"Striking oil workers and protesters clashed with police before planned Independence Day celebrations in Zhanaozen, Kazakhstan, leading to at least 14 deaths and dozens of injuries.\"?",
+      "question": "On December 17 in which year did this historic event happen: \"The first victims of a mass methanol poisoning, which eventually killed more than 70 people in Irkutsk, Russia, began arriving at hospitals.\"?",
       "options": [
-        "2002",
-        "1993",
-        "1976",
-        "2011"
+        "1998",
+        "1981",
+        "2007",
+        "2016"
       ],
       "correctIndex": 3,
-      "explanation": "This happened on December 16, 2011.",
+      "explanation": "This happened on December 17, 2016.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Zhanaozen_massacre",
-      "fetchedDate": "2026-12-16"
+      "sourceUrl": "https://en.wikipedia.org/wiki/2016_Irkutsk_mass_methanol_poisoning",
+      "fetchedDate": "2026-12-17"
     },
     {
-      "id": "web-wiki-2026-12-16-3",
+      "id": "web-wiki-2026-12-17-2",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 16 in which year did this historic event happen: \"Amid an outbreak of bovine spongiform encephalopathy, the British government banned the sale of beef on the bone for human consumption.\"?",
+      "question": "On December 17 in which year did this historic event happen: \"Arab Spring: Mohamed Bouazizi, a street vendor in Sidi Bouzid, set himself on fire in protest against police harassment, triggering the Tunisian revolution.\"?",
       "options": [
-        "1979",
-        "1988",
-        "1962",
-        "1997"
+        "2001",
+        "1975",
+        "1992",
+        "2010"
       ],
       "correctIndex": 3,
-      "explanation": "This happened on December 16, 1997.",
+      "explanation": "This happened on December 17, 2010.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/United_Kingdom_BSE_outbreak",
-      "fetchedDate": "2026-12-16"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arab_Spring",
+      "fetchedDate": "2026-12-17"
     },
     {
-      "id": "web-otdb-2026-12-16-0",
+      "id": "web-wiki-2026-12-17-3",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 17 in which year did this historic event happen: \"American gay rights activist William E. Woods brought three same-sex couples to fill out marriage licenses in Honolulu.\"?",
+      "options": [
+        "1972",
+        "1981",
+        "1955",
+        "1990"
+      ],
+      "correctIndex": 3,
+      "explanation": "This happened on December 17, 1990.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/LGBTQ_movements",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-0",
       "category": "culture",
       "difficulty": "medium",
-      "question": "Who is credited with having created the world's first video game Easter Egg?",
+      "question": "What nickname was given to Air Canada Flight 143 after it ran out of fuel and glided to safety in 1983?",
       "options": [
-        "Don Woods",
-        "Will Crowther",
-        "Julius Smith",
-        "Warren Robinett"
+        "Gimli Superb",
+        "Gimli Microlight",
+        "Gimli Chaser",
+        "Gimli Glider"
       ],
       "correctIndex": 3,
-      "explanation": "Correct answer: Warren Robinett (Topic: Entertainment: Video Games).",
+      "explanation": "Correct answer: Gimli Glider (Topic: Vehicles).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
+      "fetchedDate": "2026-12-17"
     },
     {
-      "id": "web-otdb-2026-12-16-1",
+      "id": "web-otdb-2026-12-17-1",
       "category": "culture",
-      "difficulty": "easy",
-      "question": "What are the cylinder-like parts that pump up and down within the engine?",
+      "difficulty": "medium",
+      "question": "Which popular jazz standard begins with the line \"Someday, when I'm awfully low\"?",
       "options": [
-        "ABS",
-        "Pistons",
-        "Radiators",
-        "Leaf Springs"
+        "The Way You Look Tonight",
+        "Autumn Leaves",
+        "All the Things You Are",
+        "Dream a Little Dream of Me"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: The Way You Look Tonight (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-2",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "In vanilla Minecraft, you can make armor out of all BUT which of the following?",
+      "options": [
+        "Diamonds",
+        "Emeralds",
+        "Iron",
+        "Leather"
       ],
       "correctIndex": 1,
-      "explanation": "Correct answer: Pistons (Topic: Vehicles).",
+      "explanation": "Correct answer: Emeralds (Topic: Entertainment: Video Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
+      "fetchedDate": "2026-12-17"
     },
     {
-      "id": "web-otdb-2026-12-16-2",
+      "id": "web-otdb-2026-12-17-3",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "Better known by his nickname Logan, what is Wolverine's birth name?",
+      "options": [
+        "Logan Wolf",
+        "Thomas Wilde",
+        "John Savage",
+        "James Howlett"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: James Howlett (Topic: Entertainment: Comics).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-4",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "What is the name of the 2016 mixtape released by Venezuelan electronic producer Arca?",
+      "options": [
+        "Entrañas",
+        "Xen",
+        "Sheep",
+        "&&&&&&"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Entrañas (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-5",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "In what year did Kentucky become the 15th state to join the union?",
+      "options": [
+        "1782",
+        "1798",
+        "1792",
+        "1788"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: 1792 (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-6",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "Which American civilization is the source of the belief that the world would end or drastically change on December 21st, 2012?",
+      "options": [
+        "The Incas",
+        "The Navajos",
+        "The Aztecs",
+        "The Mayans"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: The Mayans (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-7",
       "category": "geography",
-      "difficulty": "medium",
-      "question": "What is the capital of Chile?",
-      "options": [
-        "Antofagasta",
-        "Santiago",
-        "Valparaíso",
-        "Copiapó"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Santiago (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-3",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "What was George Michael's chart-topping 1987 debut studio album?",
-      "options": [
-        "Songs from the Last Century",
-        "Faith",
-        "Patience",
-        "Older"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Faith (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-4",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "As poverty and racial tensions pushed African-Americans out of the southern US, many of them moved north in an event known as what?",
-      "options": [
-        "The Great Awakening",
-        "The Resettlement",
-        "The Great Migration",
-        "The Harlem Renaissance"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: The Great Migration (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-5",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "In the anime \"Mr. Osomatsu\", how many brothers does Osomatsu-san have?",
-      "options": [
-        "6",
-        "7",
-        "5",
-        "4"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: 5 (Topic: Entertainment: Japanese Anime & Manga).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-6",
-      "category": "science",
       "difficulty": "hard",
-      "question": "The decimal number 31 in hexadecimal would be what?",
+      "question": "What is the world's smallest country by population?",
       "options": [
-        "2E",
-        "3D",
-        "1F",
-        "1B"
+        "Marshall Islands",
+        "Lichtenstein",
+        "Vatican City",
+        "Nauru"
       ],
       "correctIndex": 2,
-      "explanation": "Correct answer: 1F (Topic: Science: Mathematics).",
+      "explanation": "Correct answer: Vatican City (Topic: Geography).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
+      "fetchedDate": "2026-12-17"
     },
     {
-      "id": "web-otdb-2026-12-16-7",
-      "category": "history",
-      "difficulty": "easy",
-      "question": "Who discovered Penicillin?",
-      "options": [
-        "Louis Pasteur",
-        "Alexander Flemming",
-        "Alfred Nobel",
-        "Marie Curie"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Alexander Flemming (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-8",
-      "category": "science",
-      "difficulty": "hard",
-      "question": "Which of the following famous mathematicians died in a duel at the age of 20?",
-      "options": [
-        "Abel",
-        "Galois",
-        "Gauss",
-        "Euler"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Galois (Topic: Science: Mathematics).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-9",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which of these video game series have NOT had a promotional item appear in Team Fortress 2?",
-      "options": [
-        "The Binding of Isaac",
-        "Quake",
-        "Fallout",
-        "Half-Life"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Half-Life (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-10",
+      "id": "web-otdb-2026-12-17-8",
       "category": "tech",
-      "difficulty": "easy",
-      "question": "What does GHz stand for?",
-      "options": [
-        "Gigahatz",
-        "Gigahetz",
-        "Gigahertz",
-        "Gigahotz"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Gigahertz (Topic: Science: Computers).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-11",
-      "category": "culture",
       "difficulty": "hard",
-      "question": "In the game Cry of Fear, which enemy can cause the player to kill themselves if they are wielding a loaded firearm?",
+      "question": "How many Hz does the video standard PAL support?",
       "options": [
-        "Psycho",
-        "Drowned",
-        "Citalopram",
-        "Suicider"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Drowned (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-12",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which of the following bands is Tom DeLonge not a part of?",
-      "options": [
-        "Box Car Racer",
-        "Blink-182",
-        "Angels & Airwaves",
-        "+44"
+        "59",
+        "25",
+        "60",
+        "50"
       ],
       "correctIndex": 3,
-      "explanation": "Correct answer: +44 (Topic: Entertainment: Music).",
+      "explanation": "Correct answer: 50 (Topic: Science: Computers).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
+      "fetchedDate": "2026-12-17"
     },
     {
-      "id": "web-otdb-2026-12-16-13",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Which of the following  British Monarchs never appeared on a circulated pound sterling coin?",
-      "options": [
-        "Charles II",
-        "George VI",
-        "Victoria",
-        "Edward VIII"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Edward VIII (Topic: General Knowledge).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-14",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Who in Pulp Fiction says \"No, they got the metric system there, they wouldn't know what the f*** a Quarter Pounder is.\"",
-      "options": [
-        "Jimmie Dimmick",
-        "Vincent Vega",
-        "Jules Winnfield",
-        "Butch Coolidge"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Vincent Vega (Topic: Entertainment: Film).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-15",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "In Rust, how many Timed Explosive Charges does it take to destroy a Ladder Hatch?",
-      "options": [
-        "5",
-        "2",
-        "3",
-        "1"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: 1 (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-16",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which radio personality calls himself \"The King of All Media\"?",
-      "options": [
-        "Rush Limbaugh",
-        "Howard Stern",
-        "Pete Tong",
-        "Ryan Seacrest"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Howard Stern (Topic: Celebrities).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-17",
-      "category": "sports",
-      "difficulty": "medium",
-      "question": "What country hosted the 2014 Winter Olympics?",
-      "options": [
-        "United States",
-        "Germany",
-        "Russia",
-        "Canada"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Russia (Topic: Sports).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-18",
-      "category": "history",
-      "difficulty": "easy",
-      "question": "Former United States President Bill Clinton famously played which instrument?",
-      "options": [
-        "Piano",
-        "Baritone horn",
-        "Saxophone",
-        "Violin"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Saxophone (Topic: Politics).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
-    },
-    {
-      "id": "web-otdb-2026-12-16-19",
+      "id": "web-otdb-2026-12-17-9",
       "category": "culture",
       "difficulty": "hard",
       "question": "Who is a pioneer of \"Minimal Music\" in 1960s?",
@@ -466,75 +296,245 @@
       "explanation": "Correct answer: Steve Reich (Topic: Entertainment: Music).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
+      "fetchedDate": "2026-12-17"
     },
     {
-      "id": "web-otdb-2026-12-16-20",
-      "category": "history",
-      "difficulty": "hard",
-      "question": "In what year did the Battle of Verdun take place?",
+      "id": "web-otdb-2026-12-17-10",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Where does Stephen King's \"IT\" take place?",
       "options": [
-        "1918",
-        "1915",
-        "1917",
-        "1916"
+        "Rockford, Illinois",
+        "Kingsland, Texas",
+        "Innsmouth, Massachusetts",
+        "Derry, Maine"
       ],
       "correctIndex": 3,
-      "explanation": "Correct answer: 1916 (Topic: History).",
+      "explanation": "Correct answer: Derry, Maine (Topic: Entertainment: Books).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
+      "fetchedDate": "2026-12-17"
     },
     {
-      "id": "web-otdb-2026-12-16-21",
-      "category": "sports",
+      "id": "web-otdb-2026-12-17-11",
+      "category": "culture",
       "difficulty": "easy",
-      "question": "How many players are there in an association football/soccer team?",
+      "question": "In 2013, virtual pop-star Hatsune Miku had a sponsorship with which pizza chain?",
       "options": [
-        "10",
-        "11",
-        "9",
-        "8"
+        "Papa John's",
+        "Domino's",
+        "Sabarro's",
+        "Pizza Hut"
       ],
       "correctIndex": 1,
-      "explanation": "Correct answer: 11 (Topic: Sports).",
+      "explanation": "Correct answer: Domino's (Topic: Entertainment: Japanese Anime & Manga).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
+      "fetchedDate": "2026-12-17"
     },
     {
-      "id": "web-otdb-2026-12-16-22",
-      "category": "history",
-      "difficulty": "hard",
-      "question": "List the following Iranic empires in chronological order:",
+      "id": "web-otdb-2026-12-17-12",
+      "category": "geography",
+      "difficulty": "easy",
+      "question": "Guyana is in which continent?",
       "options": [
-        "Achaemenid, Median, Sassanid, Parthian",
-        "Median, Achaemenid, Sassanid, Parthian",
-        "Median, Achaemenid, Parthian, Sassanid",
-        "Achaemenid, Median, Parthian, Sassanid"
+        "South America",
+        "Africa",
+        "North America",
+        "Asia"
       ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Median, Achaemenid, Parthian, Sassanid (Topic: History).",
+      "correctIndex": 0,
+      "explanation": "Correct answer: South America (Topic: Geography).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
+      "fetchedDate": "2026-12-17"
     },
     {
-      "id": "web-otdb-2026-12-16-23",
-      "category": "science",
+      "id": "web-otdb-2026-12-17-13",
+      "category": "culture",
       "difficulty": "medium",
-      "question": "What do you study if you are studying entomology?",
+      "question": "Who's the creator of Geometry Dash?",
       "options": [
-        "Fish",
-        "the Brain",
-        "Insects",
-        "Humans"
+        "Adam Engels",
+        "Robert Topala",
+        "Scott Cawthon",
+        "Andrew Spinks"
       ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Insects (Topic: Science & Nature).",
+      "correctIndex": 1,
+      "explanation": "Correct answer: Robert Topala (Topic: Entertainment: Video Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-16"
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-14",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "What was the original release date of Grand Theft Auto V?",
+      "options": [
+        "April 14, 2015",
+        "November 18, 2014",
+        "August 17, 2013",
+        "September 17, 2013"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: September 17, 2013 (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-15",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "What was the subject of the 2014 song \"CoCo\" by American rapper O. T. Genasis?",
+      "options": [
+        "Cocaine",
+        "Conan O'Brien",
+        "Cobalt(II) carbonate",
+        "Coconut cream pie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Cocaine (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-16",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "What year did Dire Straits's Song \"Money for Nothing\" release?",
+      "options": [
+        "1980",
+        "1985",
+        "1973",
+        "1991"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: 1985 (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-17",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "What is the British term for a 64th note?",
+      "options": [
+        "Semihemidemisemiquaver",
+        "Demisemiquaver",
+        "Hemidemisemiquaver",
+        "Semiquaver"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Hemidemisemiquaver (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-18",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "What does VR stand for?",
+      "options": [
+        "Visual Recognition",
+        "Very Real",
+        "Voice Recognition",
+        "Virtual Reality"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Virtual Reality (Topic: General Knowledge).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-19",
+      "category": "tech",
+      "difficulty": "hard",
+      "question": "Who invented the \"Spanning Tree Protocol\"?",
+      "options": [
+        "Radia Perlman",
+        "Vint Cerf",
+        "Paul Vixie",
+        "Michael Roberts"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Radia Perlman (Topic: Science: Computers).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-20",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "In the 2015 RPG \"Undertale\", which character do you first encounter after falling down into the underground?",
+      "options": [
+        "Sans",
+        "Papyrus",
+        "Flowey",
+        "Toriel"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Flowey (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-21",
+      "category": "history",
+      "difficulty": "easy",
+      "question": "Which one of these was not a beach landing site in the Invasion of Normandy?",
+      "options": [
+        "Gold",
+        "Sword",
+        "Silver",
+        "Juno"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Silver (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-22",
+      "category": "sports",
+      "difficulty": "medium",
+      "question": "In 2016, who won the Formula 1 World Constructor's Championship for the third time in a row?",
+      "options": [
+        "Red Bull Racing Renault",
+        "Mercedes-AMG Petronas",
+        "McLaren Honda",
+        "Scuderia Ferrari"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Mercedes-AMG Petronas (Topic: Sports).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "id": "web-otdb-2026-12-17-23",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Trypophobia is the fear of",
+      "options": [
+        "swimming in deep water",
+        "eating too much",
+        "public speaking",
+        "groups of holes"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: groups of holes (Topic: General Knowledge).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-17"
     }
   ]
 }
