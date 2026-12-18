@@ -1,540 +1,131 @@
 {
-  "date": "2026-12-17",
-  "updatedAt": "2026-12-17T12:49:57.470Z",
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18T12:28:53.267Z",
   "sources": [
-    "Wikipedia On This Day",
-    "Open Trivia DB"
+    "Wikipedia On This Day"
   ],
   "facts": [
     {
-      "id": "fact-2026-12-17-0",
-      "year": 2021,
-      "title": "2021 Osaka building fire",
-      "summary": "a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.",
-      "url": "https://en.wikipedia.org/wiki/2021_Osaka_building_fire",
-      "date": "2026-12-17"
+      "id": "fact-2026-12-18-0",
+      "year": 2023,
+      "title": "2023 Serbian election protests",
+      "summary": "A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.",
+      "url": "https://en.wikipedia.org/wiki/2023_Serbian_election_protests",
+      "date": "2026-12-18"
     },
     {
-      "id": "fact-2026-12-17-1",
-      "year": 2016,
-      "title": "2016 Irkutsk mass methanol poisoning",
-      "summary": "The first victims of a mass methanol poisoning, which eventually killed more than 70 people in Irkutsk, Russia, began arriving at hospitals.",
-      "url": "https://en.wikipedia.org/wiki/2016_Irkutsk_mass_methanol_poisoning",
-      "date": "2026-12-17"
+      "id": "fact-2026-12-18-1",
+      "year": 2017,
+      "title": "Amtrak Cascades",
+      "summary": "An Amtrak Cascades passenger train derailed near DuPont, Washington, killing three people and injuring sixty-five others.",
+      "url": "https://en.wikipedia.org/wiki/Amtrak_Cascades",
+      "date": "2026-12-18"
     },
     {
-      "id": "fact-2026-12-17-2",
-      "year": 2010,
-      "title": "Arab Spring",
-      "summary": "Arab Spring: Mohamed Bouazizi, a street vendor in Sidi Bouzid, set himself on fire in protest against police harassment, triggering the Tunisian revolution.",
-      "url": "https://en.wikipedia.org/wiki/Arab_Spring",
-      "date": "2026-12-17"
+      "id": "fact-2026-12-18-2",
+      "year": 1996,
+      "title": "Oakland Unified School District",
+      "summary": "The school board of Oakland, California, passed a controversial resolution officially declaring African-American Vernacular English to be a separate language or dialect.",
+      "url": "https://en.wikipedia.org/wiki/Oakland_Unified_School_District",
+      "date": "2026-12-18"
     },
     {
-      "id": "fact-2026-12-17-3",
-      "year": 1990,
-      "title": "LGBTQ movements",
-      "summary": "American gay rights activist William E. Woods brought three same-sex couples to fill out marriage licenses in Honolulu.",
-      "url": "https://en.wikipedia.org/wiki/LGBTQ_movements",
-      "date": "2026-12-17"
+      "id": "fact-2026-12-18-3",
+      "year": 1979,
+      "title": "Mohammad Mofatteh",
+      "summary": "Mohammad Mofatteh, an Iranian philosopher, was assassinated by the Forqan Group.",
+      "url": "https://en.wikipedia.org/wiki/Mohammad_Mofatteh",
+      "date": "2026-12-18"
     },
     {
-      "id": "fact-2026-12-17-4",
-      "year": 1983,
-      "title": "The Troubles",
-      "summary": "The Troubles: The Provisional Irish Republican Army detonated a car bomb outside Harrods in London, killing six people and injuring about 90 others.",
-      "url": "https://en.wikipedia.org/wiki/The_Troubles",
-      "date": "2026-12-17"
+      "id": "fact-2026-12-18-4",
+      "year": 1969,
+      "title": "On Her Majesty's Secret Service (film)",
+      "summary": "On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.",
+      "url": "https://en.wikipedia.org/wiki/On_Her_Majesty's_Secret_Service_(film)",
+      "date": "2026-12-18"
     },
     {
-      "id": "fact-2026-12-17-5",
-      "year": 1970,
-      "title": "December 1970 protests in Poland",
-      "summary": "Polish soldiers fired at workers (memorial pictured) emerging from trains in Gdynia, beginning the government's crackdown on mass anti-communist protests across the country.",
-      "url": "https://en.wikipedia.org/wiki/December_1970_protests_in_Poland",
-      "date": "2026-12-17"
+      "id": "fact-2026-12-18-5",
+      "year": 1966,
+      "title": "Epimetheus (moon)",
+      "summary": "Epimetheus (pictured), one of the moons of Saturn, was discovered, but was mistaken for Janus; it took twelve years to determine that they are two distinct objects sharing the same orbit.",
+      "url": "https://en.wikipedia.org/wiki/Epimetheus_(moon)",
+      "date": "2026-12-18"
     }
   ],
   "questions": [
     {
-      "id": "web-wiki-2026-12-17-0",
+      "id": "web-wiki-2026-12-18-0",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 17 in which year did this historic event happen: \"a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.\"?",
+      "question": "On December 18 in which year did this historic event happen: \"A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.\"?",
       "options": [
-        "2021",
-        "1986",
-        "2012",
-        "2003"
+        "1988",
+        "2014",
+        "2005",
+        "2023"
       ],
-      "correctIndex": 0,
-      "explanation": "This happened on December 17, 2021.",
+      "correctIndex": 3,
+      "explanation": "This happened on December 18, 2023.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2021_Osaka_building_fire",
-      "fetchedDate": "2026-12-17"
+      "sourceUrl": "https://en.wikipedia.org/wiki/2023_Serbian_election_protests",
+      "fetchedDate": "2026-12-18"
     },
     {
-      "id": "web-wiki-2026-12-17-1",
+      "id": "web-wiki-2026-12-18-1",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 17 in which year did this historic event happen: \"The first victims of a mass methanol poisoning, which eventually killed more than 70 people in Irkutsk, Russia, began arriving at hospitals.\"?",
+      "question": "On December 18 in which year did this historic event happen: \"An Amtrak Cascades passenger train derailed near DuPont, Washington, killing three people and injuring sixty-five others.\"?",
       "options": [
-        "1998",
-        "1981",
-        "2007",
-        "2016"
+        "2008",
+        "1982",
+        "1999",
+        "2017"
       ],
       "correctIndex": 3,
-      "explanation": "This happened on December 17, 2016.",
+      "explanation": "This happened on December 18, 2017.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2016_Irkutsk_mass_methanol_poisoning",
-      "fetchedDate": "2026-12-17"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amtrak_Cascades",
+      "fetchedDate": "2026-12-18"
     },
     {
-      "id": "web-wiki-2026-12-17-2",
+      "id": "web-wiki-2026-12-18-2",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 17 in which year did this historic event happen: \"Arab Spring: Mohamed Bouazizi, a street vendor in Sidi Bouzid, set himself on fire in protest against police harassment, triggering the Tunisian revolution.\"?",
+      "question": "On December 18 in which year did this historic event happen: \"The school board of Oakland, California, passed a controversial resolution officially declaring African-American Vernacular English to be a separate language or dialect.\"?",
       "options": [
-        "2001",
-        "1975",
-        "1992",
-        "2010"
+        "1978",
+        "1961",
+        "1987",
+        "1996"
       ],
       "correctIndex": 3,
-      "explanation": "This happened on December 17, 2010.",
+      "explanation": "This happened on December 18, 1996.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Arab_Spring",
-      "fetchedDate": "2026-12-17"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Oakland_Unified_School_District",
+      "fetchedDate": "2026-12-18"
     },
     {
-      "id": "web-wiki-2026-12-17-3",
+      "id": "web-wiki-2026-12-18-3",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 17 in which year did this historic event happen: \"American gay rights activist William E. Woods brought three same-sex couples to fill out marriage licenses in Honolulu.\"?",
+      "question": "On December 18 in which year did this historic event happen: \"Mohammad Mofatteh, an Iranian philosopher, was assassinated by the Forqan Group.\"?",
       "options": [
-        "1972",
-        "1981",
-        "1955",
-        "1990"
+        "1944",
+        "1970",
+        "1961",
+        "1979"
       ],
       "correctIndex": 3,
-      "explanation": "This happened on December 17, 1990.",
+      "explanation": "This happened on December 18, 1979.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/LGBTQ_movements",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-0",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "What nickname was given to Air Canada Flight 143 after it ran out of fuel and glided to safety in 1983?",
-      "options": [
-        "Gimli Superb",
-        "Gimli Microlight",
-        "Gimli Chaser",
-        "Gimli Glider"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Gimli Glider (Topic: Vehicles).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-1",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which popular jazz standard begins with the line \"Someday, when I'm awfully low\"?",
-      "options": [
-        "The Way You Look Tonight",
-        "Autumn Leaves",
-        "All the Things You Are",
-        "Dream a Little Dream of Me"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: The Way You Look Tonight (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-2",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "In vanilla Minecraft, you can make armor out of all BUT which of the following?",
-      "options": [
-        "Diamonds",
-        "Emeralds",
-        "Iron",
-        "Leather"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Emeralds (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-3",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Better known by his nickname Logan, what is Wolverine's birth name?",
-      "options": [
-        "Logan Wolf",
-        "Thomas Wilde",
-        "John Savage",
-        "James Howlett"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: James Howlett (Topic: Entertainment: Comics).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-4",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "What is the name of the 2016 mixtape released by Venezuelan electronic producer Arca?",
-      "options": [
-        "Entrañas",
-        "Xen",
-        "Sheep",
-        "&&&&&&"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Entrañas (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-5",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "In what year did Kentucky become the 15th state to join the union?",
-      "options": [
-        "1782",
-        "1798",
-        "1792",
-        "1788"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: 1792 (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-6",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "Which American civilization is the source of the belief that the world would end or drastically change on December 21st, 2012?",
-      "options": [
-        "The Incas",
-        "The Navajos",
-        "The Aztecs",
-        "The Mayans"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: The Mayans (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-7",
-      "category": "geography",
-      "difficulty": "hard",
-      "question": "What is the world's smallest country by population?",
-      "options": [
-        "Marshall Islands",
-        "Lichtenstein",
-        "Vatican City",
-        "Nauru"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Vatican City (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-8",
-      "category": "tech",
-      "difficulty": "hard",
-      "question": "How many Hz does the video standard PAL support?",
-      "options": [
-        "59",
-        "25",
-        "60",
-        "50"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: 50 (Topic: Science: Computers).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-9",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Who is a pioneer of \"Minimal Music\" in 1960s?",
-      "options": [
-        "Brian Eno",
-        "Steve Reich",
-        "Wolfgang Amadeus Mozart",
-        "Sigur Rós"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Steve Reich (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-10",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Where does Stephen King's \"IT\" take place?",
-      "options": [
-        "Rockford, Illinois",
-        "Kingsland, Texas",
-        "Innsmouth, Massachusetts",
-        "Derry, Maine"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Derry, Maine (Topic: Entertainment: Books).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-11",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "In 2013, virtual pop-star Hatsune Miku had a sponsorship with which pizza chain?",
-      "options": [
-        "Papa John's",
-        "Domino's",
-        "Sabarro's",
-        "Pizza Hut"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Domino's (Topic: Entertainment: Japanese Anime & Manga).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-12",
-      "category": "geography",
-      "difficulty": "easy",
-      "question": "Guyana is in which continent?",
-      "options": [
-        "South America",
-        "Africa",
-        "North America",
-        "Asia"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: South America (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-13",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Who's the creator of Geometry Dash?",
-      "options": [
-        "Adam Engels",
-        "Robert Topala",
-        "Scott Cawthon",
-        "Andrew Spinks"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Robert Topala (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-14",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "What was the original release date of Grand Theft Auto V?",
-      "options": [
-        "April 14, 2015",
-        "November 18, 2014",
-        "August 17, 2013",
-        "September 17, 2013"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: September 17, 2013 (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-15",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "What was the subject of the 2014 song \"CoCo\" by American rapper O. T. Genasis?",
-      "options": [
-        "Cocaine",
-        "Conan O'Brien",
-        "Cobalt(II) carbonate",
-        "Coconut cream pie"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Cocaine (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-16",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "What year did Dire Straits's Song \"Money for Nothing\" release?",
-      "options": [
-        "1980",
-        "1985",
-        "1973",
-        "1991"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: 1985 (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-17",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "What is the British term for a 64th note?",
-      "options": [
-        "Semihemidemisemiquaver",
-        "Demisemiquaver",
-        "Hemidemisemiquaver",
-        "Semiquaver"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Hemidemisemiquaver (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-18",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "What does VR stand for?",
-      "options": [
-        "Visual Recognition",
-        "Very Real",
-        "Voice Recognition",
-        "Virtual Reality"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Virtual Reality (Topic: General Knowledge).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-19",
-      "category": "tech",
-      "difficulty": "hard",
-      "question": "Who invented the \"Spanning Tree Protocol\"?",
-      "options": [
-        "Radia Perlman",
-        "Vint Cerf",
-        "Paul Vixie",
-        "Michael Roberts"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Radia Perlman (Topic: Science: Computers).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-20",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "In the 2015 RPG \"Undertale\", which character do you first encounter after falling down into the underground?",
-      "options": [
-        "Sans",
-        "Papyrus",
-        "Flowey",
-        "Toriel"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Flowey (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-21",
-      "category": "history",
-      "difficulty": "easy",
-      "question": "Which one of these was not a beach landing site in the Invasion of Normandy?",
-      "options": [
-        "Gold",
-        "Sword",
-        "Silver",
-        "Juno"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Silver (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-22",
-      "category": "sports",
-      "difficulty": "medium",
-      "question": "In 2016, who won the Formula 1 World Constructor's Championship for the third time in a row?",
-      "options": [
-        "Red Bull Racing Renault",
-        "Mercedes-AMG Petronas",
-        "McLaren Honda",
-        "Scuderia Ferrari"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Mercedes-AMG Petronas (Topic: Sports).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
-    },
-    {
-      "id": "web-otdb-2026-12-17-23",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Trypophobia is the fear of",
-      "options": [
-        "swimming in deep water",
-        "eating too much",
-        "public speaking",
-        "groups of holes"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: groups of holes (Topic: General Knowledge).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-17"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mohammad_Mofatteh",
+      "fetchedDate": "2026-12-18"
     }
   ]
 }
