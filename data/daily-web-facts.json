@@ -1,131 +1,540 @@
 {
-  "date": "2026-12-18",
-  "updatedAt": "2026-12-18T12:28:53.267Z",
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19T11:50:13.743Z",
   "sources": [
-    "Wikipedia On This Day"
+    "Wikipedia On This Day",
+    "Open Trivia DB"
   ],
   "facts": [
     {
-      "id": "fact-2026-12-18-0",
-      "year": 2023,
-      "title": "2023 Serbian election protests",
-      "summary": "A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.",
-      "url": "https://en.wikipedia.org/wiki/2023_Serbian_election_protests",
-      "date": "2026-12-18"
+      "id": "fact-2026-12-19-0",
+      "year": 2016,
+      "title": "Andrei Karlov",
+      "summary": "Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.",
+      "url": "https://en.wikipedia.org/wiki/Andrei_Karlov",
+      "date": "2026-12-19"
     },
     {
-      "id": "fact-2026-12-18-1",
-      "year": 2017,
-      "title": "Amtrak Cascades",
-      "summary": "An Amtrak Cascades passenger train derailed near DuPont, Washington, killing three people and injuring sixty-five others.",
-      "url": "https://en.wikipedia.org/wiki/Amtrak_Cascades",
-      "date": "2026-12-18"
+      "id": "fact-2026-12-19-1",
+      "year": 2013,
+      "title": "European Space Agency",
+      "summary": "The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.",
+      "url": "https://en.wikipedia.org/wiki/European_Space_Agency",
+      "date": "2026-12-19"
     },
     {
-      "id": "fact-2026-12-18-2",
-      "year": 1996,
-      "title": "Oakland Unified School District",
-      "summary": "The school board of Oakland, California, passed a controversial resolution officially declaring African-American Vernacular English to be a separate language or dialect.",
-      "url": "https://en.wikipedia.org/wiki/Oakland_Unified_School_District",
-      "date": "2026-12-18"
+      "id": "fact-2026-12-19-2",
+      "year": 1997,
+      "title": "Titanic (1997 film)",
+      "summary": "Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States.",
+      "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+      "date": "2026-12-19"
     },
     {
-      "id": "fact-2026-12-18-3",
-      "year": 1979,
-      "title": "Mohammad Mofatteh",
-      "summary": "Mohammad Mofatteh, an Iranian philosopher, was assassinated by the Forqan Group.",
-      "url": "https://en.wikipedia.org/wiki/Mohammad_Mofatteh",
-      "date": "2026-12-18"
+      "id": "fact-2026-12-19-3",
+      "year": 1997,
+      "title": "SilkAir Flight 185",
+      "summary": "SilkAir Flight 185 crashed into the Musi River in Indonesia, killing 104 people.",
+      "url": "https://en.wikipedia.org/wiki/SilkAir_Flight_185",
+      "date": "2026-12-19"
     },
     {
-      "id": "fact-2026-12-18-4",
-      "year": 1969,
-      "title": "On Her Majesty's Secret Service (film)",
-      "summary": "On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.",
-      "url": "https://en.wikipedia.org/wiki/On_Her_Majesty's_Secret_Service_(film)",
-      "date": "2026-12-18"
+      "id": "fact-2026-12-19-4",
+      "year": 1985,
+      "title": "Aeroflot Flight 101/435",
+      "summary": "Aeroflot Flight 101/435 was hijacked by its co-pilot; it landed in a cow pasture in China, where he was apprehended.",
+      "url": "https://en.wikipedia.org/wiki/Aeroflot_Flight_101%2F435",
+      "date": "2026-12-19"
     },
     {
-      "id": "fact-2026-12-18-5",
-      "year": 1966,
-      "title": "Epimetheus (moon)",
-      "summary": "Epimetheus (pictured), one of the moons of Saturn, was discovered, but was mistaken for Janus; it took twelve years to determine that they are two distinct objects sharing the same orbit.",
-      "url": "https://en.wikipedia.org/wiki/Epimetheus_(moon)",
-      "date": "2026-12-18"
+      "id": "fact-2026-12-19-5",
+      "year": 1984,
+      "title": "Sino-British Joint Declaration",
+      "summary": "China and the United Kingdom signed the Sino-British Joint Declaration, agreeing to the transfer of sovereignty of Hong Kong to China on 1 July 1997.",
+      "url": "https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration",
+      "date": "2026-12-19"
     }
   ],
   "questions": [
     {
-      "id": "web-wiki-2026-12-18-0",
+      "id": "web-wiki-2026-12-19-0",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 18 in which year did this historic event happen: \"A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.\"?",
+      "question": "On December 19 in which year did this historic event happen: \"Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.\"?",
+      "options": [
+        "1998",
+        "2007",
+        "1981",
+        "2016"
+      ],
+      "correctIndex": 3,
+      "explanation": "This happened on December 19, 2016.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andrei_Karlov",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-wiki-2026-12-19-1",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 19 in which year did this historic event happen: \"The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.\"?",
+      "options": [
+        "1995",
+        "2004",
+        "1978",
+        "2013"
+      ],
+      "correctIndex": 3,
+      "explanation": "This happened on December 19, 2013.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/European_Space_Agency",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-wiki-2026-12-19-2",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 19 in which year did this historic event happen: \"Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States.\"?",
+      "options": [
+        "1979",
+        "1962",
+        "1988",
+        "1997"
+      ],
+      "correctIndex": 3,
+      "explanation": "This happened on December 19, 1997.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-wiki-2026-12-19-3",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 19 in which year did this historic event happen: \"SilkAir Flight 185 crashed into the Musi River in Indonesia, killing 104 people.\"?",
       "options": [
         "1988",
-        "2014",
-        "2005",
-        "2023"
+        "1979",
+        "1997",
+        "1962"
       ],
-      "correctIndex": 3,
-      "explanation": "This happened on December 18, 2023.",
+      "correctIndex": 2,
+      "explanation": "This happened on December 19, 1997.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2023_Serbian_election_protests",
-      "fetchedDate": "2026-12-18"
+      "sourceUrl": "https://en.wikipedia.org/wiki/SilkAir_Flight_185",
+      "fetchedDate": "2026-12-19"
     },
     {
-      "id": "web-wiki-2026-12-18-1",
+      "id": "web-otdb-2026-12-19-0",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Madonna's song \"Hung Up\" includes a piece from which popular 70s song?",
+      "options": [
+        "Gimmie! Gimmie! Gimme! (A Man After Midnight)",
+        "The Chain",
+        "Staying Alive",
+        "Night Fever"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Gimmie! Gimmie! Gimme! (A Man After Midnight) (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-1",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 18 in which year did this historic event happen: \"An Amtrak Cascades passenger train derailed near DuPont, Washington, killing three people and injuring sixty-five others.\"?",
+      "question": "What was the name of the planned invasion of Japan towards the end of World War II?",
       "options": [
-        "2008",
-        "1982",
+        "Operation Downfall",
+        "Operation Aflame",
+        "Operation Boarding Party",
+        "Operation Ironclad"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Operation Downfall (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-2",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "In the TV show 'M*A*S*H', what was the nickname of Corporal Walter O'Reilly?",
+      "options": [
+        "Trapper",
+        "Hawkeye",
+        "Radar",
+        "Hot Lips"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Radar (Topic: Entertainment: Television).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-3",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "Which of the following languages does NOT use gender as a part of its grammar?",
+      "options": [
+        "Polish",
+        "Danish",
+        "Turkish",
+        "German"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Turkish (Topic: General Knowledge).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-4",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "In Digimon, what is the Japanese name for the final evolutionary stage?",
+      "options": [
+        "Mega",
+        "Champion",
+        "Ultimate",
+        "Adult"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Ultimate (Topic: Entertainment: Japanese Anime & Manga).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-5",
+      "category": "history",
+      "difficulty": "easy",
+      "question": "When is the Ides of March?",
+      "options": [
+        "March 14",
+        "March 15",
+        "March 1",
+        "March 31"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: March 15 (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-6",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Who is the lead singer of Arctic Monkeys?",
+      "options": [
+        "Jamie Cook",
+        "Matt Helders",
+        "Nick O'Malley",
+        "Alex Turner"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Alex Turner (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-7",
+      "category": "geography",
+      "difficulty": "easy",
+      "question": "What is the capital of India?",
+      "options": [
+        "Montreal",
+        "Tithi",
+        "Beijing",
+        "New Delhi"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: New Delhi (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-8",
+      "category": "history",
+      "difficulty": "easy",
+      "question": "Who was the Prime Minister of Japan when Japan declared war on the US?",
+      "options": [
+        "Hideki Tojo",
+        "Michinomiya Hirohito",
+        "Isoroku Yamamoto",
+        "Fumimaro Konoe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Hideki Tojo (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-9",
+      "category": "geography",
+      "difficulty": "medium",
+      "question": "What is the name of the only remaining Grand Duchy in the world ?",
+      "options": [
+        "Montenegro",
+        "Andorra",
+        "Liechtenstein",
+        "Luxembourg"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Luxembourg (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-10",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "Who voice acted the character Hiccup in the movie \"How to Train Your Dragon\"?",
+      "options": [
+        "Gerard Butler",
+        "John Powell",
+        "Jack Brauchel",
+        "Jay Baruchel"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Jay Baruchel (Topic: Entertainment: Cartoon & Animations).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-11",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "In what year did William the Conqueror take control of England?",
+      "options": [
+        "1123",
+        "901",
+        "1205",
+        "1066"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: 1066 (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-12",
+      "category": "science",
+      "difficulty": "easy",
+      "question": "What is the least number of sides a polygon can have?",
+      "options": [
+        "1",
+        "2",
+        "7",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: 3 (Topic: Science: Mathematics).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-13",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "Which school in Surrey, England did Steve Backshall attend?",
+      "options": [
+        "Lyndhurst School",
+        "Kings International College",
+        "Tomlinscote School",
+        "Collingwood College"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Collingwood College (Topic: Celebrities).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-14",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "Which of these artists did NOT remix the song \"Faded\" by Alan Walker?",
+      "options": [
+        "Slushii",
+        "Dash Berlin",
+        "Tiësto",
+        "Skrillex"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Skrillex (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-15",
+      "category": "sports",
+      "difficulty": "hard",
+      "question": "Which Italian footballer told Neuer where he's putting his shot and dragging it wide, during the match Italy-Germany, UEFA EURO 2016?",
+      "options": [
+        "Barzagli",
+        "Pelle",
+        "Insigne",
+        "Giaccherini"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Pelle (Topic: Sports).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-16",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "On the NBC show Community, whose catch-phrase was \"Pop! Pop!\"?",
+      "options": [
+        "Leonard",
+        "Magnitude",
+        "Senoir Chang",
+        "Star Burns"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Magnitude (Topic: Entertainment: Television).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-17",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "In the video game series \"Disgaea\", what word does the character Prinny have to include in all sentences they speak?",
+      "options": [
+        "\"Master\"",
+        "\"Boom\"",
+        "\"Plip\"",
+        "\"Dood\""
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: \"Dood\" (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-18",
+      "category": "science",
+      "difficulty": "easy",
+      "question": "How many sides does a Möbius strip have?",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: 1 (Topic: Science: Mathematics).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-19",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Which of the following colors does the Zombie eyes glow in the \"Nuketown\" map in \"Call of Duty: Black Ops II\" Zombies mode?",
+      "options": [
+        "Blue and White",
+        "Red and Blue",
+        "Yellow and Red",
+        "Yellow and Blue"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Yellow and Blue (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-20",
+      "category": "geography",
+      "difficulty": "medium",
+      "question": "Broome is a town in which state of Australia?",
+      "options": [
+        "Tasmania",
+        "Northern Territory",
+        "Western Australia",
+        "South Australia"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Western Australia (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
+    },
+    {
+      "id": "web-otdb-2026-12-19-21",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "What year was Netflix founded?",
+      "options": [
+        "2001",
+        "2004",
         "1999",
-        "2017"
+        "1997"
       ],
       "correctIndex": 3,
-      "explanation": "This happened on December 18, 2017.",
+      "explanation": "Correct answer: 1997 (Topic: Entertainment: Television).",
       "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Amtrak_Cascades",
-      "fetchedDate": "2026-12-18"
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
     },
     {
-      "id": "web-wiki-2026-12-18-2",
-      "category": "history",
+      "id": "web-otdb-2026-12-19-22",
+      "category": "culture",
       "difficulty": "medium",
-      "question": "On December 18 in which year did this historic event happen: \"The school board of Oakland, California, passed a controversial resolution officially declaring African-American Vernacular English to be a separate language or dialect.\"?",
+      "question": "In \"Breaking Bad,\" which main character was planned to be killed in Season 1 but wasn't because the show creator liked the actor?",
       "options": [
-        "1978",
-        "1961",
-        "1987",
-        "1996"
+        "Gus Fring",
+        "Saul Goodman",
+        "Jesse Pinkman",
+        "Hank Schrader"
       ],
-      "correctIndex": 3,
-      "explanation": "This happened on December 18, 1996.",
+      "correctIndex": 2,
+      "explanation": "Correct answer: Jesse Pinkman (Topic: Entertainment: Television).",
       "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Oakland_Unified_School_District",
-      "fetchedDate": "2026-12-18"
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
     },
     {
-      "id": "web-wiki-2026-12-18-3",
-      "category": "history",
+      "id": "web-otdb-2026-12-19-23",
+      "category": "culture",
       "difficulty": "medium",
-      "question": "On December 18 in which year did this historic event happen: \"Mohammad Mofatteh, an Iranian philosopher, was assassinated by the Forqan Group.\"?",
+      "question": "What is the standard frame rate for animation?",
       "options": [
-        "1944",
-        "1970",
-        "1961",
-        "1979"
+        "30 FPS",
+        "24 FPS",
+        "60 FPS",
+        "12 FPS"
       ],
-      "correctIndex": 3,
-      "explanation": "This happened on December 18, 1979.",
+      "correctIndex": 1,
+      "explanation": "Correct answer: 24 FPS (Topic: Entertainment: Cartoon & Animations).",
       "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Mohammad_Mofatteh",
-      "fetchedDate": "2026-12-18"
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-19"
     }
   ]
 }
