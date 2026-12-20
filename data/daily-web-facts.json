@@ -1,540 +1,540 @@
 {
-  "date": "2026-12-19",
-  "updatedAt": "2026-12-19T11:50:13.743Z",
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T11:56:33.756Z",
   "sources": [
     "Wikipedia On This Day",
     "Open Trivia DB"
   ],
   "facts": [
     {
-      "id": "fact-2026-12-19-0",
-      "year": 2016,
-      "title": "Andrei Karlov",
-      "summary": "Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.",
-      "url": "https://en.wikipedia.org/wiki/Andrei_Karlov",
-      "date": "2026-12-19"
+      "id": "fact-2026-12-20-0",
+      "year": 2007,
+      "title": "Pablo Picasso",
+      "summary": "Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.",
+      "url": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+      "date": "2026-12-20"
     },
     {
-      "id": "fact-2026-12-19-1",
-      "year": 2013,
-      "title": "European Space Agency",
-      "summary": "The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.",
-      "url": "https://en.wikipedia.org/wiki/European_Space_Agency",
-      "date": "2026-12-19"
+      "id": "fact-2026-12-20-1",
+      "year": 2004,
+      "title": "Northern Bank robbery",
+      "summary": "£26.5 million in cash was stolen from the headquarters of Northern Bank in Belfast, Northern Ireland, in one of the largest bank robberies in British history.",
+      "url": "https://en.wikipedia.org/wiki/Northern_Bank_robbery",
+      "date": "2026-12-20"
     },
     {
-      "id": "fact-2026-12-19-2",
-      "year": 1997,
-      "title": "Titanic (1997 film)",
-      "summary": "Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States.",
-      "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
-      "date": "2026-12-19"
+      "id": "fact-2026-12-20-2",
+      "year": 1999,
+      "title": "Handover of Macau",
+      "summary": "Portugal transferred the sovereignty over Macau, which it had administered since the mid–16th century, to China.",
+      "url": "https://en.wikipedia.org/wiki/Handover_of_Macau",
+      "date": "2026-12-20"
     },
     {
-      "id": "fact-2026-12-19-3",
-      "year": 1997,
-      "title": "SilkAir Flight 185",
-      "summary": "SilkAir Flight 185 crashed into the Musi River in Indonesia, killing 104 people.",
-      "url": "https://en.wikipedia.org/wiki/SilkAir_Flight_185",
-      "date": "2026-12-19"
+      "id": "fact-2026-12-20-3",
+      "year": 1995,
+      "title": "American Airlines Flight 965",
+      "summary": "American Airlines Flight 965 crashed into a mountain in Buga, Colombia, killing 159 of the 163 people on board.",
+      "url": "https://en.wikipedia.org/wiki/American_Airlines_Flight_965",
+      "date": "2026-12-20"
     },
     {
-      "id": "fact-2026-12-19-4",
-      "year": 1985,
-      "title": "Aeroflot Flight 101/435",
-      "summary": "Aeroflot Flight 101/435 was hijacked by its co-pilot; it landed in a cow pasture in China, where he was apprehended.",
-      "url": "https://en.wikipedia.org/wiki/Aeroflot_Flight_101%2F435",
-      "date": "2026-12-19"
+      "id": "fact-2026-12-20-4",
+      "year": 1995,
+      "title": "Dayton Agreement",
+      "summary": "Mandated by the Dayton Agreement that ended the Bosnian War, the NATO-led Implementation Force began peacekeeping operations in Bosnia and Herzegovina.",
+      "url": "https://en.wikipedia.org/wiki/Dayton_Agreement",
+      "date": "2026-12-20"
     },
     {
-      "id": "fact-2026-12-19-5",
-      "year": 1984,
-      "title": "Sino-British Joint Declaration",
-      "summary": "China and the United Kingdom signed the Sino-British Joint Declaration, agreeing to the transfer of sovereignty of Hong Kong to China on 1 July 1997.",
-      "url": "https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration",
-      "date": "2026-12-19"
+      "id": "fact-2026-12-20-5",
+      "year": 1987,
+      "title": "List of maritime disasters",
+      "summary": "The deadliest peacetime maritime disaster in history occurred when the MV Doña Paz (pictured) sank after colliding with an oil tanker in the Tablas Strait in the Philippines, resulting in an estimated 4,385 deaths.",
+      "url": "https://en.wikipedia.org/wiki/List_of_maritime_disasters",
+      "date": "2026-12-20"
     }
   ],
   "questions": [
     {
-      "id": "web-wiki-2026-12-19-0",
+      "id": "web-wiki-2026-12-20-0",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 19 in which year did this historic event happen: \"Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.\"?",
+      "question": "On December 20 in which year did this historic event happen: \"Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.\"?",
       "options": [
         "1998",
+        "1972",
         "2007",
-        "1981",
-        "2016"
+        "1989"
       ],
-      "correctIndex": 3,
-      "explanation": "This happened on December 19, 2016.",
+      "correctIndex": 2,
+      "explanation": "This happened on December 20, 2007.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Andrei_Karlov",
-      "fetchedDate": "2026-12-19"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+      "fetchedDate": "2026-12-20"
     },
     {
-      "id": "web-wiki-2026-12-19-1",
+      "id": "web-wiki-2026-12-20-1",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 19 in which year did this historic event happen: \"The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.\"?",
+      "question": "On December 20 in which year did this historic event happen: \"£26.5 million in cash was stolen from the headquarters of Northern Bank in Belfast, Northern Ireland, in one of the largest bank robberies in British history.\"?",
       "options": [
+        "1969",
         "1995",
         "2004",
-        "1978",
+        "1986"
+      ],
+      "correctIndex": 2,
+      "explanation": "This happened on December 20, 2004.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Northern_Bank_robbery",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-wiki-2026-12-20-2",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 20 in which year did this historic event happen: \"Portugal transferred the sovereignty over Macau, which it had administered since the mid–16th century, to China.\"?",
+      "options": [
+        "1990",
+        "1964",
+        "1999",
+        "1981"
+      ],
+      "correctIndex": 2,
+      "explanation": "This happened on December 20, 1999.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Handover_of_Macau",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-wiki-2026-12-20-3",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 20 in which year did this historic event happen: \"American Airlines Flight 965 crashed into a mountain in Buga, Colombia, killing 159 of the 163 people on board.\"?",
+      "options": [
+        "1977",
+        "1995",
+        "1960",
+        "1986"
+      ],
+      "correctIndex": 1,
+      "explanation": "This happened on December 20, 1995.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/American_Airlines_Flight_965",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-0",
+      "category": "geography",
+      "difficulty": "hard",
+      "question": "What national museum will you find in Cooperstown, New York?",
+      "options": [
+        "National Baseball Hall of Fame",
+        "Metropolitan Museum of Art",
+        "Museum of Modern Art",
+        "National Toy Hall of Fame"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: National Baseball Hall of Fame (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-1",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "What is the scientific name of the Common Chimpanzee?",
+      "options": [
+        "Pan troglodytes",
+        "Panthera leo",
+        "Gorilla gorilla",
+        "Pan paniscus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Pan troglodytes (Topic: Animals).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-2",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "In the video game Team Fortress 2, which of these is NOT a primary?",
+      "options": [
+        "Grenade Launcher",
+        "Rocket Launcher",
+        "Scattergun",
+        "Medigun"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Medigun (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-3",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "When was the 3rd album \"Notes from the Underground\" of the band \"Hollywood Undead\" released?",
+      "options": [
+        "2014",
+        "2011",
+        "2009",
         "2013"
       ],
       "correctIndex": 3,
-      "explanation": "This happened on December 19, 2013.",
+      "explanation": "Correct answer: 2013 (Topic: Entertainment: Music).",
       "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/European_Space_Agency",
-      "fetchedDate": "2026-12-19"
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
     },
     {
-      "id": "web-wiki-2026-12-19-2",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "On December 19 in which year did this historic event happen: \"Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States.\"?",
+      "id": "web-otdb-2026-12-20-4",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "What are the cylinder-like parts that pump up and down within the engine?",
       "options": [
-        "1979",
-        "1962",
-        "1988",
-        "1997"
+        "Pistons",
+        "Leaf Springs",
+        "Radiators",
+        "ABS"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Pistons (Topic: Vehicles).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-5",
+      "category": "geography",
+      "difficulty": "medium",
+      "question": "Which of these is NOT an island that is part of the Philippines?",
+      "options": [
+        "Java",
+        "Mindanao",
+        "Palawan",
+        "Luzon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Java (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-6",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "In \"A Hat in Time\", what must Hat Kid collect to finish a level",
+      "options": [
+        "A heart fragment",
+        "A hat",
+        "A relic fragment",
+        "A time piece"
       ],
       "correctIndex": 3,
-      "explanation": "This happened on December 19, 1997.",
+      "explanation": "Correct answer: A time piece (Topic: Entertainment: Video Games).",
       "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
-      "fetchedDate": "2026-12-19"
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
     },
     {
-      "id": "web-wiki-2026-12-19-3",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "On December 19 in which year did this historic event happen: \"SilkAir Flight 185 crashed into the Musi River in Indonesia, killing 104 people.\"?",
-      "options": [
-        "1988",
-        "1979",
-        "1997",
-        "1962"
-      ],
-      "correctIndex": 2,
-      "explanation": "This happened on December 19, 1997.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/SilkAir_Flight_185",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-0",
+      "id": "web-otdb-2026-12-20-7",
       "category": "culture",
       "difficulty": "medium",
-      "question": "Madonna's song \"Hung Up\" includes a piece from which popular 70s song?",
+      "question": "What was studio Trigger's first original long-form animated series for television?",
       "options": [
-        "Gimmie! Gimmie! Gimme! (A Man After Midnight)",
-        "The Chain",
-        "Staying Alive",
-        "Night Fever"
+        "Gurren Lagann",
+        "Inferno Cop",
+        "Kill la Kill",
+        "Kiznaiver"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Kill la Kill (Topic: Entertainment: Japanese Anime & Manga).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-8",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "This composer worked on the 2003 TV series Battlestar Galatica.",
+      "options": [
+        "Bear McCreary",
+        "Jeremy Soule",
+        "Harry Gregson-Williams",
+        "Ramin Djawadi"
       ],
       "correctIndex": 0,
-      "explanation": "Correct answer: Gimmie! Gimmie! Gimme! (A Man After Midnight) (Topic: Entertainment: Music).",
+      "explanation": "Correct answer: Bear McCreary (Topic: Entertainment: Television).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
+      "fetchedDate": "2026-12-20"
     },
     {
-      "id": "web-otdb-2026-12-19-1",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "What was the name of the planned invasion of Japan towards the end of World War II?",
+      "id": "web-otdb-2026-12-20-9",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Which of these actors/actresses is NOT a part of the cast for the 2016 movie \"Suicide Squad\"?",
       "options": [
-        "Operation Downfall",
-        "Operation Aflame",
-        "Operation Boarding Party",
-        "Operation Ironclad"
+        "Scarlett Johansson",
+        "Jared Leto",
+        "Margot Robbie",
+        "Will Smith"
       ],
       "correctIndex": 0,
-      "explanation": "Correct answer: Operation Downfall (Topic: History).",
+      "explanation": "Correct answer: Scarlett Johansson (Topic: Entertainment: Film).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
+      "fetchedDate": "2026-12-20"
     },
     {
-      "id": "web-otdb-2026-12-19-2",
+      "id": "web-otdb-2026-12-20-10",
       "category": "culture",
-      "difficulty": "easy",
-      "question": "In the TV show 'M*A*S*H', what was the nickname of Corporal Walter O'Reilly?",
+      "difficulty": "medium",
+      "question": "What is the name of the protagonist of the 2017 anime \"Land of the Lustrous\"?",
       "options": [
-        "Trapper",
-        "Hawkeye",
-        "Radar",
-        "Hot Lips"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Radar (Topic: Entertainment: Television).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-3",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Which of the following languages does NOT use gender as a part of its grammar?",
-      "options": [
-        "Polish",
-        "Danish",
-        "Turkish",
-        "German"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Turkish (Topic: General Knowledge).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-4",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "In Digimon, what is the Japanese name for the final evolutionary stage?",
-      "options": [
-        "Mega",
-        "Champion",
-        "Ultimate",
-        "Adult"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Ultimate (Topic: Entertainment: Japanese Anime & Manga).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-5",
-      "category": "history",
-      "difficulty": "easy",
-      "question": "When is the Ides of March?",
-      "options": [
-        "March 14",
-        "March 15",
-        "March 1",
-        "March 31"
+        "Padparadscha",
+        "Phosphophyllite",
+        "Watermelon Tourmaline",
+        "Cinnabar"
       ],
       "correctIndex": 1,
-      "explanation": "Correct answer: March 15 (Topic: History).",
+      "explanation": "Correct answer: Phosphophyllite (Topic: Entertainment: Japanese Anime & Manga).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
+      "fetchedDate": "2026-12-20"
     },
     {
-      "id": "web-otdb-2026-12-19-6",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Who is the lead singer of Arctic Monkeys?",
+      "id": "web-otdb-2026-12-20-11",
+      "category": "sports",
+      "difficulty": "medium",
+      "question": "Who is Manchester United's top premier league goal scorer?",
       "options": [
-        "Jamie Cook",
-        "Matt Helders",
-        "Nick O'Malley",
-        "Alex Turner"
+        "Ryan Giggs",
+        "Wayne Rooney",
+        "David Beckham",
+        "Sir Bobby Charlton"
       ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Alex Turner (Topic: Entertainment: Music).",
+      "correctIndex": 1,
+      "explanation": "Correct answer: Wayne Rooney (Topic: Sports).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
+      "fetchedDate": "2026-12-20"
     },
     {
-      "id": "web-otdb-2026-12-19-7",
-      "category": "geography",
-      "difficulty": "easy",
-      "question": "What is the capital of India?",
+      "id": "web-otdb-2026-12-20-12",
+      "category": "science",
+      "difficulty": "hard",
+      "question": "Which of these did mathematician Leonhard Euler NOT develop?",
       "options": [
-        "Montreal",
-        "Tithi",
-        "Beijing",
-        "New Delhi"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: New Delhi (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-8",
-      "category": "history",
-      "difficulty": "easy",
-      "question": "Who was the Prime Minister of Japan when Japan declared war on the US?",
-      "options": [
-        "Hideki Tojo",
-        "Michinomiya Hirohito",
-        "Isoroku Yamamoto",
-        "Fumimaro Konoe"
+        "An improvement to the Fast Fourier Transform",
+        "A formula linking vertices, edges and faces on a graph",
+        "A method of solving first-order differential equations",
+        "An identity linking the numbers e, pi and i"
       ],
       "correctIndex": 0,
-      "explanation": "Correct answer: Hideki Tojo (Topic: History).",
+      "explanation": "Correct answer: An improvement to the Fast Fourier Transform (Topic: Science: Mathematics).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
+      "fetchedDate": "2026-12-20"
     },
     {
-      "id": "web-otdb-2026-12-19-9",
-      "category": "geography",
-      "difficulty": "medium",
-      "question": "What is the name of the only remaining Grand Duchy in the world ?",
-      "options": [
-        "Montenegro",
-        "Andorra",
-        "Liechtenstein",
-        "Luxembourg"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Luxembourg (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-10",
+      "id": "web-otdb-2026-12-20-13",
       "category": "culture",
-      "difficulty": "hard",
-      "question": "Who voice acted the character Hiccup in the movie \"How to Train Your Dragon\"?",
-      "options": [
-        "Gerard Butler",
-        "John Powell",
-        "Jack Brauchel",
-        "Jay Baruchel"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Jay Baruchel (Topic: Entertainment: Cartoon & Animations).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-11",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "In what year did William the Conqueror take control of England?",
-      "options": [
-        "1123",
-        "901",
-        "1205",
-        "1066"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: 1066 (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-12",
-      "category": "science",
       "difficulty": "easy",
-      "question": "What is the least number of sides a polygon can have?",
+      "question": "In \"Mario & Sonic at the Olympic Games\", characters are split into how many types?",
       "options": [
-        "1",
-        "2",
-        "7",
-        "3"
+        "5",
+        "6",
+        "3",
+        "4"
       ],
       "correctIndex": 3,
-      "explanation": "Correct answer: 3 (Topic: Science: Mathematics).",
+      "explanation": "Correct answer: 4 (Topic: Entertainment: Video Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
+      "fetchedDate": "2026-12-20"
     },
     {
-      "id": "web-otdb-2026-12-19-13",
+      "id": "web-otdb-2026-12-20-14",
       "category": "culture",
-      "difficulty": "hard",
-      "question": "Which school in Surrey, England did Steve Backshall attend?",
+      "difficulty": "easy",
+      "question": "The name of Junko Enoshima's imposter at the beginning of Danganronpa: Trigger Happy Havoc is?",
       "options": [
-        "Lyndhurst School",
-        "Kings International College",
-        "Tomlinscote School",
-        "Collingwood College"
+        "Ultimate Imposter",
+        "Komaru Naegi",
+        "Ryota Mitarai",
+        "Mukuro Ikusaba"
       ],
       "correctIndex": 3,
-      "explanation": "Correct answer: Collingwood College (Topic: Celebrities).",
+      "explanation": "Correct answer: Mukuro Ikusaba (Topic: Entertainment: Japanese Anime & Manga).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
+      "fetchedDate": "2026-12-20"
     },
     {
-      "id": "web-otdb-2026-12-19-14",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Which of these artists did NOT remix the song \"Faded\" by Alan Walker?",
-      "options": [
-        "Slushii",
-        "Dash Berlin",
-        "Tiësto",
-        "Skrillex"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Skrillex (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-15",
+      "id": "web-otdb-2026-12-20-15",
       "category": "sports",
       "difficulty": "hard",
-      "question": "Which Italian footballer told Neuer where he's putting his shot and dragging it wide, during the match Italy-Germany, UEFA EURO 2016?",
+      "question": "The Mazda 787B won the 24 Hours of Le Mans in what year?",
       "options": [
-        "Barzagli",
-        "Pelle",
-        "Insigne",
-        "Giaccherini"
+        "1991",
+        "2000",
+        "1990",
+        "1987"
       ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Pelle (Topic: Sports).",
+      "correctIndex": 0,
+      "explanation": "Correct answer: 1991 (Topic: Sports).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
+      "fetchedDate": "2026-12-20"
     },
     {
-      "id": "web-otdb-2026-12-19-16",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "On the NBC show Community, whose catch-phrase was \"Pop! Pop!\"?",
-      "options": [
-        "Leonard",
-        "Magnitude",
-        "Senoir Chang",
-        "Star Burns"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Magnitude (Topic: Entertainment: Television).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-17",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "In the video game series \"Disgaea\", what word does the character Prinny have to include in all sentences they speak?",
-      "options": [
-        "\"Master\"",
-        "\"Boom\"",
-        "\"Plip\"",
-        "\"Dood\""
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: \"Dood\" (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-18",
+      "id": "web-otdb-2026-12-20-16",
       "category": "science",
-      "difficulty": "easy",
-      "question": "How many sides does a Möbius strip have?",
+      "difficulty": "hard",
+      "question": "Which scientific unit is named after an Italian nobleman?",
       "options": [
-        "4",
-        "2",
-        "1",
-        "3"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: 1 (Topic: Science: Mathematics).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-19",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which of the following colors does the Zombie eyes glow in the \"Nuketown\" map in \"Call of Duty: Black Ops II\" Zombies mode?",
-      "options": [
-        "Blue and White",
-        "Red and Blue",
-        "Yellow and Red",
-        "Yellow and Blue"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Yellow and Blue (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-20",
-      "category": "geography",
-      "difficulty": "medium",
-      "question": "Broome is a town in which state of Australia?",
-      "options": [
-        "Tasmania",
-        "Northern Territory",
-        "Western Australia",
-        "South Australia"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Western Australia (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-21",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "What year was Netflix founded?",
-      "options": [
-        "2001",
-        "2004",
-        "1999",
-        "1997"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: 1997 (Topic: Entertainment: Television).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-22",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "In \"Breaking Bad,\" which main character was planned to be killed in Season 1 but wasn't because the show creator liked the actor?",
-      "options": [
-        "Gus Fring",
-        "Saul Goodman",
-        "Jesse Pinkman",
-        "Hank Schrader"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Jesse Pinkman (Topic: Entertainment: Television).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
-    },
-    {
-      "id": "web-otdb-2026-12-19-23",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "What is the standard frame rate for animation?",
-      "options": [
-        "30 FPS",
-        "24 FPS",
-        "60 FPS",
-        "12 FPS"
+        "Hertz",
+        "Volt",
+        "Pascal",
+        "Ohm"
       ],
       "correctIndex": 1,
-      "explanation": "Correct answer: 24 FPS (Topic: Entertainment: Cartoon & Animations).",
+      "explanation": "Correct answer: Volt (Topic: Science & Nature).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-19"
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-17",
+      "category": "tech",
+      "difficulty": "medium",
+      "question": "This former Air Force and NASA engineer is the inventor of the Super Soaker water gun.",
+      "options": [
+        "Frances Northcutt",
+        "Lonnie Johnson",
+        "Bruce D'Andrade",
+        "Ashitey Trebi-Ollennu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Lonnie Johnson (Topic: Science: Gadgets).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-18",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Who wrote \"Harry Potter\"?",
+      "options": [
+        "J.R.R. Tolkien",
+        "Terry Pratchett",
+        "J.K. Rowling",
+        "Daniel Radcliffe"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: J.K. Rowling (Topic: Entertainment: Books).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-19",
+      "category": "geography",
+      "difficulty": "easy",
+      "question": "What state is the largest state of the United States of America?",
+      "options": [
+        "Texas",
+        "California",
+        "Washington",
+        "Alaska"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Alaska (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-20",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Who designed the Chupa Chups logo?",
+      "options": [
+        "Vincent van Gogh",
+        "Pablo Picasso",
+        "Salvador Dali",
+        "Andy Warhol"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Salvador Dali (Topic: Art).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-21",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "In the title of the game \"Luigi's Mansion\", what is the only letter to not appear with a pair of eyes in it?",
+      "options": [
+        "m",
+        "s",
+        "n",
+        "i"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: s (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-22",
+      "category": "history",
+      "difficulty": "hard",
+      "question": "Who was the last emperor of Mexico?",
+      "options": [
+        "Agustín de Iturbide",
+        "Andrés Manuel López Obrador",
+        "Ferdinand Maximilian",
+        "Napoleon III"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Ferdinand Maximilian (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
+    },
+    {
+      "id": "web-otdb-2026-12-20-23",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "Which Roman Emperor led the Roman Empire to reach its maximum territorial extent?",
+      "options": [
+        "Trajan",
+        "Claudius",
+        "Constantine the Great",
+        "Julius Caesar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Trajan (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-20"
     }
   ]
 }
