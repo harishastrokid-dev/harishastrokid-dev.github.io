@@ -1,540 +1,540 @@
 {
-  "date": "2026-12-21",
-  "updatedAt": "2026-12-21T14:53:44.647Z",
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22T13:51:02.914Z",
   "sources": [
     "Wikipedia On This Day",
     "Open Trivia DB"
   ],
   "facts": [
     {
-      "id": "fact-2026-12-21-0",
+      "id": "fact-2026-12-22-0",
       "year": 2018,
-      "title": "Special Boat Service",
-      "summary": "Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.",
-      "url": "https://en.wikipedia.org/wiki/Special_Boat_Service",
-      "date": "2026-12-21"
+      "title": "2018 Sunda Strait tsunami",
+      "summary": "A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.",
+      "url": "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami",
+      "date": "2026-12-22"
     },
     {
-      "id": "fact-2026-12-21-1",
-      "year": 2012,
-      "title": "Maya civilization",
-      "summary": "Countries that were part of the Maya civilization celebrated the end-date of a 5,126-year-long cycle in the Mesoamerican Long Count calendar.",
-      "url": "https://en.wikipedia.org/wiki/Maya_civilization",
-      "date": "2026-12-21"
+      "id": "fact-2026-12-22-1",
+      "year": 2014,
+      "title": "United States Copyright Office",
+      "summary": "The United States Copyright Office stated that works lacking human authorship, such as a photograph taken by a monkey, could not be registered for copyright in the United States.",
+      "url": "https://en.wikipedia.org/wiki/United_States_Copyright_Office",
+      "date": "2026-12-22"
     },
     {
-      "id": "fact-2026-12-21-2",
-      "year": 1995,
-      "title": "Oslo II Accord",
-      "summary": "In accordance with the Oslo II Accord, Israeli troops withdrew from Bethlehem in preparation for the transfer of control to the Palestinian National Authority.",
-      "url": "https://en.wikipedia.org/wiki/Oslo_II_Accord",
-      "date": "2026-12-21"
+      "id": "fact-2026-12-22-2",
+      "year": 2010,
+      "title": "Don't Ask, Don't Tell Repeal Act of 2010",
+      "summary": "The United States repealed its \"don't ask, don't tell\" policy on gay, lesbian and bisexual people in the military (signing pictured).",
+      "url": "https://en.wikipedia.org/wiki/Don't_Ask%2C_Don't_Tell_Repeal_Act_of_2010",
+      "date": "2026-12-22"
     },
     {
-      "id": "fact-2026-12-21-3",
-      "year": 1994,
-      "title": "Popocatépetl",
-      "summary": "Mexico's Popocatépetl volcano, dormant for 47 years, began erupting, and is now one of the nation's most active volcanoes.",
-      "url": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl",
-      "date": "2026-12-21"
+      "id": "fact-2026-12-22-3",
+      "year": 2008,
+      "title": "Kingston Fossil Plant coal fly ash slurry spill",
+      "summary": "A dike ruptured at a waste containment area for a coal-fired power plant in Kingston, Tennessee, releasing 1.1 billion gallons (4.2 million m3) of coal fly ash slurry in the largest industrial spill in US history.",
+      "url": "https://en.wikipedia.org/wiki/Kingston_Fossil_Plant_coal_fly_ash_slurry_spill",
+      "date": "2026-12-22"
     },
     {
-      "id": "fact-2026-12-21-4",
-      "year": 1988,
-      "title": "Pan Am Flight 103",
-      "summary": "A bomb on board Pan Am Flight 103 detonated over Lockerbie, Scotland, killing 270 people.",
-      "url": "https://en.wikipedia.org/wiki/Pan_Am_Flight_103",
-      "date": "2026-12-21"
+      "id": "fact-2026-12-22-4",
+      "year": 2001,
+      "title": "Burhanuddin Rabbani",
+      "summary": "Burhanuddin Rabbani of the Northern Alliance handed over power in Afghanistan to the interim government headed by Hamid Karzai.",
+      "url": "https://en.wikipedia.org/wiki/Burhanuddin_Rabbani",
+      "date": "2026-12-22"
     },
     {
-      "id": "fact-2026-12-21-5",
-      "year": 1988,
-      "title": "Antonov An-225 Mriya",
-      "summary": "The world's heaviest aircraft, the Antonov An-225 Mriya, made its first flight.",
-      "url": "https://en.wikipedia.org/wiki/Antonov_An-225_Mriya",
-      "date": "2026-12-21"
+      "id": "fact-2026-12-22-5",
+      "year": 2001,
+      "title": "Islamic terrorism",
+      "summary": "British Islamic terrorist Richard Reid unsuccessfully attempted to detonate explosives hidden inside his shoes (pictured) on a transatlantic flight from Paris to Miami.",
+      "url": "https://en.wikipedia.org/wiki/Islamic_terrorism",
+      "date": "2026-12-22"
     }
   ],
   "questions": [
     {
-      "id": "web-wiki-2026-12-21-0",
+      "id": "web-wiki-2026-12-22-0",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 21 in which year did this historic event happen: \"Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.\"?",
+      "question": "On December 22 in which year did this historic event happen: \"A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.\"?",
       "options": [
         "1983",
+        "2009",
         "2000",
-        "2018",
-        "2009"
+        "2018"
       ],
-      "correctIndex": 2,
-      "explanation": "This happened on December 21, 2018.",
+      "correctIndex": 3,
+      "explanation": "This happened on December 22, 2018.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Special_Boat_Service",
-      "fetchedDate": "2026-12-21"
+      "sourceUrl": "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami",
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-wiki-2026-12-21-1",
+      "id": "web-wiki-2026-12-22-1",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 21 in which year did this historic event happen: \"Countries that were part of the Maya civilization celebrated the end-date of a 5,126-year-long cycle in the Mesoamerican Long Count calendar.\"?",
+      "question": "On December 22 in which year did this historic event happen: \"The United States Copyright Office stated that works lacking human authorship, such as a photograph taken by a monkey, could not be registered for copyright in the United States.\"?",
       "options": [
-        "1977",
-        "2003",
-        "2012",
-        "1994"
+        "2005",
+        "1979",
+        "1996",
+        "2014"
       ],
-      "correctIndex": 2,
-      "explanation": "This happened on December 21, 2012.",
+      "correctIndex": 3,
+      "explanation": "This happened on December 22, 2014.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Maya_civilization",
-      "fetchedDate": "2026-12-21"
+      "sourceUrl": "https://en.wikipedia.org/wiki/United_States_Copyright_Office",
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-wiki-2026-12-21-2",
+      "id": "web-wiki-2026-12-22-2",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 21 in which year did this historic event happen: \"In accordance with the Oslo II Accord, Israeli troops withdrew from Bethlehem in preparation for the transfer of control to the Palestinian National Authority.\"?",
+      "question": "On December 22 in which year did this historic event happen: \"The United States repealed its \"don't ask, don't tell\" policy on gay, lesbian and bisexual people in the military (signing pictured).\"?",
       "options": [
-        "1986",
-        "1960",
-        "1995",
-        "1977"
+        "1975",
+        "2001",
+        "1992",
+        "2010"
       ],
-      "correctIndex": 2,
-      "explanation": "This happened on December 21, 1995.",
+      "correctIndex": 3,
+      "explanation": "This happened on December 22, 2010.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Oslo_II_Accord",
-      "fetchedDate": "2026-12-21"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Don't_Ask%2C_Don't_Tell_Repeal_Act_of_2010",
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-wiki-2026-12-21-3",
+      "id": "web-wiki-2026-12-22-3",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 21 in which year did this historic event happen: \"Mexico's Popocatépetl volcano, dormant for 47 years, began erupting, and is now one of the nation's most active volcanoes.\"?",
+      "question": "On December 22 in which year did this historic event happen: \"A dike ruptured at a waste containment area for a coal-fired power plant in Kingston, Tennessee, releasing 1.1 billion gallons (4.2 million m3) of coal fly ash slurry in the largest industrial spill in US history.\"?",
       "options": [
-        "1985",
-        "1959",
-        "1976",
-        "1994"
+        "2008",
+        "1973",
+        "1999",
+        "1990"
       ],
-      "correctIndex": 3,
-      "explanation": "This happened on December 21, 1994.",
+      "correctIndex": 0,
+      "explanation": "This happened on December 22, 2008.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl",
-      "fetchedDate": "2026-12-21"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kingston_Fossil_Plant_coal_fly_ash_slurry_spill",
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-otdb-2026-12-21-0",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "What is the title of the first Sherlock Holmes book by Arthur Conan Doyle?",
-      "options": [
-        "The Sign of the Four",
-        "The Doings of Raffles Haw",
-        "A Case of Identity",
-        "A Study in Scarlet"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: A Study in Scarlet (Topic: Entertainment: Books).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
-    },
-    {
-      "id": "web-otdb-2026-12-21-1",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which of the following Mario Kart 8 Deluxe items will NOT make you invincible?",
-      "options": [
-        "Star",
-        "Bullet Bill",
-        "Golden Mushroom",
-        "Boo"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Golden Mushroom (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
-    },
-    {
-      "id": "web-otdb-2026-12-21-2",
-      "category": "science",
-      "difficulty": "easy",
-      "question": "How many bones are in the human body?",
-      "options": [
-        "209",
-        "206",
-        "200",
-        "203"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: 206 (Topic: Science & Nature).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
-    },
-    {
-      "id": "web-otdb-2026-12-21-3",
+      "id": "web-otdb-2026-12-22-0",
       "category": "culture",
       "difficulty": "hard",
-      "question": "Which church's interior in Vatican City was designed in 1503 by renaissance architects including Bramante, Michelangelo and Bernini?",
+      "question": "Who was not in the band \"The Smiths\"?",
       "options": [
-        "St. Peter's Basilica",
-        "Catania Cathedral",
-        "St. Mark’s Basilica",
-        "The Duomo of Florence"
+        "Mike Joyce",
+        "Morrissey",
+        "Martin Chambers",
+        "Andy Rourke"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: St. Peter's Basilica (Topic: General Knowledge).",
+      "correctIndex": 2,
+      "explanation": "Correct answer: Martin Chambers (Topic: Entertainment: Music).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-otdb-2026-12-21-4",
+      "id": "web-otdb-2026-12-22-1",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Which of the following is not a playable race in the MMORPG Guild Wars 2?",
+      "options": [
+        "Sylvari",
+        "Tengu",
+        "Asura",
+        "Charr"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Tengu (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-22"
+    },
+    {
+      "id": "web-otdb-2026-12-22-2",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "What character was once considered to be the 27th letter of the alphabet?",
+      "options": [
+        "Tilde",
+        "Interrobang",
+        "Pilcrow",
+        "Ampersand"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Ampersand (Topic: General Knowledge).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-22"
+    },
+    {
+      "id": "web-otdb-2026-12-22-3",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "When was Chapter 1 of the Source Engine mod \"Underhell\" released?",
+      "options": [
+        "March 3rd, 2011",
+        "October 2nd, 2012",
+        "September 1st, 2013",
+        "September 12th, 2013"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: September 1st, 2013 (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-22"
+    },
+    {
+      "id": "web-otdb-2026-12-22-4",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Which one of these \"Mortal Kombat\" characters has been playable in every single mainline game?",
+      "options": [
+        "Liu Kang",
+        "Sub-Zero",
+        "Scorpion",
+        "Raiden"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Sub-Zero (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-22"
+    },
+    {
+      "id": "web-otdb-2026-12-22-5",
+      "category": "history",
+      "difficulty": "hard",
+      "question": "What was the Canada's first capital?",
+      "options": [
+        "Kingston",
+        "Toronto",
+        "Montreal",
+        "Ottawa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Kingston (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-22"
+    },
+    {
+      "id": "web-otdb-2026-12-22-6",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "What is the name of the Artificial Intelligence system in the 1983 film, \"WarGames\"?",
+      "options": [
+        "War Operation Plan Response",
+        "West Campus Analog Computer",
+        "Master Control Program",
+        "Self Evolving Thought Helix"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: War Operation Plan Response (Topic: Entertainment: Film).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-22"
+    },
+    {
+      "id": "web-otdb-2026-12-22-7",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "What is the real name of \"Warhead\" in the Sega Genesis game \"Vectorman\"?",
+      "options": [
+        "Raster",
+        "Bitmap",
+        "Vectorkid",
+        "Peacehead"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Raster (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-22"
+    },
+    {
+      "id": "web-otdb-2026-12-22-8",
+      "category": "geography",
+      "difficulty": "easy",
+      "question": "What colour is the circle on the Japanese flag?",
+      "options": [
+        "Red",
+        "White",
+        "Yellow",
+        "Black"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Red (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-22"
+    },
+    {
+      "id": "web-otdb-2026-12-22-9",
       "category": "history",
       "difficulty": "medium",
-      "question": "Which of the following ancient Near Eastern peoples still exists as a modern ethnic group?",
+      "question": "The catastrophic nuclear accident that occurred in Ukraine in 1986 occurred at which power plant?",
       "options": [
-        "Elamites",
-        "Hittites",
-        "Babylonians",
-        "Assyrians"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Assyrians (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
-    },
-    {
-      "id": "web-otdb-2026-12-21-5",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "What year did radio icon Howard Stern start a job at radio station WNBC?",
-      "options": [
-        "1995",
-        "1985",
-        "1984",
-        "1982"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: 1982 (Topic: Celebrities).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
-    },
-    {
-      "id": "web-otdb-2026-12-21-6",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "In the \"Ace Attorney\" series, what is the relationship between Apollo Justice and Trucy Wright?",
-      "options": [
-        "They're half-siblings",
-        "They're both attorneys",
-        "They're friends",
-        "They're co-workers"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: They're half-siblings (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
-    },
-    {
-      "id": "web-otdb-2026-12-21-7",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "In \"Gravity Falls\", what does Quentin Trembley do when he is driven out from the White House?",
-      "options": [
-        "Release 1,000 captive salamanders into the white house.",
-        "Leave in peace.",
-        "Eat a salamander and jump out the window.",
-        "Jump out the window."
+        "Mayak",
+        "Ignalina",
+        "Chernobyl",
+        "Kursk"
       ],
       "correctIndex": 2,
-      "explanation": "Correct answer: Eat a salamander and jump out the window. (Topic: Entertainment: Cartoon & Animations).",
+      "explanation": "Correct answer: Chernobyl (Topic: History).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-otdb-2026-12-21-8",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "What is the name of Team Fortress 2's Heavy Weapons Guy's minigun?",
-      "options": [
-        "Sasha",
-        "Anna",
-        "Diana",
-        "Betty"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Sasha (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
-    },
-    {
-      "id": "web-otdb-2026-12-21-9",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which novel by John Grisham was conceived on a road trip to Florida while thinking about stolen books with his wife?",
-      "options": [
-        "The Litigators",
-        "Camino Island",
-        "Rogue Lawyer",
-        "Gray Mountain"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Camino Island (Topic: Entertainment: Books).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
-    },
-    {
-      "id": "web-otdb-2026-12-21-10",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Before getting the shotgun, what did the titular hobo in 'Hobo with a Shotgun' want to purchase?",
-      "options": [
-        "a lawnmower",
-        "a guitar",
-        "a suit",
-        "a revolver"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: a lawnmower (Topic: Entertainment: Film).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
-    },
-    {
-      "id": "web-otdb-2026-12-21-11",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "In which state of America was the Fresh Prince of Bel-Air born and raised in?",
-      "options": [
-        "California",
-        "Florida",
-        "New Jersey",
-        "Pennsylvania"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Pennsylvania (Topic: Entertainment: Television).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
-    },
-    {
-      "id": "web-otdb-2026-12-21-12",
-      "category": "science",
-      "difficulty": "easy",
-      "question": "What is the powerhouse of the cell?",
-      "options": [
-        "Ribosome",
-        "Mitochondria",
-        "Redbull",
-        "Nucleus"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Mitochondria (Topic: Science & Nature).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
-    },
-    {
-      "id": "web-otdb-2026-12-21-13",
+      "id": "web-otdb-2026-12-22-10",
       "category": "culture",
       "difficulty": "hard",
-      "question": "In 2004, which person(s) created \"Roblox\"?",
+      "question": "In the \"Call Of Duty: Zombies\" map \"Origins\", where is \"Stamin-Up\" located?",
       "options": [
-        "Jonas Alto and Sarah Smith",
-        "Erik Cassel",
-        "David Baszucki and Erik Cassel",
-        "James Kolein"
+        "Generator 4",
+        "Generator 5",
+        "Excavation Site",
+        "Generator 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Generator 5 (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-22"
+    },
+    {
+      "id": "web-otdb-2026-12-22-11",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "The 15th century conflicts between the Houses of York and Lancaster are known as the Wars of the what?",
+      "options": [
+        "Wars of the Tulips",
+        "Wars of the Lillies",
+        "Wars of the Roses",
+        "Wars of the Daffodils"
       ],
       "correctIndex": 2,
-      "explanation": "Correct answer: David Baszucki and Erik Cassel (Topic: Entertainment: Video Games).",
+      "explanation": "Correct answer: Wars of the Roses (Topic: History).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-otdb-2026-12-21-14",
+      "id": "web-otdb-2026-12-22-12",
       "category": "culture",
       "difficulty": "medium",
-      "question": "In \"Clash Royale\" what is Arena 4 called?",
+      "question": "In the beginning of the game \"Sonic Adventure\", what color Chaos Emerald does Tails own?",
       "options": [
-        "Barbarian Bowl",
-        "Royal Arena",
-        "P.E.K.K.A's Playhouse",
-        "Spell Valley"
+        "Blue",
+        "Green",
+        "Red",
+        "Purple"
       ],
       "correctIndex": 3,
-      "explanation": "Correct answer: Spell Valley (Topic: Entertainment: Video Games).",
+      "explanation": "Correct answer: Purple (Topic: Entertainment: Video Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-otdb-2026-12-21-15",
-      "category": "sports",
-      "difficulty": "easy",
-      "question": "Which team won the 2015-16 English Premier League?",
-      "options": [
-        "Cheslea",
-        "Manchester United",
-        "Liverpool",
-        "Leicester City"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Leicester City (Topic: Sports).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
-    },
-    {
-      "id": "web-otdb-2026-12-21-16",
+      "id": "web-otdb-2026-12-22-13",
       "category": "culture",
       "difficulty": "easy",
-      "question": "In DC comics, what is Owlman's real name?",
+      "question": "In World of Warcraft, What was the name of the spell that caused a plague that famously killed millions of players in 2005?",
       "options": [
-        "Joseph Chill",
-        "Thomas Wayne Jr.",
-        "Bruce Wayne",
-        "Thomas Wayne"
+        "Corrupted Blood",
+        "Unbound Infestation",
+        "Mutated Infection",
+        "Necrotic Plague"
       ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Thomas Wayne Jr. (Topic: Entertainment: Comics).",
+      "correctIndex": 0,
+      "explanation": "Correct answer: Corrupted Blood (Topic: Entertainment: Video Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-otdb-2026-12-21-17",
-      "category": "science",
+      "id": "web-otdb-2026-12-22-14",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Who is the protagonist of the 2002 film \"Kung Pow! Enter the Fist\"?",
+      "options": [
+        "Master Tang",
+        "Iron Monkey",
+        "Chosen One",
+        "Dragon King"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Chosen One (Topic: Entertainment: Film).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-22"
+    },
+    {
+      "id": "web-otdb-2026-12-22-15",
+      "category": "geography",
       "difficulty": "hard",
-      "question": "What element on the periodic table has 92 electrons?",
+      "question": "Llanfair­pwllgwyngyll­gogery­chwyrn­drobwll­llan­tysilio­gogo­goch is located on which Welsh island?",
       "options": [
-        "Hydrogen",
-        "Uranium",
-        "Sulfur",
-        "Iron"
+        "Bardsey",
+        "Anglesey",
+        "Barry",
+        "Caldey"
       ],
       "correctIndex": 1,
-      "explanation": "Correct answer: Uranium (Topic: Science & Nature).",
+      "explanation": "Correct answer: Anglesey (Topic: Geography).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-otdb-2026-12-21-18",
-      "category": "culture",
+      "id": "web-otdb-2026-12-22-16",
+      "category": "tech",
       "difficulty": "easy",
-      "question": "Which American president appears on a one dollar bill?",
+      "question": "The term \"battery\" to describe an electrical storage device was coined by?",
       "options": [
-        "George Washington",
-        "Abraham Lincoln",
+        "Nikola Tesla",
+        "Alessandro Volta",
         "Benjamin Franklin",
-        "Thomas Jefferson"
+        "Luigi Galvani"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: George Washington (Topic: General Knowledge).",
+      "correctIndex": 2,
+      "explanation": "Correct answer: Benjamin Franklin (Topic: Science: Gadgets).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-otdb-2026-12-21-19",
+      "id": "web-otdb-2026-12-22-17",
       "category": "culture",
       "difficulty": "medium",
-      "question": "In the 2002 video game \"Kingdom Hearts\", how many playable worlds were there?",
+      "question": "Which of these games takes place in the Irish town of Doolin, with the option to play as one of the characters, Ellen and Keats?",
       "options": [
-        "14",
-        "13",
-        "11",
-        "16"
+        "ICO",
+        "Beyond Good & Evil",
+        "Shadow of the Colossus",
+        "Folklore"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: 14 (Topic: Entertainment: Video Games).",
+      "correctIndex": 3,
+      "explanation": "Correct answer: Folklore (Topic: Entertainment: Video Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-otdb-2026-12-21-20",
+      "id": "web-otdb-2026-12-22-18",
       "category": "culture",
       "difficulty": "easy",
-      "question": "A criminal who has “cooked the books” has engaged in what kind of illegal behavior?",
+      "question": "This movie contains the quote, \"I feel the need ... the need for speed!\"",
       "options": [
-        "Accounting Fraud",
-        "Blackmail",
-        "Extortion",
-        "Money Laundering"
+        "The Color of Money",
+        "Days of Thunder",
+        "Top Gun",
+        "Cocktail"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Accounting Fraud (Topic: General Knowledge).",
+      "correctIndex": 2,
+      "explanation": "Correct answer: Top Gun (Topic: Entertainment: Film).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-otdb-2026-12-21-21",
-      "category": "history",
+      "id": "web-otdb-2026-12-22-19",
+      "category": "geography",
       "difficulty": "medium",
-      "question": "Before 2011, \"True Capitalist Radio\" was known by a different name. What was that name?",
+      "question": "What city is the Terracotta Army located in?",
       "options": [
-        "United Capitalists",
-        "True Conservative Radio",
-        "Texan Capitalist Radio",
-        "True Republican Radio"
+        "Beijing",
+        "Shanghai",
+        "Xi'an",
+        "Hong Kong"
       ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: True Conservative Radio (Topic: Politics).",
+      "correctIndex": 2,
+      "explanation": "Correct answer: Xi'an (Topic: Geography).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
+      "fetchedDate": "2026-12-22"
     },
     {
-      "id": "web-otdb-2026-12-21-22",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which of these black metal acts was a solo project?",
-      "options": [
-        "Burzum",
-        "Dissection",
-        "Mayhem",
-        "Darkthrone"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Burzum (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
-    },
-    {
-      "id": "web-otdb-2026-12-21-23",
+      "id": "web-otdb-2026-12-22-20",
       "category": "culture",
       "difficulty": "hard",
-      "question": "In the \"Ace Attorney\" series, who was the truly responsible of the forging of the autopsy report of the pivotal IS-7 incident?",
+      "question": "Which of the following chemicals are found in eggplant seeds?",
       "options": [
-        "Gregory Edgeworth",
-        "Bansai Ichiyanagi",
-        "Tateyuki Shigaraki",
-        "Manfred Von Karma"
+        "Cyanide",
+        "Mescaline",
+        "Psilocybin",
+        "Nicotine"
       ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Bansai Ichiyanagi (Topic: Entertainment: Video Games).",
+      "correctIndex": 3,
+      "explanation": "Correct answer: Nicotine (Topic: General Knowledge).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-21"
+      "fetchedDate": "2026-12-22"
+    },
+    {
+      "id": "web-otdb-2026-12-22-21",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "What does CPR, the emergency procedure to assist someone who has suffered cardiac arrest, stand for?",
+      "options": [
+        "Chronic pain relief",
+        "Cardiopulmonary resuscitation",
+        "Contraceptive prevalence rate",
+        "Cancer pain release"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Cardiopulmonary resuscitation (Topic: Science & Nature).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-22"
+    },
+    {
+      "id": "web-otdb-2026-12-22-22",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "In Slay the Spire, which of the following is NOT a playable character?",
+      "options": [
+        "Defect",
+        "Ironclad",
+        "Silent",
+        "Stoneheart"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Stoneheart (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-22"
+    },
+    {
+      "id": "web-otdb-2026-12-22-23",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "What is the collective noun for bears?",
+      "options": [
+        "Drove",
+        "Husk",
+        "Tribe",
+        "Sloth"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Sloth (Topic: Animals).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-22"
     }
   ]
 }
