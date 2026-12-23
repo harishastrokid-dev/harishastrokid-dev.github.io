@@ -1,540 +1,131 @@
 {
-  "date": "2026-12-22",
-  "updatedAt": "2026-12-22T13:51:02.914Z",
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T13:33:31.339Z",
   "sources": [
-    "Wikipedia On This Day",
-    "Open Trivia DB"
+    "Wikipedia On This Day"
   ],
   "facts": [
     {
-      "id": "fact-2026-12-22-0",
-      "year": 2018,
-      "title": "2018 Sunda Strait tsunami",
-      "summary": "A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.",
-      "url": "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami",
-      "date": "2026-12-22"
-    },
-    {
-      "id": "fact-2026-12-22-1",
-      "year": 2014,
-      "title": "United States Copyright Office",
-      "summary": "The United States Copyright Office stated that works lacking human authorship, such as a photograph taken by a monkey, could not be registered for copyright in the United States.",
-      "url": "https://en.wikipedia.org/wiki/United_States_Copyright_Office",
-      "date": "2026-12-22"
-    },
-    {
-      "id": "fact-2026-12-22-2",
-      "year": 2010,
-      "title": "Don't Ask, Don't Tell Repeal Act of 2010",
-      "summary": "The United States repealed its \"don't ask, don't tell\" policy on gay, lesbian and bisexual people in the military (signing pictured).",
-      "url": "https://en.wikipedia.org/wiki/Don't_Ask%2C_Don't_Tell_Repeal_Act_of_2010",
-      "date": "2026-12-22"
-    },
-    {
-      "id": "fact-2026-12-22-3",
+      "id": "fact-2026-12-23-0",
       "year": 2008,
-      "title": "Kingston Fossil Plant coal fly ash slurry spill",
-      "summary": "A dike ruptured at a waste containment area for a coal-fired power plant in Kingston, Tennessee, releasing 1.1 billion gallons (4.2 million m3) of coal fly ash slurry in the largest industrial spill in US history.",
-      "url": "https://en.wikipedia.org/wiki/Kingston_Fossil_Plant_coal_fly_ash_slurry_spill",
-      "date": "2026-12-22"
+      "title": "Republic of Guinea Armed Forces",
+      "summary": "The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Guinea_Armed_Forces",
+      "date": "2026-12-23"
     },
     {
-      "id": "fact-2026-12-22-4",
-      "year": 2001,
-      "title": "Burhanuddin Rabbani",
-      "summary": "Burhanuddin Rabbani of the Northern Alliance handed over power in Afghanistan to the interim government headed by Hamid Karzai.",
-      "url": "https://en.wikipedia.org/wiki/Burhanuddin_Rabbani",
-      "date": "2026-12-22"
+      "id": "fact-2026-12-23-1",
+      "year": 1997,
+      "title": "Pioneer Helmet",
+      "summary": "The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.",
+      "url": "https://en.wikipedia.org/wiki/Pioneer_Helmet",
+      "date": "2026-12-23"
     },
     {
-      "id": "fact-2026-12-22-5",
-      "year": 2001,
-      "title": "Islamic terrorism",
-      "summary": "British Islamic terrorist Richard Reid unsuccessfully attempted to detonate explosives hidden inside his shoes (pictured) on a transatlantic flight from Paris to Miami.",
-      "url": "https://en.wikipedia.org/wiki/Islamic_terrorism",
-      "date": "2026-12-22"
+      "id": "fact-2026-12-23-2",
+      "year": 1990,
+      "title": "1990 Slovenian independence referendum",
+      "summary": "About 88 percent of eligible voters in Slovenia voted to secede from the Socialist Federal Republic of Yugoslavia.",
+      "url": "https://en.wikipedia.org/wiki/1990_Slovenian_independence_referendum",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "fact-2026-12-23-3",
+      "year": 1984,
+      "title": "Aeroflot Flight 3519",
+      "summary": "An engine fire caused Aeroflot Flight 3519 to crash shortly after takeoff from Krasnoyarsk, USSR, killing all but one of the 111 people on board.",
+      "url": "https://en.wikipedia.org/wiki/Aeroflot_Flight_3519",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "fact-2026-12-23-4",
+      "year": 1958,
+      "title": "Tokyo Tower",
+      "summary": "Tokyo Tower, then the world's tallest freestanding tower, opened.",
+      "url": "https://en.wikipedia.org/wiki/Tokyo_Tower",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "fact-2026-12-23-5",
+      "year": 1957,
+      "title": "Australia national cricket team",
+      "summary": "Leading the Australia national cricket team, Ian Craig became the youngest-ever Test cricket captain at the time.",
+      "url": "https://en.wikipedia.org/wiki/Australia_national_cricket_team",
+      "date": "2026-12-23"
     }
   ],
   "questions": [
     {
-      "id": "web-wiki-2026-12-22-0",
+      "id": "web-wiki-2026-12-23-0",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 22 in which year did this historic event happen: \"A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.\"?",
-      "options": [
-        "1983",
-        "2009",
-        "2000",
-        "2018"
-      ],
-      "correctIndex": 3,
-      "explanation": "This happened on December 22, 2018.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-wiki-2026-12-22-1",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "On December 22 in which year did this historic event happen: \"The United States Copyright Office stated that works lacking human authorship, such as a photograph taken by a monkey, could not be registered for copyright in the United States.\"?",
-      "options": [
-        "2005",
-        "1979",
-        "1996",
-        "2014"
-      ],
-      "correctIndex": 3,
-      "explanation": "This happened on December 22, 2014.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/United_States_Copyright_Office",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-wiki-2026-12-22-2",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "On December 22 in which year did this historic event happen: \"The United States repealed its \"don't ask, don't tell\" policy on gay, lesbian and bisexual people in the military (signing pictured).\"?",
-      "options": [
-        "1975",
-        "2001",
-        "1992",
-        "2010"
-      ],
-      "correctIndex": 3,
-      "explanation": "This happened on December 22, 2010.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Don't_Ask%2C_Don't_Tell_Repeal_Act_of_2010",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-wiki-2026-12-22-3",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "On December 22 in which year did this historic event happen: \"A dike ruptured at a waste containment area for a coal-fired power plant in Kingston, Tennessee, releasing 1.1 billion gallons (4.2 million m3) of coal fly ash slurry in the largest industrial spill in US history.\"?",
+      "question": "On December 23 in which year did this historic event happen: \"The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.\"?",
       "options": [
         "2008",
-        "1973",
+        "1990",
         "1999",
-        "1990"
+        "1973"
       ],
       "correctIndex": 0,
-      "explanation": "This happened on December 22, 2008.",
+      "explanation": "This happened on December 23, 2008.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Kingston_Fossil_Plant_coal_fly_ash_slurry_spill",
-      "fetchedDate": "2026-12-22"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Republic_of_Guinea_Armed_Forces",
+      "fetchedDate": "2026-12-23"
     },
     {
-      "id": "web-otdb-2026-12-22-0",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Who was not in the band \"The Smiths\"?",
-      "options": [
-        "Mike Joyce",
-        "Morrissey",
-        "Martin Chambers",
-        "Andy Rourke"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Martin Chambers (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-1",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which of the following is not a playable race in the MMORPG Guild Wars 2?",
-      "options": [
-        "Sylvari",
-        "Tengu",
-        "Asura",
-        "Charr"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Tengu (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-2",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "What character was once considered to be the 27th letter of the alphabet?",
-      "options": [
-        "Tilde",
-        "Interrobang",
-        "Pilcrow",
-        "Ampersand"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Ampersand (Topic: General Knowledge).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-3",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "When was Chapter 1 of the Source Engine mod \"Underhell\" released?",
-      "options": [
-        "March 3rd, 2011",
-        "October 2nd, 2012",
-        "September 1st, 2013",
-        "September 12th, 2013"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: September 1st, 2013 (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-4",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which one of these \"Mortal Kombat\" characters has been playable in every single mainline game?",
-      "options": [
-        "Liu Kang",
-        "Sub-Zero",
-        "Scorpion",
-        "Raiden"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Sub-Zero (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-5",
-      "category": "history",
-      "difficulty": "hard",
-      "question": "What was the Canada's first capital?",
-      "options": [
-        "Kingston",
-        "Toronto",
-        "Montreal",
-        "Ottawa"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Kingston (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-6",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "What is the name of the Artificial Intelligence system in the 1983 film, \"WarGames\"?",
-      "options": [
-        "War Operation Plan Response",
-        "West Campus Analog Computer",
-        "Master Control Program",
-        "Self Evolving Thought Helix"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: War Operation Plan Response (Topic: Entertainment: Film).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-7",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "What is the real name of \"Warhead\" in the Sega Genesis game \"Vectorman\"?",
-      "options": [
-        "Raster",
-        "Bitmap",
-        "Vectorkid",
-        "Peacehead"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Raster (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-8",
-      "category": "geography",
-      "difficulty": "easy",
-      "question": "What colour is the circle on the Japanese flag?",
-      "options": [
-        "Red",
-        "White",
-        "Yellow",
-        "Black"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Red (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-9",
+      "id": "web-wiki-2026-12-23-1",
       "category": "history",
       "difficulty": "medium",
-      "question": "The catastrophic nuclear accident that occurred in Ukraine in 1986 occurred at which power plant?",
+      "question": "On December 23 in which year did this historic event happen: \"The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.\"?",
       "options": [
-        "Mayak",
-        "Ignalina",
-        "Chernobyl",
-        "Kursk"
+        "1962",
+        "1979",
+        "1997",
+        "1988"
       ],
       "correctIndex": 2,
-      "explanation": "Correct answer: Chernobyl (Topic: History).",
+      "explanation": "This happened on December 23, 1997.",
       "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pioneer_Helmet",
+      "fetchedDate": "2026-12-23"
     },
     {
-      "id": "web-otdb-2026-12-22-10",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "In the \"Call Of Duty: Zombies\" map \"Origins\", where is \"Stamin-Up\" located?",
-      "options": [
-        "Generator 4",
-        "Generator 5",
-        "Excavation Site",
-        "Generator 3"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Generator 5 (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-11",
+      "id": "web-wiki-2026-12-23-2",
       "category": "history",
       "difficulty": "medium",
-      "question": "The 15th century conflicts between the Houses of York and Lancaster are known as the Wars of the what?",
+      "question": "On December 23 in which year did this historic event happen: \"About 88 percent of eligible voters in Slovenia voted to secede from the Socialist Federal Republic of Yugoslavia.\"?",
       "options": [
-        "Wars of the Tulips",
-        "Wars of the Lillies",
-        "Wars of the Roses",
-        "Wars of the Daffodils"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Wars of the Roses (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-12",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "In the beginning of the game \"Sonic Adventure\", what color Chaos Emerald does Tails own?",
-      "options": [
-        "Blue",
-        "Green",
-        "Red",
-        "Purple"
+        "1972",
+        "1981",
+        "1955",
+        "1990"
       ],
       "correctIndex": 3,
-      "explanation": "Correct answer: Purple (Topic: Entertainment: Video Games).",
+      "explanation": "This happened on December 23, 1990.",
       "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1990_Slovenian_independence_referendum",
+      "fetchedDate": "2026-12-23"
     },
     {
-      "id": "web-otdb-2026-12-22-13",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "In World of Warcraft, What was the name of the spell that caused a plague that famously killed millions of players in 2005?",
+      "id": "web-wiki-2026-12-23-3",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 23 in which year did this historic event happen: \"An engine fire caused Aeroflot Flight 3519 to crash shortly after takeoff from Krasnoyarsk, USSR, killing all but one of the 111 people on board.\"?",
       "options": [
-        "Corrupted Blood",
-        "Unbound Infestation",
-        "Mutated Infection",
-        "Necrotic Plague"
+        "1984",
+        "1949",
+        "1975",
+        "1966"
       ],
       "correctIndex": 0,
-      "explanation": "Correct answer: Corrupted Blood (Topic: Entertainment: Video Games).",
+      "explanation": "This happened on December 23, 1984.",
       "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-14",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Who is the protagonist of the 2002 film \"Kung Pow! Enter the Fist\"?",
-      "options": [
-        "Master Tang",
-        "Iron Monkey",
-        "Chosen One",
-        "Dragon King"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Chosen One (Topic: Entertainment: Film).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-15",
-      "category": "geography",
-      "difficulty": "hard",
-      "question": "Llanfair­pwllgwyngyll­gogery­chwyrn­drobwll­llan­tysilio­gogo­goch is located on which Welsh island?",
-      "options": [
-        "Bardsey",
-        "Anglesey",
-        "Barry",
-        "Caldey"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Anglesey (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-16",
-      "category": "tech",
-      "difficulty": "easy",
-      "question": "The term \"battery\" to describe an electrical storage device was coined by?",
-      "options": [
-        "Nikola Tesla",
-        "Alessandro Volta",
-        "Benjamin Franklin",
-        "Luigi Galvani"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Benjamin Franklin (Topic: Science: Gadgets).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-17",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which of these games takes place in the Irish town of Doolin, with the option to play as one of the characters, Ellen and Keats?",
-      "options": [
-        "ICO",
-        "Beyond Good & Evil",
-        "Shadow of the Colossus",
-        "Folklore"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Folklore (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-18",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "This movie contains the quote, \"I feel the need ... the need for speed!\"",
-      "options": [
-        "The Color of Money",
-        "Days of Thunder",
-        "Top Gun",
-        "Cocktail"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Top Gun (Topic: Entertainment: Film).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-19",
-      "category": "geography",
-      "difficulty": "medium",
-      "question": "What city is the Terracotta Army located in?",
-      "options": [
-        "Beijing",
-        "Shanghai",
-        "Xi'an",
-        "Hong Kong"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Xi'an (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-20",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Which of the following chemicals are found in eggplant seeds?",
-      "options": [
-        "Cyanide",
-        "Mescaline",
-        "Psilocybin",
-        "Nicotine"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Nicotine (Topic: General Knowledge).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-21",
-      "category": "science",
-      "difficulty": "medium",
-      "question": "What does CPR, the emergency procedure to assist someone who has suffered cardiac arrest, stand for?",
-      "options": [
-        "Chronic pain relief",
-        "Cardiopulmonary resuscitation",
-        "Contraceptive prevalence rate",
-        "Cancer pain release"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Cardiopulmonary resuscitation (Topic: Science & Nature).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-22",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "In Slay the Spire, which of the following is NOT a playable character?",
-      "options": [
-        "Defect",
-        "Ironclad",
-        "Silent",
-        "Stoneheart"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Stoneheart (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
-    },
-    {
-      "id": "web-otdb-2026-12-22-23",
-      "category": "science",
-      "difficulty": "medium",
-      "question": "What is the collective noun for bears?",
-      "options": [
-        "Drove",
-        "Husk",
-        "Tribe",
-        "Sloth"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Sloth (Topic: Animals).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-22"
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aeroflot_Flight_3519",
+      "fetchedDate": "2026-12-23"
     }
   ]
 }
