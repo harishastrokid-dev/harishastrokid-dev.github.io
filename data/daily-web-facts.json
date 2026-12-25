@@ -1,540 +1,131 @@
 {
-  "date": "2026-12-24",
-  "updatedAt": "2026-12-24T13:40:21.590Z",
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T13:30:43.463Z",
   "sources": [
-    "Wikipedia On This Day",
-    "Open Trivia DB"
+    "Wikipedia On This Day"
   ],
   "facts": [
     {
-      "id": "fact-2026-12-24-0",
-      "year": 2021,
-      "title": "Tatmadaw",
-      "summary": "Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.",
-      "url": "https://en.wikipedia.org/wiki/Tatmadaw",
-      "date": "2026-12-24"
+      "id": "fact-2026-12-25-0",
+      "year": 2024,
+      "title": "Aircraft systems",
+      "summary": "After the loss of aircraft systems, Azerbaijan Airlines Flight 8243 crashed near Aktau International Airport while attempting to perform an emergency landing after being hit by a Russian defense missile.",
+      "url": "https://en.wikipedia.org/wiki/Aircraft_systems",
+      "date": "2026-12-25"
     },
     {
-      "id": "fact-2026-12-24-1",
-      "year": 2008,
-      "title": "Lord's Resistance Army",
-      "summary": "The Lord's Resistance Army, a Ugandan rebel group, began attacks on several villages in the north of the Democratic Republic of the Congo, killing hundreds and committing numerous atrocities.",
-      "url": "https://en.wikipedia.org/wiki/Lord's_Resistance_Army",
-      "date": "2026-12-24"
+      "id": "fact-2026-12-25-1",
+      "year": 2016,
+      "title": "Tupolev Tu-154",
+      "summary": "A Tupolev Tu-154 of the Russian Ministry of Defence crashed into the Black Sea shortly after taking off from Sochi International Airport, killing all 92 people on board.",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154",
+      "date": "2026-12-25"
     },
     {
-      "id": "fact-2026-12-24-2",
-      "year": 1999,
-      "title": "Jihadism",
-      "summary": "Jihadists linked to al-Qaeda hijacked Indian Airlines Flight 814 to force the release of Islamist figures held in prison in India.",
-      "url": "https://en.wikipedia.org/wiki/Jihadism",
-      "date": "2026-12-24"
+      "id": "fact-2026-12-25-2",
+      "year": 2009,
+      "title": "Northwest Airlines Flight 253",
+      "summary": "Aboard Northwest Airlines Flight 253, Umar Farouk Abdulmutallab attempted to detonate plastic explosives hidden in his underwear.",
+      "url": "https://en.wikipedia.org/wiki/Northwest_Airlines_Flight_253",
+      "date": "2026-12-25"
     },
     {
-      "id": "fact-2026-12-24-3",
-      "year": 1979,
-      "title": "Soviet–Afghan War",
-      "summary": "The Soviet government deployed troops in Afghanistan, starting the Soviet–Afghan War.",
-      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War",
-      "date": "2026-12-24"
+      "id": "fact-2026-12-25-3",
+      "year": 2009,
+      "title": "Longford",
+      "summary": "A fire destroyed Longford's 19th-century St Mel's Cathedral, considered the \"flagship cathedral\" of the Irish midlands.",
+      "url": "https://en.wikipedia.org/wiki/Longford",
+      "date": "2026-12-25"
     },
     {
-      "id": "fact-2026-12-24-4",
-      "year": 1973,
-      "title": "United States Congress",
-      "summary": "The U.S. Congress granted home rule to Washington, D.C., allowing the residents to elect their own mayor and a city council.",
-      "url": "https://en.wikipedia.org/wiki/United_States_Congress",
-      "date": "2026-12-24"
+      "id": "fact-2026-12-25-4",
+      "year": 2007,
+      "title": "San Francisco Zoo",
+      "summary": "A tiger at the San Francisco Zoo escaped from its enclosure and attacked three patrons before it was shot and killed.",
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_Zoo",
+      "date": "2026-12-25"
     },
     {
-      "id": "fact-2026-12-24-5",
-      "year": 1968,
-      "title": "Apollo 8",
-      "summary": "Apollo 8, with the astronauts Jim Lovell, William Anders and Frank Borman on board, became the first human spaceflight to reach and orbit the Moon (Earthrise pictured).",
-      "url": "https://en.wikipedia.org/wiki/Apollo_8",
-      "date": "2026-12-24"
+      "id": "fact-2026-12-25-5",
+      "year": 2000,
+      "title": "Vladimir Putin",
+      "summary": "Russian president Vladimir Putin signed into law a bill officially adopting a new national anthem, with music by Alexander Vasilyevich Alexandrov originally composed for the anthem of the Soviet Union.",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+      "date": "2026-12-25"
     }
   ],
   "questions": [
     {
-      "id": "web-wiki-2026-12-24-0",
+      "id": "web-wiki-2026-12-25-0",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 24 in which year did this historic event happen: \"Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.\"?",
+      "question": "On December 25 in which year did this historic event happen: \"After the loss of aircraft systems, Azerbaijan Airlines Flight 8243 crashed near Aktau International Airport while attempting to perform an emergency landing after being hit by a Russian defense missile.\"?",
       "options": [
-        "1986",
-        "2003",
-        "2012",
-        "2021"
+        "2015",
+        "2006",
+        "2024",
+        "1989"
       ],
-      "correctIndex": 3,
-      "explanation": "This happened on December 24, 2021.",
+      "correctIndex": 2,
+      "explanation": "This happened on December 25, 2024.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Tatmadaw",
-      "fetchedDate": "2026-12-24"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aircraft_systems",
+      "fetchedDate": "2026-12-25"
     },
     {
-      "id": "web-wiki-2026-12-24-1",
+      "id": "web-wiki-2026-12-25-1",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 24 in which year did this historic event happen: \"The Lord's Resistance Army, a Ugandan rebel group, began attacks on several villages in the north of the Democratic Republic of the Congo, killing hundreds and committing numerous atrocities.\"?",
+      "question": "On December 25 in which year did this historic event happen: \"A Tupolev Tu-154 of the Russian Ministry of Defence crashed into the Black Sea shortly after taking off from Sochi International Airport, killing all 92 people on board.\"?",
       "options": [
-        "1973",
-        "1999",
-        "1990",
-        "2008"
+        "1998",
+        "2016",
+        "2007",
+        "1981"
       ],
-      "correctIndex": 3,
-      "explanation": "This happened on December 24, 2008.",
+      "correctIndex": 1,
+      "explanation": "This happened on December 25, 2016.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Lord's_Resistance_Army",
-      "fetchedDate": "2026-12-24"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tupolev_Tu-154",
+      "fetchedDate": "2026-12-25"
     },
     {
-      "id": "web-wiki-2026-12-24-2",
+      "id": "web-wiki-2026-12-25-2",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 24 in which year did this historic event happen: \"Jihadists linked to al-Qaeda hijacked Indian Airlines Flight 814 to force the release of Islamist figures held in prison in India.\"?",
+      "question": "On December 25 in which year did this historic event happen: \"Aboard Northwest Airlines Flight 253, Umar Farouk Abdulmutallab attempted to detonate plastic explosives hidden in his underwear.\"?",
       "options": [
-        "1964",
-        "1990",
-        "1981",
-        "1999"
+        "1991",
+        "2000",
+        "1974",
+        "2009"
       ],
       "correctIndex": 3,
-      "explanation": "This happened on December 24, 1999.",
+      "explanation": "This happened on December 25, 2009.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Jihadism",
-      "fetchedDate": "2026-12-24"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Northwest_Airlines_Flight_253",
+      "fetchedDate": "2026-12-25"
     },
     {
-      "id": "web-wiki-2026-12-24-3",
+      "id": "web-wiki-2026-12-25-3",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 24 in which year did this historic event happen: \"The Soviet government deployed troops in Afghanistan, starting the Soviet–Afghan War.\"?",
+      "question": "On December 25 in which year did this historic event happen: \"A fire destroyed Longford's 19th-century St Mel's Cathedral, considered the \"flagship cathedral\" of the Irish midlands.\"?",
       "options": [
-        "1970",
-        "1979",
-        "1961",
-        "1944"
+        "1974",
+        "2009",
+        "2000",
+        "1991"
       ],
       "correctIndex": 1,
-      "explanation": "This happened on December 24, 1979.",
+      "explanation": "This happened on December 25, 2009.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-0",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "What breed of dog was Marley in the film \"Marley & Me\" (2008)?",
-      "options": [
-        "Labrador Retriever",
-        "Dalmatian",
-        "Shiba Inu",
-        "Golden Retriever"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Labrador Retriever (Topic: Entertainment: Film).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-1",
-      "category": "history",
-      "difficulty": "hard",
-      "question": "Which is the hull NO. of the Fletcher class destroyer Fletcher?",
-      "options": [
-        "DD-444",
-        "DD-446",
-        "DD-992",
-        "DD-445"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: DD-445 (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-2",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "According to the Egyptian Myth of Osiris, who murdered Osiris?",
-      "options": [
-        "Anhur",
-        "Ra",
-        "Set",
-        "Horus"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Set (Topic: Mythology).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-3",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "In the game \"Fire Emblem: Shadow Dragon\", what is the central protagonist's name?",
-      "options": [
-        "Robin",
-        "Eliwood",
-        "Marth",
-        "Roy"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Marth (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-4",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "What organ of the body produces bile?",
-      "options": [
-        "Liver",
-        "Pancreas",
-        "Stomach",
-        "Gallbladder"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Liver (Topic: General Knowledge).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-5",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Which animation studio produced \"Log Horizon\"?",
-      "options": [
-        "Xebec",
-        "Satelite",
-        "Production I.G",
-        "Sunrise"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Satelite (Topic: Entertainment: Japanese Anime & Manga).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-6",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "The “fairy” type made it’s debut in which generation of the Pokemon core series games?",
-      "options": [
-        "6th",
-        "4th",
-        "7th",
-        "2nd"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: 6th (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-7",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "In the webcomic \"Ava's Demon\", what sin is \"Nevy Nervine\" based off of?",
-      "options": [
-        "Wrath",
-        "Lust",
-        "Envy",
-        "Sloth"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Envy (Topic: Entertainment: Comics).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-8",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Who was the inspiration for Cuthbert Calculus in the Tintin series?",
-      "options": [
-        "Auguste Picard",
-        "Will Morris",
-        "J. Cecil Maby",
-        "Jacques Piccard"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Auguste Picard (Topic: Entertainment: Comics).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-9",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which survivor in Left 4 Dead sacrificed themself to save the other survivors?",
-      "options": [
-        "Louis",
-        "Bill",
-        "Zoey",
-        "Francis"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Bill (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-10",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Which one of these characters is NOT a playable fighter in Super Smash Bros. Ultimate?",
-      "options": [
-        "Kumatora",
-        "Corrin",
-        "Incineroar",
-        "King K. Rool"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Kumatora (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-11",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which band name isn't a Stand in \"JoJo's Bizarre Adventure\"?",
-      "options": [
-        "Red Hot Chili Peppers",
-        "Survivor",
-        "AC/DC",
-        "Green Day"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: AC/DC (Topic: Entertainment: Japanese Anime & Manga).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-12",
-      "category": "tech",
-      "difficulty": "easy",
-      "question": "What does the \"MP\" stand for in MP3?",
-      "options": [
-        "Moving Picture",
-        "Music Player",
-        "Multi Pass",
-        "Micro Point"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Moving Picture (Topic: Science: Computers).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-13",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Where was Nicki Minaj born?",
-      "options": [
-        "Trinidad and Tobago",
-        "Saint Lucia",
-        "Grenada",
-        "Haiti"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Trinidad and Tobago (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-14",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "In \"JoJo's Bizarre Adventure: Stardust Crusaders\", what is the last name of the protagonist Jotaro?",
-      "options": [
-        "Joestar",
-        "Higashikata",
-        "Cujoh",
-        "Kujo"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Kujo (Topic: Entertainment: Japanese Anime & Manga).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-15",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which of these is NOT the name of an album released by Miami-based producer DJ Khaled?",
-      "options": [
-        "Suffering From Success",
-        "Don't Ever Play Yourself",
-        "Major Key",
-        "I Changed A Lot"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Don't Ever Play Yourself (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-16",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which of these is not a song on the album Graduation by Kanye West?",
-      "options": [
-        "Big Brother",
-        "Waves",
-        "The Glory",
-        "I Wonder"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Waves (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-17",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "In the show \"Steven Universe\", who are the main two employees of The Big Donut?",
-      "options": [
-        "Sadie and Lars",
-        "Erik and Julie",
-        "Steven and James",
-        "Bob and May"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Sadie and Lars (Topic: Entertainment: Cartoon & Animations).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-18",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Which country, not including Japan, has the most people of Japanese descent?",
-      "options": [
-        "Brazil",
-        "United States of America",
-        "China",
-        "South Korea"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Brazil (Topic: General Knowledge).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-19",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Who in this list is one of the co-founders of Valve?",
-      "options": [
-        "Ray Ueno",
-        "Gabe Newell",
-        "Marc Laidlaw",
-        "Robin Walker"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Gabe Newell (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-20",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "What mythology did the god \"Apollo\" come from?",
-      "options": [
-        "Greek and Chinese",
-        "Greek and Roman",
-        "Greek, Roman and Norse",
-        "Roman and Spanish"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Greek and Roman (Topic: Mythology).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-21",
-      "category": "tech",
-      "difficulty": "easy",
-      "question": "In any programming language, what is the most common way to iterate through an array?",
-      "options": [
-        "'While' loops",
-        "'For' loops",
-        "'If' Statements",
-        "'Do-while' loops"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: 'For' loops (Topic: Science: Computers).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-22",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Which chemical element, number 11 in the Periodic table, has the symbol Na?",
-      "options": [
-        "Carbon",
-        "Sodium",
-        "Lead",
-        "Nitrogen"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Sodium (Topic: General Knowledge).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
-    },
-    {
-      "id": "web-otdb-2026-12-24-23",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "In what year was Hearthstone released?",
-      "options": [
-        "2011",
-        "2013",
-        "2014",
-        "2012"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: 2014 (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-24"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Longford",
+      "fetchedDate": "2026-12-25"
     }
   ]
 }
