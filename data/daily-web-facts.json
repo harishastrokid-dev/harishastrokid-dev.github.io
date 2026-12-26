@@ -1,131 +1,540 @@
 {
-  "date": "2026-12-25",
-  "updatedAt": "2026-12-25T13:30:43.463Z",
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-26T12:49:14.787Z",
   "sources": [
-    "Wikipedia On This Day"
+    "Wikipedia On This Day",
+    "Open Trivia DB"
   ],
   "facts": [
     {
-      "id": "fact-2026-12-25-0",
-      "year": 2024,
-      "title": "Aircraft systems",
-      "summary": "After the loss of aircraft systems, Azerbaijan Airlines Flight 8243 crashed near Aktau International Airport while attempting to perform an emergency landing after being hit by a Russian defense missile.",
-      "url": "https://en.wikipedia.org/wiki/Aircraft_systems",
-      "date": "2026-12-25"
+      "id": "fact-2026-12-26-0",
+      "year": 2025,
+      "title": "Israel–Somaliland relations",
+      "summary": "Israel recognises Somaliland as an independent state, becoming the first country to do so.",
+      "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations",
+      "date": "2026-12-26"
     },
     {
-      "id": "fact-2026-12-25-1",
-      "year": 2016,
-      "title": "Tupolev Tu-154",
-      "summary": "A Tupolev Tu-154 of the Russian Ministry of Defence crashed into the Black Sea shortly after taking off from Sochi International Airport, killing all 92 people on board.",
-      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154",
-      "date": "2026-12-25"
+      "id": "fact-2026-12-26-1",
+      "year": 2015,
+      "title": "2015 Garland–Rowlett tornado",
+      "summary": "A violent tornado moved through several suburbs of Dallas, United States, killing ten and injuring almost 500 others.",
+      "url": "https://en.wikipedia.org/wiki/2015_Garland%E2%80%93Rowlett_tornado",
+      "date": "2026-12-26"
     },
     {
-      "id": "fact-2026-12-25-2",
-      "year": 2009,
-      "title": "Northwest Airlines Flight 253",
-      "summary": "Aboard Northwest Airlines Flight 253, Umar Farouk Abdulmutallab attempted to detonate plastic explosives hidden in his underwear.",
-      "url": "https://en.wikipedia.org/wiki/Northwest_Airlines_Flight_253",
-      "date": "2026-12-25"
+      "id": "fact-2026-12-26-2",
+      "year": 2006,
+      "title": "2006 Hengchun earthquakes",
+      "summary": "Two earthquakes off the southwest coast of Taiwan damaged submarine communications cables, disrupting Internet services in Asia and affecting financial transactions.",
+      "url": "https://en.wikipedia.org/wiki/2006_Hengchun_earthquakes",
+      "date": "2026-12-26"
     },
     {
-      "id": "fact-2026-12-25-3",
-      "year": 2009,
-      "title": "Longford",
-      "summary": "A fire destroyed Longford's 19th-century St Mel's Cathedral, considered the \"flagship cathedral\" of the Irish midlands.",
-      "url": "https://en.wikipedia.org/wiki/Longford",
-      "date": "2026-12-25"
+      "id": "fact-2026-12-26-3",
+      "year": 2004,
+      "title": "2004 Indian Ocean earthquake and tsunami",
+      "summary": "A major earthquake and tsunami devastated communities around the Indian Ocean, killing an estimated 227,898 people in 14 countries.",
+      "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami",
+      "date": "2026-12-26"
     },
     {
-      "id": "fact-2026-12-25-4",
-      "year": 2007,
-      "title": "San Francisco Zoo",
-      "summary": "A tiger at the San Francisco Zoo escaped from its enclosure and attacked three patrons before it was shot and killed.",
-      "url": "https://en.wikipedia.org/wiki/San_Francisco_Zoo",
-      "date": "2026-12-25"
+      "id": "fact-2026-12-26-4",
+      "year": 1996,
+      "title": "Killing of JonBenét Ramsey",
+      "summary": "Six-year-old American beauty queen JonBenét Ramsey was found beaten and strangled in the basement of her family's home in Boulder, Colorado.",
+      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+      "date": "2026-12-26"
     },
     {
-      "id": "fact-2026-12-25-5",
-      "year": 2000,
-      "title": "Vladimir Putin",
-      "summary": "Russian president Vladimir Putin signed into law a bill officially adopting a new national anthem, with music by Alexander Vasilyevich Alexandrov originally composed for the anthem of the Soviet Union.",
-      "url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
-      "date": "2026-12-25"
+      "id": "fact-2026-12-26-5",
+      "year": 1996,
+      "title": "Federation of Korean Trade Unions",
+      "summary": "The Federation of Korean Trade Unions called on its 1.2 million members to refuse to work, beginning the largest organized strike in South Korean history.",
+      "url": "https://en.wikipedia.org/wiki/Federation_of_Korean_Trade_Unions",
+      "date": "2026-12-26"
     }
   ],
   "questions": [
     {
-      "id": "web-wiki-2026-12-25-0",
+      "id": "web-wiki-2026-12-26-0",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 25 in which year did this historic event happen: \"After the loss of aircraft systems, Azerbaijan Airlines Flight 8243 crashed near Aktau International Airport while attempting to perform an emergency landing after being hit by a Russian defense missile.\"?",
+      "question": "On December 26 in which year did this historic event happen: \"Israel recognises Somaliland as an independent state, becoming the first country to do so.\"?",
       "options": [
+        "2007",
+        "2025",
+        "1990",
+        "2016"
+      ],
+      "correctIndex": 1,
+      "explanation": "This happened on December 26, 2025.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-wiki-2026-12-26-1",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 26 in which year did this historic event happen: \"A violent tornado moved through several suburbs of Dallas, United States, killing ten and injuring almost 500 others.\"?",
+      "options": [
+        "1997",
         "2015",
         "2006",
-        "2024",
-        "1989"
+        "1980"
+      ],
+      "correctIndex": 1,
+      "explanation": "This happened on December 26, 2015.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2015_Garland%E2%80%93Rowlett_tornado",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-wiki-2026-12-26-2",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 26 in which year did this historic event happen: \"Two earthquakes off the southwest coast of Taiwan damaged submarine communications cables, disrupting Internet services in Asia and affecting financial transactions.\"?",
+      "options": [
+        "1971",
+        "2006",
+        "1997",
+        "1988"
+      ],
+      "correctIndex": 1,
+      "explanation": "This happened on December 26, 2006.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2006_Hengchun_earthquakes",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-wiki-2026-12-26-3",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 26 in which year did this historic event happen: \"A major earthquake and tsunami devastated communities around the Indian Ocean, killing an estimated 227,898 people in 14 countries.\"?",
+      "options": [
+        "1995",
+        "2004",
+        "1969",
+        "1986"
+      ],
+      "correctIndex": 1,
+      "explanation": "This happened on December 26, 2004.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-0",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Who is the main protagonist in the game Life is Strange: Before The Storm?",
+      "options": [
+        "Frank Bowers",
+        "Max Caulfield",
+        "Chloe Price",
+        "Rachel Amber"
       ],
       "correctIndex": 2,
-      "explanation": "This happened on December 25, 2024.",
+      "explanation": "Correct answer: Chloe Price (Topic: Entertainment: Video Games).",
       "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Aircraft_systems",
-      "fetchedDate": "2026-12-25"
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
     },
     {
-      "id": "web-wiki-2026-12-25-1",
-      "category": "history",
+      "id": "web-otdb-2026-12-26-1",
+      "category": "culture",
       "difficulty": "medium",
-      "question": "On December 25 in which year did this historic event happen: \"A Tupolev Tu-154 of the Russian Ministry of Defence crashed into the Black Sea shortly after taking off from Sochi International Airport, killing all 92 people on board.\"?",
+      "question": "In \"Clash Royale\" what is Arena 4 called?",
       "options": [
-        "1998",
-        "2016",
-        "2007",
-        "1981"
+        "P.E.K.K.A's Playhouse",
+        "Royal Arena",
+        "Spell Valley",
+        "Barbarian Bowl"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Spell Valley (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-2",
+      "category": "geography",
+      "difficulty": "medium",
+      "question": "Bikini Atoll is in which country?",
+      "options": [
+        "Marshall Islands",
+        "Christmas Islands",
+        "Fiji",
+        "Bahamas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Marshall Islands (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-3",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "\"Hallelujah\" is a song written by which Canadian recording artist?",
+      "options": [
+        "Leonard Cohen",
+        "Kory Lefkowits",
+        "Ryan Letourneau",
+        "Justin Bieber"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Leonard Cohen (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-4",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Guy's Grocery Games is hosted by which presenter?",
+      "options": [
+        "Guy Fieri",
+        "Ainsley Harriott",
+        "Guy Ritchie",
+        "Guy Martin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Guy Fieri (Topic: Entertainment: Television).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-5",
+      "category": "tech",
+      "difficulty": "easy",
+      "question": "What is the name of Layer 7 of the OSI model?",
+      "options": [
+        "Present",
+        "Application",
+        "Network",
+        "Session"
       ],
       "correctIndex": 1,
-      "explanation": "This happened on December 25, 2016.",
+      "explanation": "Correct answer: Application (Topic: Science: Computers).",
       "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Tupolev_Tu-154",
-      "fetchedDate": "2026-12-25"
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
     },
     {
-      "id": "web-wiki-2026-12-25-2",
-      "category": "history",
+      "id": "web-otdb-2026-12-26-6",
+      "category": "tech",
       "difficulty": "medium",
-      "question": "On December 25 in which year did this historic event happen: \"Aboard Northwest Airlines Flight 253, Umar Farouk Abdulmutallab attempted to detonate plastic explosives hidden in his underwear.\"?",
+      "question": "In programming, what do you call functions with the same name but different implementations?",
       "options": [
-        "1991",
-        "2000",
-        "1974",
-        "2009"
+        "Abstracting",
+        "Inheriting",
+        "Overriding",
+        "Overloading"
       ],
       "correctIndex": 3,
-      "explanation": "This happened on December 25, 2009.",
+      "explanation": "Correct answer: Overloading (Topic: Science: Computers).",
       "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Northwest_Airlines_Flight_253",
-      "fetchedDate": "2026-12-25"
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
     },
     {
-      "id": "web-wiki-2026-12-25-3",
-      "category": "history",
+      "id": "web-otdb-2026-12-26-7",
+      "category": "geography",
       "difficulty": "medium",
-      "question": "On December 25 in which year did this historic event happen: \"A fire destroyed Longford's 19th-century St Mel's Cathedral, considered the \"flagship cathedral\" of the Irish midlands.\"?",
+      "question": "The historical city Timbuktu is located in which West African country?",
       "options": [
-        "1974",
-        "2009",
-        "2000",
-        "1991"
+        "Senegal",
+        "Burkina Faso",
+        "Niger",
+        "Mali"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Mali (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-8",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "About how old is Earth?",
+      "options": [
+        "5.5 Billion Years",
+        "3.5 Billion Years",
+        "2.5 Billion Years",
+        "4.5 Billion Years"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: 4.5 Billion Years (Topic: Science & Nature).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-9",
+      "category": "science",
+      "difficulty": "easy",
+      "question": "What color is a Steller's Jay?",
+      "options": [
+        "blue and black",
+        "grey and black",
+        "blue and white",
+        "blue and grey"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: blue and black (Topic: Animals).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-10",
+      "category": "science",
+      "difficulty": "hard",
+      "question": "What is the approximate value of mathematical constant e?",
+      "options": [
+        "2.72",
+        "1.41",
+        "3.14",
+        "1.62"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: 2.72 (Topic: Science: Mathematics).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-11",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "How many members are there in the idol group \"µ's\"?",
+      "options": [
+        "48",
+        "6",
+        "9",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: 9 (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-12",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "In the Hellboy universe, who founded the BPRD?",
+      "options": [
+        "Johann Kraus",
+        "Kate Corrigan",
+        "Trevor Bruttenholm",
+        "Benjamin Daimio"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Trevor Bruttenholm (Topic: Entertainment: Comics).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-13",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Which of these languages was NOT included in the 2016 song \"Don't Mind\" by Kent Jones?",
+      "options": [
+        "French",
+        "Spanish",
+        "Japanese",
+        "Portuguese"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Portuguese (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-14",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "How many officially recognized dwarf planets in the solar system are named after Polynesian deities?",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: 2 (Topic: Science & Nature).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-15",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "In Minecraft, which of these ingredients is needed to brew a Potion of Water Breathing?",
+      "options": [
+        "Pumpkin",
+        "Pufferfish",
+        "Fishing rod",
+        "Ink sac"
       ],
       "correctIndex": 1,
-      "explanation": "This happened on December 25, 2009.",
+      "explanation": "Correct answer: Pufferfish (Topic: Entertainment: Video Games).",
       "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Longford",
-      "fetchedDate": "2026-12-25"
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-16",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Who was Firestorm's rival during the original run of UK Robot Wars?",
+      "options": [
+        "Panic Attack",
+        "Hypno Disc",
+        "Razer",
+        "Chaos 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Panic Attack (Topic: Entertainment: Television).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-17",
+      "category": "sports",
+      "difficulty": "easy",
+      "question": "Who won the 2016 Formula 1 World Driver's Championship?",
+      "options": [
+        "Kimi Raikkonen",
+        "Max Verstappen",
+        "Lewis Hamilton",
+        "Nico Rosberg"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Nico Rosberg (Topic: Sports).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-18",
+      "category": "history",
+      "difficulty": "easy",
+      "question": "Who rode on horseback to warn the Minutemen that the British were coming during the U.S. Revolutionary War?",
+      "options": [
+        "Nathan Hale",
+        "Paul Revere",
+        "Thomas Paine",
+        "Henry Longfellow"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Paul Revere (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-19",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "What is the Alien Race in the game \"Lego Racers 2\" known as?",
+      "options": [
+        "Turagas",
+        "Slizers",
+        "Roboriders",
+        "Ramas"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Ramas (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-20",
+      "category": "geography",
+      "difficulty": "hard",
+      "question": "Where is Fort Marlborough located?",
+      "options": [
+        "London",
+        "Singapore",
+        "Bengkulu",
+        "Dover"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Bengkulu (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-21",
+      "category": "science",
+      "difficulty": "hard",
+      "question": "Which of these is a colony of polyps and not a jellyfish?",
+      "options": [
+        "Irukandji",
+        "Portuguese Man-of-War",
+        "Sea Nettle",
+        "Sea Wasp"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Portuguese Man-of-War (Topic: Animals).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-22",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "What was the name of the planned invasion of Japan towards the end of World War II?",
+      "options": [
+        "Operation Aflame",
+        "Operation Boarding Party",
+        "Operation Downfall",
+        "Operation Ironclad"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Operation Downfall (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
+    },
+    {
+      "id": "web-otdb-2026-12-26-23",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "What type of dog is 'Handsome Dan', the mascot of Yale University?",
+      "options": [
+        "Boxer",
+        "Bulldog",
+        "Pug",
+        "Yorkshire Terrier"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Bulldog (Topic: General Knowledge).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-26"
     }
   ]
 }
