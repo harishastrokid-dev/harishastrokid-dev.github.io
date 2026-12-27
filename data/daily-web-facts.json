@@ -1,540 +1,540 @@
 {
-  "date": "2026-12-26",
-  "updatedAt": "2026-12-26T12:49:14.787Z",
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T12:59:40.799Z",
   "sources": [
     "Wikipedia On This Day",
     "Open Trivia DB"
   ],
   "facts": [
     {
-      "id": "fact-2026-12-26-0",
-      "year": 2025,
-      "title": "Israel–Somaliland relations",
-      "summary": "Israel recognises Somaliland as an independent state, becoming the first country to do so.",
-      "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations",
-      "date": "2026-12-26"
+      "id": "fact-2026-12-27-0",
+      "year": 2024,
+      "title": "President of South Korea",
+      "summary": "Acting president and prime minister of South Korea Han Duck-soo was impeached by the National Assembly.",
+      "url": "https://en.wikipedia.org/wiki/President_of_South_Korea",
+      "date": "2026-12-27"
     },
     {
-      "id": "fact-2026-12-26-1",
-      "year": 2015,
-      "title": "2015 Garland–Rowlett tornado",
-      "summary": "A violent tornado moved through several suburbs of Dallas, United States, killing ten and injuring almost 500 others.",
-      "url": "https://en.wikipedia.org/wiki/2015_Garland%E2%80%93Rowlett_tornado",
-      "date": "2026-12-26"
+      "id": "fact-2026-12-27-1",
+      "year": 2009,
+      "title": "2009 Iranian presidential election protests",
+      "summary": "During protests in Tehran against the recent presidential election, Iranian security forces opened fire on demonstrators.",
+      "url": "https://en.wikipedia.org/wiki/2009_Iranian_presidential_election_protests",
+      "date": "2026-12-27"
     },
     {
-      "id": "fact-2026-12-26-2",
-      "year": 2006,
-      "title": "2006 Hengchun earthquakes",
-      "summary": "Two earthquakes off the southwest coast of Taiwan damaged submarine communications cables, disrupting Internet services in Asia and affecting financial transactions.",
-      "url": "https://en.wikipedia.org/wiki/2006_Hengchun_earthquakes",
-      "date": "2026-12-26"
+      "id": "fact-2026-12-27-2",
+      "year": 2007,
+      "title": "Benazir Bhutto",
+      "summary": "Former prime minister Benazir Bhutto was assassinated while leaving a Pakistan People's Party political rally at Liaqat National Bagh in Rawalpindi.",
+      "url": "https://en.wikipedia.org/wiki/Benazir_Bhutto",
+      "date": "2026-12-27"
     },
     {
-      "id": "fact-2026-12-26-3",
-      "year": 2004,
-      "title": "2004 Indian Ocean earthquake and tsunami",
-      "summary": "A major earthquake and tsunami devastated communities around the Indian Ocean, killing an estimated 227,898 people in 14 countries.",
-      "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami",
-      "date": "2026-12-26"
+      "id": "fact-2026-12-27-3",
+      "year": 1997,
+      "title": "Loyalist Volunteer Force",
+      "summary": "Loyalist Volunteer Force leader Billy Wright was assassinated in HM Prison Maze by members of the Irish National Liberation Army.",
+      "url": "https://en.wikipedia.org/wiki/Loyalist_Volunteer_Force",
+      "date": "2026-12-27"
     },
     {
-      "id": "fact-2026-12-26-4",
-      "year": 1996,
-      "title": "Killing of JonBenét Ramsey",
-      "summary": "Six-year-old American beauty queen JonBenét Ramsey was found beaten and strangled in the basement of her family's home in Boulder, Colorado.",
-      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-      "date": "2026-12-26"
+      "id": "fact-2026-12-27-4",
+      "year": 1985,
+      "title": "Primatology",
+      "summary": "The body of murdered American primatologist Dian Fossey was discovered inside her cabin in Volcanoes National Park, Rwanda.",
+      "url": "https://en.wikipedia.org/wiki/Primatology",
+      "date": "2026-12-27"
     },
     {
-      "id": "fact-2026-12-26-5",
-      "year": 1996,
-      "title": "Federation of Korean Trade Unions",
-      "summary": "The Federation of Korean Trade Unions called on its 1.2 million members to refuse to work, beginning the largest organized strike in South Korean history.",
-      "url": "https://en.wikipedia.org/wiki/Federation_of_Korean_Trade_Unions",
-      "date": "2026-12-26"
+      "id": "fact-2026-12-27-5",
+      "year": 1979,
+      "title": "Soviet–Afghan War",
+      "summary": "Soviet–Afghan War: Soviet troops stormed Tajbeg Palace outside Kabul, killing Afghan president Hafizullah Amin (pictured) and 200 others.",
+      "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War",
+      "date": "2026-12-27"
     }
   ],
   "questions": [
     {
-      "id": "web-wiki-2026-12-26-0",
+      "id": "web-wiki-2026-12-27-0",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 26 in which year did this historic event happen: \"Israel recognises Somaliland as an independent state, becoming the first country to do so.\"?",
+      "question": "On December 27 in which year did this historic event happen: \"Acting president and prime minister of South Korea Han Duck-soo was impeached by the National Assembly.\"?",
       "options": [
-        "2007",
-        "2025",
-        "1990",
-        "2016"
-      ],
-      "correctIndex": 1,
-      "explanation": "This happened on December 26, 2025.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-wiki-2026-12-26-1",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "On December 26 in which year did this historic event happen: \"A violent tornado moved through several suburbs of Dallas, United States, killing ten and injuring almost 500 others.\"?",
-      "options": [
-        "1997",
+        "1989",
         "2015",
         "2006",
-        "1980"
+        "2024"
       ],
-      "correctIndex": 1,
-      "explanation": "This happened on December 26, 2015.",
+      "correctIndex": 3,
+      "explanation": "This happened on December 27, 2024.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2015_Garland%E2%80%93Rowlett_tornado",
-      "fetchedDate": "2026-12-26"
+      "sourceUrl": "https://en.wikipedia.org/wiki/President_of_South_Korea",
+      "fetchedDate": "2026-12-27"
     },
     {
-      "id": "web-wiki-2026-12-26-2",
+      "id": "web-wiki-2026-12-27-1",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 26 in which year did this historic event happen: \"Two earthquakes off the southwest coast of Taiwan damaged submarine communications cables, disrupting Internet services in Asia and affecting financial transactions.\"?",
+      "question": "On December 27 in which year did this historic event happen: \"During protests in Tehran against the recent presidential election, Iranian security forces opened fire on demonstrators.\"?",
       "options": [
-        "1971",
-        "2006",
+        "2000",
+        "1991",
+        "1974",
+        "2009"
+      ],
+      "correctIndex": 3,
+      "explanation": "This happened on December 27, 2009.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2009_Iranian_presidential_election_protests",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-wiki-2026-12-27-2",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 27 in which year did this historic event happen: \"Former prime minister Benazir Bhutto was assassinated while leaving a Pakistan People's Party political rally at Liaqat National Bagh in Rawalpindi.\"?",
+      "options": [
+        "1989",
+        "1998",
+        "2007",
+        "1972"
+      ],
+      "correctIndex": 2,
+      "explanation": "This happened on December 27, 2007.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Benazir_Bhutto",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-wiki-2026-12-27-3",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 27 in which year did this historic event happen: \"Loyalist Volunteer Force leader Billy Wright was assassinated in HM Prison Maze by members of the Irish National Liberation Army.\"?",
+      "options": [
+        "1962",
+        "1979",
         "1997",
         "1988"
       ],
-      "correctIndex": 1,
-      "explanation": "This happened on December 26, 2006.",
+      "correctIndex": 2,
+      "explanation": "This happened on December 27, 1997.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2006_Hengchun_earthquakes",
-      "fetchedDate": "2026-12-26"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Loyalist_Volunteer_Force",
+      "fetchedDate": "2026-12-27"
     },
     {
-      "id": "web-wiki-2026-12-26-3",
+      "id": "web-otdb-2026-12-27-0",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "What was the first Game released using the Build Engine?",
+      "options": [
+        "Witchaven",
+        "DOOM",
+        "Duke Nukem 3D",
+        "William Shatner's Tekwar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Witchaven (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-1",
+      "category": "tech",
+      "difficulty": "medium",
+      "question": "Which company developed the Hololens?",
+      "options": [
+        "HTC",
+        "Microsoft",
+        "Tobii",
+        "Oculus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Microsoft (Topic: Science: Gadgets).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-2",
+      "category": "science",
+      "difficulty": "hard",
+      "question": "What is the scientific name of the Budgerigar?",
+      "options": [
+        "Nymphicus hollandicus",
+        "Melopsittacus undulatus",
+        "Pyrrhura molinae",
+        "Ara macao"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Melopsittacus undulatus (Topic: Animals).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-3",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "A Caixa Malacacheta is what kind of musical instrument which is commonly used in Latin American music?",
+      "options": [
+        "Maraca",
+        "Snare Drum",
+        "Cow Bell",
+        "Bass Drum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Snare Drum (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-4",
       "category": "history",
-      "difficulty": "medium",
-      "question": "On December 26 in which year did this historic event happen: \"A major earthquake and tsunami devastated communities around the Indian Ocean, killing an estimated 227,898 people in 14 countries.\"?",
-      "options": [
-        "1995",
-        "2004",
-        "1969",
-        "1986"
-      ],
-      "correctIndex": 1,
-      "explanation": "This happened on December 26, 2004.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-0",
-      "category": "culture",
       "difficulty": "easy",
-      "question": "Who is the main protagonist in the game Life is Strange: Before The Storm?",
+      "question": "Who led the Communist Revolution of Russia?",
       "options": [
-        "Frank Bowers",
-        "Max Caulfield",
-        "Chloe Price",
-        "Rachel Amber"
+        "Mikhail Gorbachev",
+        "Vladimir Putin",
+        "Vladimir Lenin",
+        "Joseph Stalin"
       ],
       "correctIndex": 2,
-      "explanation": "Correct answer: Chloe Price (Topic: Entertainment: Video Games).",
+      "explanation": "Correct answer: Vladimir Lenin (Topic: History).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
+      "fetchedDate": "2026-12-27"
     },
     {
-      "id": "web-otdb-2026-12-26-1",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "In \"Clash Royale\" what is Arena 4 called?",
-      "options": [
-        "P.E.K.K.A's Playhouse",
-        "Royal Arena",
-        "Spell Valley",
-        "Barbarian Bowl"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Spell Valley (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-2",
-      "category": "geography",
-      "difficulty": "medium",
-      "question": "Bikini Atoll is in which country?",
-      "options": [
-        "Marshall Islands",
-        "Christmas Islands",
-        "Fiji",
-        "Bahamas"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Marshall Islands (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-3",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "\"Hallelujah\" is a song written by which Canadian recording artist?",
-      "options": [
-        "Leonard Cohen",
-        "Kory Lefkowits",
-        "Ryan Letourneau",
-        "Justin Bieber"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Leonard Cohen (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-4",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Guy's Grocery Games is hosted by which presenter?",
-      "options": [
-        "Guy Fieri",
-        "Ainsley Harriott",
-        "Guy Ritchie",
-        "Guy Martin"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Guy Fieri (Topic: Entertainment: Television).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-5",
-      "category": "tech",
-      "difficulty": "easy",
-      "question": "What is the name of Layer 7 of the OSI model?",
-      "options": [
-        "Present",
-        "Application",
-        "Network",
-        "Session"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Application (Topic: Science: Computers).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-6",
-      "category": "tech",
-      "difficulty": "medium",
-      "question": "In programming, what do you call functions with the same name but different implementations?",
-      "options": [
-        "Abstracting",
-        "Inheriting",
-        "Overriding",
-        "Overloading"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Overloading (Topic: Science: Computers).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-7",
-      "category": "geography",
-      "difficulty": "medium",
-      "question": "The historical city Timbuktu is located in which West African country?",
-      "options": [
-        "Senegal",
-        "Burkina Faso",
-        "Niger",
-        "Mali"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Mali (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-8",
-      "category": "science",
-      "difficulty": "medium",
-      "question": "About how old is Earth?",
-      "options": [
-        "5.5 Billion Years",
-        "3.5 Billion Years",
-        "2.5 Billion Years",
-        "4.5 Billion Years"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: 4.5 Billion Years (Topic: Science & Nature).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-9",
-      "category": "science",
-      "difficulty": "easy",
-      "question": "What color is a Steller's Jay?",
-      "options": [
-        "blue and black",
-        "grey and black",
-        "blue and white",
-        "blue and grey"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: blue and black (Topic: Animals).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-10",
-      "category": "science",
-      "difficulty": "hard",
-      "question": "What is the approximate value of mathematical constant e?",
-      "options": [
-        "2.72",
-        "1.41",
-        "3.14",
-        "1.62"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: 2.72 (Topic: Science: Mathematics).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-11",
+      "id": "web-otdb-2026-12-27-5",
       "category": "culture",
       "difficulty": "hard",
-      "question": "How many members are there in the idol group \"µ's\"?",
+      "question": "What year was Queen Elizabeth II born?",
       "options": [
-        "48",
-        "6",
-        "9",
-        "3"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: 9 (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-12",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "In the Hellboy universe, who founded the BPRD?",
-      "options": [
-        "Johann Kraus",
-        "Kate Corrigan",
-        "Trevor Bruttenholm",
-        "Benjamin Daimio"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Trevor Bruttenholm (Topic: Entertainment: Comics).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-13",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which of these languages was NOT included in the 2016 song \"Don't Mind\" by Kent Jones?",
-      "options": [
-        "French",
-        "Spanish",
-        "Japanese",
-        "Portuguese"
+        "1930",
+        "1923",
+        "1929",
+        "1926"
       ],
       "correctIndex": 3,
-      "explanation": "Correct answer: Portuguese (Topic: Entertainment: Music).",
+      "explanation": "Correct answer: 1926 (Topic: General Knowledge).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
+      "fetchedDate": "2026-12-27"
     },
     {
-      "id": "web-otdb-2026-12-26-14",
-      "category": "science",
-      "difficulty": "medium",
-      "question": "How many officially recognized dwarf planets in the solar system are named after Polynesian deities?",
+      "id": "web-otdb-2026-12-27-6",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "What is Hermione Granger's middle name?",
       "options": [
-        "1",
-        "0",
-        "2",
-        "5"
+        "Jane",
+        "Emma",
+        "Jean",
+        "Jo"
       ],
       "correctIndex": 2,
-      "explanation": "Correct answer: 2 (Topic: Science & Nature).",
+      "explanation": "Correct answer: Jean (Topic: Entertainment: Books).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
+      "fetchedDate": "2026-12-27"
     },
     {
-      "id": "web-otdb-2026-12-26-15",
+      "id": "web-otdb-2026-12-27-7",
       "category": "culture",
       "difficulty": "medium",
-      "question": "In Minecraft, which of these ingredients is needed to brew a Potion of Water Breathing?",
+      "question": "In the game Destiny, who succeeded Peter Dinklage in voicing the protagonist's \"Ghost\"?",
       "options": [
-        "Pumpkin",
-        "Pufferfish",
-        "Fishing rod",
-        "Ink sac"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Pufferfish (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-16",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Who was Firestorm's rival during the original run of UK Robot Wars?",
-      "options": [
-        "Panic Attack",
-        "Hypno Disc",
-        "Razer",
-        "Chaos 2"
+        "Nolan North",
+        "Troy Baker",
+        "John DiMaggio",
+        "Mark Hamill"
       ],
       "correctIndex": 0,
-      "explanation": "Correct answer: Panic Attack (Topic: Entertainment: Television).",
+      "explanation": "Correct answer: Nolan North (Topic: Entertainment: Video Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
+      "fetchedDate": "2026-12-27"
     },
     {
-      "id": "web-otdb-2026-12-26-17",
+      "id": "web-otdb-2026-12-27-8",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "In the MMO RPG \"Realm of the Mad God\", what class is known for having the highest possible defense?",
+      "options": [
+        "The Archer",
+        "The Warrior",
+        "The Wizard",
+        "The Knight"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: The Knight (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-9",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "What is the shape of the toy invented by Hungarian professor Ernő Rubik?",
+      "options": [
+        "Cylinder",
+        "Pyramid",
+        "Sphere",
+        "Cube"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Cube (Topic: General Knowledge).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-10",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "How many teeth does the average adult mouth have (except for wisdom teeth)?",
+      "options": [
+        "28",
+        "20",
+        "36",
+        "32"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: 32 (Topic: Science & Nature).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-11",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "What nickname was given to Air Canada Flight 143 after it ran out of fuel and glided to safety in 1983?",
+      "options": [
+        "Gimli Chaser",
+        "Gimli Superb",
+        "Gimli Microlight",
+        "Gimli Glider"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Gimli Glider (Topic: Vehicles).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-12",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "What is not a playable race in \"Final Fantasy XIV: A Realm Reborn\"?",
+      "options": [
+        "Hume",
+        "Roegadyn",
+        "Lalafell",
+        "Miqo'te"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Hume (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-13",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Who was the only god from Greece who did not get a name change in Rome?",
+      "options": [
+        "Zeus",
+        "Athena",
+        "Demeter",
+        "Apollo"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Apollo (Topic: Mythology).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-14",
+      "category": "science",
+      "difficulty": "easy",
+      "question": "How many chromosomes are in your body cells?",
+      "options": [
+        "23",
+        "21",
+        "22",
+        "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: 23 (Topic: Science & Nature).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-15",
       "category": "sports",
       "difficulty": "easy",
-      "question": "Who won the 2016 Formula 1 World Driver's Championship?",
+      "question": "How many players are there in an association football/soccer team?",
       "options": [
-        "Kimi Raikkonen",
-        "Max Verstappen",
-        "Lewis Hamilton",
-        "Nico Rosberg"
+        "10",
+        "9",
+        "8",
+        "11"
       ],
       "correctIndex": 3,
-      "explanation": "Correct answer: Nico Rosberg (Topic: Sports).",
+      "explanation": "Correct answer: 11 (Topic: Sports).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
+      "fetchedDate": "2026-12-27"
     },
     {
-      "id": "web-otdb-2026-12-26-18",
-      "category": "history",
-      "difficulty": "easy",
-      "question": "Who rode on horseback to warn the Minutemen that the British were coming during the U.S. Revolutionary War?",
-      "options": [
-        "Nathan Hale",
-        "Paul Revere",
-        "Thomas Paine",
-        "Henry Longfellow"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Paul Revere (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-19",
+      "id": "web-otdb-2026-12-27-16",
       "category": "culture",
-      "difficulty": "easy",
-      "question": "What is the Alien Race in the game \"Lego Racers 2\" known as?",
+      "difficulty": "medium",
+      "question": "In what year was Taylor Swift born?",
       "options": [
-        "Turagas",
-        "Slizers",
-        "Roboriders",
-        "Ramas"
+        "1990",
+        "1988",
+        "1987",
+        "1989"
       ],
       "correctIndex": 3,
-      "explanation": "Correct answer: Ramas (Topic: Entertainment: Video Games).",
+      "explanation": "Correct answer: 1989 (Topic: Entertainment: Music).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
+      "fetchedDate": "2026-12-27"
     },
     {
-      "id": "web-otdb-2026-12-26-20",
-      "category": "geography",
-      "difficulty": "hard",
-      "question": "Where is Fort Marlborough located?",
+      "id": "web-otdb-2026-12-27-17",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Iconic cartoon character Mickey Mouse made his onscreen debut in what year?",
       "options": [
-        "London",
-        "Singapore",
-        "Bengkulu",
-        "Dover"
+        "1929",
+        "1932",
+        "1928",
+        "1922"
       ],
       "correctIndex": 2,
-      "explanation": "Correct answer: Bengkulu (Topic: Geography).",
+      "explanation": "Correct answer: 1928 (Topic: Entertainment: Music).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
+      "fetchedDate": "2026-12-27"
     },
     {
-      "id": "web-otdb-2026-12-26-21",
+      "id": "web-otdb-2026-12-27-18",
+      "category": "sports",
+      "difficulty": "medium",
+      "question": "Which of these jersey numbers has Shaquille O'Neal never worn?",
+      "options": [
+        "36",
+        "33",
+        "35",
+        "32"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: 35 (Topic: Sports).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-19",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "Which of these characters in \"Undertale\" can the player NOT go on a date with?",
+      "options": [
+        "Alphys",
+        "Toriel",
+        "Papyrus",
+        "Undyne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Toriel (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-20",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "In Halo 2, how many rounds does the M6C hold in a single magazine?",
+      "options": [
+        "6",
+        "36",
+        "18",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: 12 (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-21",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "What is the English title of the vaporwave track \"リサフランク420 / 現代のコンピュー\" by Macintosh Plus (Vektroid)?",
+      "options": [
+        "It's All In Your Head 420 / Understand",
+        "Smoke Weed 420 / Everyday",
+        "Make Your Move 420 / My Mind",
+        "Lisa Frank 420 / Modern Computing"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Lisa Frank 420 / Modern Computing (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-27"
+    },
+    {
+      "id": "web-otdb-2026-12-27-22",
       "category": "science",
       "difficulty": "hard",
-      "question": "Which of these is a colony of polyps and not a jellyfish?",
+      "question": "What is the scientific name of the knee cap?",
       "options": [
-        "Irukandji",
-        "Portuguese Man-of-War",
-        "Sea Nettle",
-        "Sea Wasp"
+        "Femur",
+        "Patella",
+        "Scapula",
+        "Foramen Magnum"
       ],
       "correctIndex": 1,
-      "explanation": "Correct answer: Portuguese Man-of-War (Topic: Animals).",
+      "explanation": "Correct answer: Patella (Topic: Science & Nature).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
+      "fetchedDate": "2026-12-27"
     },
     {
-      "id": "web-otdb-2026-12-26-22",
+      "id": "web-otdb-2026-12-27-23",
       "category": "history",
-      "difficulty": "medium",
-      "question": "What was the name of the planned invasion of Japan towards the end of World War II?",
-      "options": [
-        "Operation Aflame",
-        "Operation Boarding Party",
-        "Operation Downfall",
-        "Operation Ironclad"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Operation Downfall (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
-    },
-    {
-      "id": "web-otdb-2026-12-26-23",
-      "category": "culture",
       "difficulty": "hard",
-      "question": "What type of dog is 'Handsome Dan', the mascot of Yale University?",
+      "question": "After the 1516 Battle of Marj Dabiq, the Ottoman Empire took control of Jerusalem from which sultanate?",
       "options": [
-        "Boxer",
-        "Bulldog",
-        "Pug",
-        "Yorkshire Terrier"
+        "Mamluk",
+        "Seljuq",
+        "Ayyubid",
+        "Ummayyad"
       ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Bulldog (Topic: General Knowledge).",
+      "correctIndex": 0,
+      "explanation": "Correct answer: Mamluk (Topic: History).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-26"
+      "fetchedDate": "2026-12-27"
     }
   ]
 }
