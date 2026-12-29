@@ -1,540 +1,540 @@
 {
-  "date": "2026-12-28",
-  "updatedAt": "2026-12-28T16:14:40.772Z",
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T14:53:00.983Z",
   "sources": [
     "Wikipedia On This Day",
     "Open Trivia DB"
   ],
   "facts": [
     {
-      "id": "fact-2026-12-28-0",
-      "year": 2018,
-      "title": "Netflix",
-      "summary": "Netflix released Black Mirror: Bandersnatch, its first interactive content for adults.",
-      "url": "https://en.wikipedia.org/wiki/Netflix",
-      "date": "2026-12-28"
+      "id": "fact-2026-12-29-0",
+      "year": 2024,
+      "title": "Jeju Air Flight 2216",
+      "summary": "Jeju Air Flight 2216 crashed at Muan International Airport while attempting to perform a belly-landing after losing engine thrust to a flock of Baikal teal.",
+      "url": "https://en.wikipedia.org/wiki/Jeju_Air_Flight_2216",
+      "date": "2026-12-29"
     },
     {
-      "id": "fact-2026-12-28-1",
-      "year": 2014,
-      "title": "Indonesia AirAsia Flight 8501",
-      "summary": "Indonesia AirAsia Flight 8501 crashed into the Java Sea after the pilots mishandled a non-critical error in the cockpit, which resulted in all 162 people on board being killed in the crash.",
-      "url": "https://en.wikipedia.org/wiki/Indonesia_AirAsia_Flight_8501",
-      "date": "2026-12-28"
+      "id": "fact-2026-12-29-1",
+      "year": 1975,
+      "title": "1975 LaGuardia Airport bombing",
+      "summary": "Planted by unknown perpetrators, a bomb exploded (aftermath pictured) at LaGuardia Airport in New York City, killing 11 people and seriously injuring 74 others.",
+      "url": "https://en.wikipedia.org/wiki/1975_LaGuardia_Airport_bombing",
+      "date": "2026-12-29"
     },
     {
-      "id": "fact-2026-12-28-2",
-      "year": 2014,
-      "title": "MS Norman Atlantic",
-      "summary": "The passenger ferry Norman Atlantic  caught fire in the Adriatic Sea, killing an estimated 28 people.",
-      "url": "https://en.wikipedia.org/wiki/MS_Norman_Atlantic",
-      "date": "2026-12-28"
+      "id": "fact-2026-12-29-2",
+      "year": 1959,
+      "title": "Richard Feynman",
+      "summary": "American physicist Richard Feynman gave a speech entitled \"There's Plenty of Room at the Bottom\" at Caltech, anticipating the field of nanotechnology.",
+      "url": "https://en.wikipedia.org/wiki/Richard_Feynman",
+      "date": "2026-12-29"
     },
     {
-      "id": "fact-2026-12-28-3",
-      "year": 2011,
-      "title": "Kurdistan Workers' Party insurgency",
-      "summary": "Kurdish–Turkish conflict: Acting on information that Kurdish militants were crossing the border from Iraqi territory, two Turkish F-16 jets fired at a group of villagers, killing 34 people.",
-      "url": "https://en.wikipedia.org/wiki/Kurdistan_Workers'_Party_insurgency",
-      "date": "2026-12-28"
+      "id": "fact-2026-12-29-3",
+      "year": 1940,
+      "title": "World War II",
+      "summary": "Second World War: The Luftwaffe began a major night bombing raid on the British capital as part of the Blitz, beginning what was later called the Second Great Fire of London (pictured).",
+      "url": "https://en.wikipedia.org/wiki/World_War_II",
+      "date": "2026-12-29"
     },
     {
-      "id": "fact-2026-12-28-4",
-      "year": 2009,
-      "title": "2009 Karachi bombing",
-      "summary": "A suicide bomber attacked a Shia procession commemorating the day of Ashura in Karachi, Pakistan, causing 43 deaths.",
-      "url": "https://en.wikipedia.org/wiki/2009_Karachi_bombing",
-      "date": "2026-12-28"
+      "id": "fact-2026-12-29-4",
+      "year": 1928,
+      "title": "Northern Expedition",
+      "summary": "The Northern Expedition, a military campaign by the National Revolutionary Army of the Kuomintang, ended with the complete control of the Republic of China.",
+      "url": "https://en.wikipedia.org/wiki/Northern_Expedition",
+      "date": "2026-12-29"
     },
     {
-      "id": "fact-2026-12-28-5",
-      "year": 2009,
-      "title": "Dhondup Wangchen",
-      "summary": "Tibetan dissident filmmaker Dhondup Wangchen was imprisoned for subversion by Chinese authorities after a secret trial.",
-      "url": "https://en.wikipedia.org/wiki/Dhondup_Wangchen",
-      "date": "2026-12-28"
+      "id": "fact-2026-12-29-5",
+      "year": 1915,
+      "title": "World War I",
+      "summary": "First World War: The French parliament passed a law granting the land occupied by British war graves as \"the free gift of the French people\".",
+      "url": "https://en.wikipedia.org/wiki/World_War_I",
+      "date": "2026-12-29"
     }
   ],
   "questions": [
     {
-      "id": "web-wiki-2026-12-28-0",
+      "id": "web-wiki-2026-12-29-0",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 28 in which year did this historic event happen: \"Netflix released Black Mirror: Bandersnatch, its first interactive content for adults.\"?",
+      "question": "On December 29 in which year did this historic event happen: \"Jeju Air Flight 2216 crashed at Muan International Airport while attempting to perform a belly-landing after losing engine thrust to a flock of Baikal teal.\"?",
       "options": [
-        "1983",
-        "2009",
-        "2000",
-        "2018"
-      ],
-      "correctIndex": 3,
-      "explanation": "This happened on December 28, 2018.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Netflix",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-wiki-2026-12-28-1",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "On December 28 in which year did this historic event happen: \"Indonesia AirAsia Flight 8501 crashed into the Java Sea after the pilots mishandled a non-critical error in the cockpit, which resulted in all 162 people on board being killed in the crash.\"?",
-      "options": [
-        "2014",
-        "2005",
-        "1996",
-        "1979"
-      ],
-      "correctIndex": 0,
-      "explanation": "This happened on December 28, 2014.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Indonesia_AirAsia_Flight_8501",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-wiki-2026-12-28-2",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "On December 28 in which year did this historic event happen: \"The passenger ferry Norman Atlantic  caught fire in the Adriatic Sea, killing an estimated 28 people.\"?",
-      "options": [
-        "2014",
-        "1979",
-        "1996",
-        "2005"
-      ],
-      "correctIndex": 0,
-      "explanation": "This happened on December 28, 2014.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/MS_Norman_Atlantic",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-wiki-2026-12-28-3",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "On December 28 in which year did this historic event happen: \"Kurdish–Turkish conflict: Acting on information that Kurdish militants were crossing the border from Iraqi territory, two Turkish F-16 jets fired at a group of villagers, killing 34 people.\"?",
-      "options": [
-        "2002",
-        "1976",
-        "1993",
-        "2011"
-      ],
-      "correctIndex": 3,
-      "explanation": "This happened on December 28, 2011.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Kurdistan_Workers'_Party_insurgency",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-0",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which of the following characters is not in the board game Clue?",
-      "options": [
-        "Mister Indigo",
-        "Colonel Mustard",
-        "Miss Scarlet",
-        "Reverend Green"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Mister Indigo (Topic: Entertainment: Board Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-1",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "In the anime Seven Deadly Sins what is the name of one of the sins?",
-      "options": [
-        "Diane",
-        "Ayano",
-        "Sakura",
-        "Sheska"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Diane (Topic: Entertainment: Japanese Anime & Manga).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-2",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "What airline was the owner of the plane that crashed off the coast of Nova Scotia in 1998?",
-      "options": [
-        "TWA",
-        "British Airways",
-        "Swiss Air",
-        "Air France"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Swiss Air (Topic: General Knowledge).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-3",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Before \"Jurassic Park III\" was finalized and the Spinosaurus was chosen, which dinosaur was going to be the star?",
-      "options": [
-        "Suchomimus",
-        "Tyrannosaurus Rex",
-        "Baryonyx",
-        "Velociraptor"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Baryonyx (Topic: Entertainment: Film).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-4",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Which Variable Valve Timing technology is used by BMW?",
-      "options": [
-        "VVT-iw",
-        "MultiAir",
-        "VANOS",
-        "VVEL"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: VANOS (Topic: Vehicles).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-5",
-      "category": "geography",
-      "difficulty": "medium",
-      "question": "What is the capital of Slovakia?",
-      "options": [
-        "Sofia",
-        "Ljubljana",
-        "Bratislava",
-        "Sarajevo"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Bratislava (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-6",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Who co-founded the YouTube Let's Play channel \"Game Grumps\" alongside Newgrounds animator Egoraptor?",
-      "options": [
-        "Markiplier",
-        "JonTron",
-        "Tobuscus",
-        "Pewdiepie"
+        "2006",
+        "2024",
+        "2015",
+        "1989"
       ],
       "correctIndex": 1,
-      "explanation": "Correct answer: JonTron (Topic: Entertainment: Television).",
+      "explanation": "This happened on December 29, 2024.",
       "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jeju_Air_Flight_2216",
+      "fetchedDate": "2026-12-29"
     },
     {
-      "id": "web-otdb-2026-12-28-7",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Which of the following chemicals are found in eggplant seeds?",
+      "id": "web-wiki-2026-12-29-1",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 29 in which year did this historic event happen: \"Planted by unknown perpetrators, a bomb exploded (aftermath pictured) at LaGuardia Airport in New York City, killing 11 people and seriously injuring 74 others.\"?",
       "options": [
-        "Cyanide",
-        "Psilocybin",
-        "Nicotine",
-        "Mescaline"
+        "1957",
+        "1940",
+        "1966",
+        "1975"
       ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Nicotine (Topic: General Knowledge).",
+      "correctIndex": 3,
+      "explanation": "This happened on December 29, 1975.",
       "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1975_LaGuardia_Airport_bombing",
+      "fetchedDate": "2026-12-29"
     },
     {
-      "id": "web-otdb-2026-12-28-8",
+      "id": "web-wiki-2026-12-29-2",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 29 in which year did this historic event happen: \"American physicist Richard Feynman gave a speech entitled \"There's Plenty of Room at the Bottom\" at Caltech, anticipating the field of nanotechnology.\"?",
+      "options": [
+        "1950",
+        "1924",
+        "1941",
+        "1959"
+      ],
+      "correctIndex": 3,
+      "explanation": "This happened on December 29, 1959.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Feynman",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-wiki-2026-12-29-3",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On December 29 in which year did this historic event happen: \"Second World War: The Luftwaffe began a major night bombing raid on the British capital as part of the Blitz, beginning what was later called the Second Great Fire of London (pictured).\"?",
+      "options": [
+        "1922",
+        "1940",
+        "1905",
+        "1931"
+      ],
+      "correctIndex": 1,
+      "explanation": "This happened on December 29, 1940.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/World_War_II",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-0",
       "category": "culture",
       "difficulty": "hard",
-      "question": "Who was the Author of the manga Monster Hunter Orage?",
+      "question": "What was the name of the hip hop group Kanye West was a member of in the late 90s?",
       "options": [
-        "Hiro Mashima",
-        "Keiichi Hikami",
-        "Shin Yamamoto",
-        "Hirohiko Araki"
+        "The Go-Getters",
+        "The Kickstarters",
+        "The Jumpers",
+        "The Beat-Busters"
       ],
       "correctIndex": 0,
-      "explanation": "Correct answer: Hiro Mashima (Topic: Entertainment: Japanese Anime & Manga).",
+      "explanation": "Correct answer: The Go-Getters (Topic: Entertainment: Music).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
+      "fetchedDate": "2026-12-29"
     },
     {
-      "id": "web-otdb-2026-12-28-9",
+      "id": "web-otdb-2026-12-29-1",
       "category": "culture",
+      "difficulty": "easy",
+      "question": "Who painted \"Swans Reflecting Elephants\", \"Sleep\", and \"The Persistence of Memory\"?",
+      "options": [
+        "Jackson Pollock",
+        "Salvador Dali",
+        "Edgar Degas",
+        "Vincent van Gogh"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Salvador Dali (Topic: Art).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-2",
+      "category": "history",
       "difficulty": "medium",
-      "question": "What year was the first Apple iPod introduced?",
+      "question": "In what year did the First World War end?",
+      "options": [
+        "1912",
+        "1914",
+        "1916",
+        "1918"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: 1918 (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-3",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "Which of these Generation 1 Pokemon did NOT have an evolution in Generation 4?",
+      "options": [
+        "Rhydon",
+        "Magmar",
+        "Electabuzz",
+        "Jynx"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Jynx (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-4",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "In which year did the orignal Sims game release?",
       "options": [
         "2000",
         "2001",
         "1998",
         "1999"
       ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: 2001 (Topic: General Knowledge).",
+      "correctIndex": 0,
+      "explanation": "Correct answer: 2000 (Topic: Entertainment: Video Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
+      "fetchedDate": "2026-12-29"
     },
     {
-      "id": "web-otdb-2026-12-28-10",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "In the Netflix show, Stranger Things, what song would Will sing to himself as he was missing?",
-      "options": [
-        "Love Will Tear Us Apart",
-        "Africa",
-        "Should I Stay or Should I Go?",
-        "This Charming Man"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Should I Stay or Should I Go? (Topic: Entertainment: Television).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-11",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Who is the leader of Team Valor in Pokémon Go?",
-      "options": [
-        "Spark",
-        "Blanche",
-        "Willow",
-        "Candela"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Candela (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-12",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Who was the first official world chess champion?",
-      "options": [
-        "Emanuel Lasker",
-        "Wilhelm Steinitz",
-        "José Raúl Capablanca",
-        "Bobby Fischer"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Wilhelm Steinitz (Topic: Entertainment: Board Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-13",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "How long was the World Record Speed Run of Valve Software's \"Half-Life\" that was done in 2014.",
-      "options": [
-        "12 Minutes, 59 Seconds",
-        "20 Minutes, 41 Seconds",
-        "45 Minutes, 32 Seconds",
-        "5 Minutes, 50 Seconds"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: 20 Minutes, 41 Seconds (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-14",
-      "category": "geography",
-      "difficulty": "easy",
-      "question": "All of the following are classified as Finno-Ugric languages EXCEPT:",
-      "options": [
-        "Finnish",
-        "Hungarian",
-        "Estonian",
-        "Samoyedic"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Samoyedic (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-15",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "What is the last song on the first Panic! At the Disco album?",
-      "options": [
-        "I Write Sins Not Tragedies",
-        "Build God, Then We'll Talk",
-        "Lying Is The Most Fun A Girl Can Have Without Taking Her Clothes Off",
-        "Nails for Breakfast, Tacks for Snacks"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Build God, Then We'll Talk (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-16",
+      "id": "web-otdb-2026-12-29-5",
       "category": "science",
-      "difficulty": "hard",
-      "question": "Which of the following liquids is least viscous? Assume temperature is 25°C.",
+      "difficulty": "medium",
+      "question": "The humerus, paired radius, and ulna come together to form what joint?",
       "options": [
-        "Water",
-        "Mercury",
-        "Benzene",
-        "Acetone"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Acetone (Topic: Science & Nature).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-17",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "In Terraria, which debuff does the ankh charm not provide immunity to?",
-      "options": [
-        "Slow",
-        "Venom",
-        "Cursed",
-        "Bleeding"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Venom (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-18",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Which of the following is NOT one of the main characters in Grand Theft Auto V’s story mode?",
-      "options": [
-        "Tommy Vercetti",
-        "Michael de Santa",
-        "Franklin Clinton",
-        "Trevor Phillips"
+        "Elbow",
+        "Sholder",
+        "Knee",
+        "Ankle"
       ],
       "correctIndex": 0,
-      "explanation": "Correct answer: Tommy Vercetti (Topic: Entertainment: Video Games).",
+      "explanation": "Correct answer: Elbow (Topic: Science & Nature).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
+      "fetchedDate": "2026-12-29"
     },
     {
-      "id": "web-otdb-2026-12-28-19",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "During which American Civil War campaign did Union troops dig a tunnel beneath Confederate troops to detonate explosives underneath them?",
+      "id": "web-otdb-2026-12-29-6",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "What's the Team Fortress 2 Scout's city of origin?",
       "options": [
-        "Gettysburg Campagin",
-        "Antietam Campaign",
-        "Siege of Petersburg",
-        "Siege of Vicksburg"
+        "New York",
+        "Detroit",
+        "Sydney",
+        "Boston"
       ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Siege of Petersburg (Topic: History).",
+      "correctIndex": 3,
+      "explanation": "Correct answer: Boston (Topic: Entertainment: Video Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
+      "fetchedDate": "2026-12-29"
     },
     {
-      "id": "web-otdb-2026-12-28-20",
+      "id": "web-otdb-2026-12-29-7",
+      "category": "geography",
+      "difficulty": "medium",
+      "question": "What is the highest mountain in the world?",
+      "options": [
+        "Mt. Everest",
+        "Mount Godwin Austen",
+        "Annapurna",
+        "Kangchenjunga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Mt. Everest (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-8",
       "category": "culture",
       "difficulty": "medium",
-      "question": "Which one of these colors are not featured in Mondrian's Broadway Boogie-Woogie?",
+      "question": "Which of these is NOT the name of a playable map in PUBG: Battlegrounds?",
       "options": [
+        "Vikendi",
+        "Miramar",
+        "Sanhok",
+        "Orinocco"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Orinocco (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-9",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Along with Gabe Newell, who co-founded Valve?",
+      "options": [
+        "Stephen Bahl",
+        "Robin Walker",
+        "Marc Laidlaw",
+        "Mike Harrington"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Mike Harrington (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-10",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "Which of these elements on the Periodic Table is a Noble Gas?",
+      "options": [
+        "Potassium",
+        "Neon",
+        "Colbalt",
+        "Iodine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Neon (Topic: Science & Nature).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-11",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "In the game Destiny, who succeeded Peter Dinklage in voicing the protagonist's \"Ghost\"?",
+      "options": [
+        "Troy Baker",
+        "Nolan North",
+        "John DiMaggio",
+        "Mark Hamill"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Nolan North (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-12",
+      "category": "geography",
+      "difficulty": "hard",
+      "question": "What is Canada's largest island?",
+      "options": [
+        "Prince Edward Island",
+        "Vancouver Island",
+        "Newfoundland",
+        "Baffin Island"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Baffin Island (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-13",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "What animal is featured on the cover of English electronic music group The Prodigy's album, \"The Fat of the Land\"?",
+      "options": [
+        "Crab",
+        "Tiger",
+        "Elephant",
+        "Fox"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Crab (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-14",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "When was \"System Shock\" released?",
+      "options": [
+        "1995",
+        "1998",
+        "2000",
+        "1994"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: 1994 (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-15",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Ed Koch, the Mayor of New York in 1984, played himself in which Muppets movie?",
+      "options": [
+        "The Muppet Movie",
+        "The Muppet Christmas Carol",
+        "The Muppets Take Manhattan",
+        "The Great Muppet Caper"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: The Muppets Take Manhattan (Topic: Entertainment: Film).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-16",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "Which Swiss psychologist is synonymous with the concepts of introvert and extrovert personalities?",
+      "options": [
+        "Jean Piaget",
+        "Hermann Rorschach",
+        "Alice Miller",
+        "Carl Jung"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Carl Jung (Topic: Science & Nature).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-17",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "Which U.S. President was famously 'attacked' by a swimming rabbit?",
+      "options": [
+        "Jimmy Carter",
+        "Lydon B. Johnson",
+        "Ronald Reagan",
+        "Gerald Ford"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Jimmy Carter (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-18",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Kanye West's \"Gold Digger\" featured which Oscar-winning actor?",
+      "options": [
+        "Dwayne Johnson",
+        "Bruce Willis",
+        "Jamie Foxx",
+        "Alec Baldwin"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Jamie Foxx (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-19",
+      "category": "science",
+      "difficulty": "easy",
+      "question": "What is the name of a nine sided polygon?",
+      "options": [
+        "Heptagon",
+        "Octagon",
+        "Nonagon",
+        "Hexagon"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Nonagon (Topic: Science: Mathematics).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-20",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Which documentary film maker wrote and starred in the film \"My Scientology Movie\" which first debuted in 2015?",
+      "options": [
+        "Joe Berlinger",
+        "Errol Morris",
+        "Louis Theroux",
+        "Adam Curtis"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Louis Theroux (Topic: Entertainment: Film).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-21",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "What are human nails made of?",
+      "options": [
+        "Keratin",
+        "Chitin",
+        "Calcium",
+        "Bone"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: Keratin (Topic: Science & Nature).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-22",
+      "category": "history",
+      "difficulty": "hard",
+      "question": "\"Yes, America Can!\" was this United States politician's de facto campaign slogan in 2004.",
+      "options": [
+        "Barack Obama",
+        "Al Gore",
+        "George W. Bush",
+        "John Kerry"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: George W. Bush (Topic: Politics).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2026-12-29"
+    },
+    {
+      "id": "web-otdb-2026-12-29-23",
+      "category": "science",
+      "difficulty": "medium",
+      "question": "What is the colour of unoxidized blood?",
+      "options": [
+        "Purple",
         "Green",
         "Red",
-        "Blue",
-        "Yellow"
+        "Blue"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Green (Topic: Art).",
+      "correctIndex": 2,
+      "explanation": "Correct answer: Red (Topic: Science & Nature).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-21",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Lanky, Funky, and Chunky are all characters featured in which series owned by Nintendo?",
-      "options": [
-        "Kirby",
-        "Zelda",
-        "Mario",
-        "Donkey Kong"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Donkey Kong (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-22",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Nickelodeon is owned by what parent company?",
-      "options": [
-        "ABC",
-        "CBS",
-        "FOX",
-        "Viacom"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Viacom (Topic: Entertainment: Cartoon & Animations).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
-    },
-    {
-      "id": "web-otdb-2026-12-28-23",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "What was the capital of South Vietnam before the Vietnam War?",
-      "options": [
-        "Ho Chi Minh City",
-        "Hanoi",
-        "Hue",
-        "Saigon"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Saigon (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-28"
+      "fetchedDate": "2026-12-29"
     }
   ]
 }
