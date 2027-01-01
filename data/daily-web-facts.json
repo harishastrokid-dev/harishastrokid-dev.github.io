@@ -1,540 +1,540 @@
 {
-  "date": "2026-12-31",
-  "updatedAt": "2026-12-31T14:16:24.018Z",
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T14:50:21.572Z",
   "sources": [
     "Wikipedia On This Day",
     "Open Trivia DB"
   ],
   "facts": [
     {
-      "id": "fact-2026-12-31-0",
-      "year": 2006,
-      "title": "War in Somalia (2006–2009)",
-      "summary": "War in Somalia: Transitional Federal Government forces attacked the last stronghold of the Islamic Courts Union in the town of Jilib.",
-      "url": "https://en.wikipedia.org/wiki/War_in_Somalia_(2006%E2%80%932009)",
-      "date": "2026-12-31"
+      "id": "fact-2027-01-01-0",
+      "year": 2019,
+      "title": "NASA",
+      "summary": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
+      "url": "https://en.wikipedia.org/wiki/NASA",
+      "date": "2027-01-01"
     },
     {
-      "id": "fact-2026-12-31-1",
-      "year": 1999,
-      "title": "Vladimir Putin",
-      "summary": "Russian prime minister Vladimir Putin became acting president upon President Boris Yeltsin's unexpected resignation.",
-      "url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
-      "date": "2026-12-31"
+      "id": "fact-2027-01-01-1",
+      "year": 2017,
+      "title": "Istanbul nightclub shooting",
+      "summary": "An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others.",
+      "url": "https://en.wikipedia.org/wiki/Istanbul_nightclub_shooting",
+      "date": "2027-01-01"
     },
     {
-      "id": "fact-2026-12-31-2",
+      "id": "fact-2027-01-01-2",
+      "year": 2011,
+      "title": "2011 Alexandria bombing",
+      "summary": "A suicide bombing took place outside a Coptic Orthodox Church in Alexandria, Egypt, following a New Year service, killing 23 people.",
+      "url": "https://en.wikipedia.org/wiki/2011_Alexandria_bombing",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "fact-2027-01-01-3",
+      "year": 2010,
+      "title": "2010 Lakki Marwat suicide bombing",
+      "summary": "A suicide bomber killed 105 spectators at a volleyball game in the Lakki Marwat District of Pakistan.",
+      "url": "https://en.wikipedia.org/wiki/2010_Lakki_Marwat_suicide_bombing",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "fact-2027-01-01-4",
+      "year": 2005,
+      "title": "Jeanna Giese",
+      "summary": "Jeanna Giese, the first known rabies survivor who did not receive the vaccine, was discharged from Children's Wisconsin.",
+      "url": "https://en.wikipedia.org/wiki/Jeanna_Giese",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "fact-2027-01-01-5",
       "year": 1998,
-      "title": "European Exchange Rate Mechanism",
-      "summary": "The European Exchange Rate Mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.",
-      "url": "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism",
-      "date": "2026-12-31"
-    },
-    {
-      "id": "fact-2026-12-31-3",
-      "year": 1993,
-      "title": "Brandon Teena",
-      "summary": "Brandon Teena, an American trans man, was raped and murdered in Humboldt, Nebraska; his death led to increased lobbying for hate crime laws in the United States.",
-      "url": "https://en.wikipedia.org/wiki/Brandon_Teena",
-      "date": "2026-12-31"
-    },
-    {
-      "id": "fact-2026-12-31-4",
-      "year": 1986,
-      "title": "Dupont Plaza Hotel arson",
-      "summary": "Disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico, killing more than 90 people and injuring 140 others.",
-      "url": "https://en.wikipedia.org/wiki/Dupont_Plaza_Hotel_arson",
-      "date": "2026-12-31"
-    },
-    {
-      "id": "fact-2026-12-31-5",
-      "year": 1983,
-      "title": "Wells and Wellington affair",
-      "summary": "Two Australian biologists published an article titled \"A Synopsis of the Class Reptilia in Australia\", initiating the Wells and Wellington affair.",
-      "url": "https://en.wikipedia.org/wiki/Wells_and_Wellington_affair",
-      "date": "2026-12-31"
+      "title": "Juan Maldacena",
+      "summary": "Argentinian physicist Juan Maldacena published a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.",
+      "url": "https://en.wikipedia.org/wiki/Juan_Maldacena",
+      "date": "2027-01-01"
     }
   ],
   "questions": [
     {
-      "id": "web-wiki-2026-12-31-0",
+      "id": "web-wiki-2027-01-01-0",
       "category": "history",
       "difficulty": "medium",
-      "question": "On December 31 in which year did this historic event happen: \"War in Somalia: Transitional Federal Government forces attacked the last stronghold of the Islamic Courts Union in the town of Jilib.\"?",
+      "question": "On January 1 in which year did this historic event happen: \"The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.\"?",
       "options": [
-        "2006",
-        "1988",
-        "1997",
-        "1971"
-      ],
-      "correctIndex": 0,
-      "explanation": "This happened on December 31, 2006.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/War_in_Somalia_(2006%E2%80%932009)",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-wiki-2026-12-31-1",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "On December 31 in which year did this historic event happen: \"Russian prime minister Vladimir Putin became acting president upon President Boris Yeltsin's unexpected resignation.\"?",
-      "options": [
-        "1999",
-        "1990",
-        "1964",
-        "1981"
-      ],
-      "correctIndex": 0,
-      "explanation": "This happened on December 31, 1999.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Vladimir_Putin",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-wiki-2026-12-31-2",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "On December 31 in which year did this historic event happen: \"The European Exchange Rate Mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.\"?",
-      "options": [
-        "1998",
-        "1989",
-        "1963",
-        "1980"
-      ],
-      "correctIndex": 0,
-      "explanation": "This happened on December 31, 1998.",
-      "isWebFact": true,
-      "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-wiki-2026-12-31-3",
-      "category": "history",
-      "difficulty": "medium",
-      "question": "On December 31 in which year did this historic event happen: \"Brandon Teena, an American trans man, was raped and murdered in Humboldt, Nebraska; his death led to increased lobbying for hate crime laws in the United States.\"?",
-      "options": [
-        "1975",
         "1984",
-        "1958",
-        "1993"
+        "2001",
+        "2010",
+        "2019"
       ],
       "correctIndex": 3,
-      "explanation": "This happened on December 31, 1993.",
+      "explanation": "This happened on January 1, 2019.",
       "isWebFact": true,
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Brandon_Teena",
-      "fetchedDate": "2026-12-31"
+      "sourceUrl": "https://en.wikipedia.org/wiki/NASA",
+      "fetchedDate": "2027-01-01"
     },
     {
-      "id": "web-otdb-2026-12-31-0",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "In DC comics, what is Owlman's real name?",
-      "options": [
-        "Bruce Wayne",
-        "Thomas Wayne Jr.",
-        "Joseph Chill",
-        "Thomas Wayne"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Thomas Wayne Jr. (Topic: Entertainment: Comics).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-1",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "In World of Warcraft lore, which of the following is known as the God of Spiders in the troll's loa beliefs?",
-      "options": [
-        "Bwonsamdi",
-        "Shirvallah",
-        "Elortha no Shadra",
-        "Hakkar"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Elortha no Shadra (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-2",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "What is generally considered to be William Shakespeare's birth date?",
-      "options": [
-        "September 29th, 1699",
-        "December 1st, 1750",
-        "July 4th, 1409",
-        "April 23rd, 1564"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: April 23rd, 1564 (Topic: Celebrities).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-3",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "Which song is not by TheFatRat?",
-      "options": [
-        "Infinite Power!",
-        "Windfall",
-        "Ascent",
-        "Monody"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Ascent (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-4",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Who in Greek mythology, who led the Argonauts in search of the Golden Fleece?",
-      "options": [
-        "Daedalus",
-        "Jason",
-        "Castor",
-        "Odysseus"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Jason (Topic: Mythology).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-5",
-      "category": "culture",
-      "difficulty": "medium",
-      "question": "With his distinctive red hair, which Italian composer, born in 1678, was known as the 'Red Priest'?",
-      "options": [
-        "Verdi",
-        "Monteverdi",
-        "Puccini",
-        "Vivaldi"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Vivaldi (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-6",
-      "category": "culture",
-      "difficulty": "hard",
-      "question": "Which one of these films did David Lynch direct, but not write?",
-      "options": [
-        "Lost Highway",
-        "Inland Empire",
-        "The Straight Story",
-        "Twin Peaks Fire Walk With Me"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: The Straight Story (Topic: Entertainment: Film).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-7",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "In \"Breaking Bad\", Walter White is a high school teacher diagnosed with which form of cancer?",
-      "options": [
-        "Prostate Cancer",
-        "Lung Cancer",
-        "Brain Cancer",
-        "Testicular Cancer"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Lung Cancer (Topic: Entertainment: Television).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-8",
-      "category": "geography",
-      "difficulty": "hard",
-      "question": "Which country was NOT formerly part of Yugoslavia?",
-      "options": [
-        "Serbia",
-        "Croatia",
-        "Albania",
-        "Macedonia"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Albania (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-9",
-      "category": "geography",
-      "difficulty": "hard",
-      "question": "Which country is completely landlocked by South Africa?",
-      "options": [
-        "Lesotho",
-        "Zimbabwe",
-        "Botswana",
-        "Swaziland"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Lesotho (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-10",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Which Kirby game first introduced Copy Abilities?",
-      "options": [
-        "Kirby's Adventure",
-        "Kirby Super Star",
-        "Kirby's Dream Land",
-        "Kirby's Dream Land 2"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Kirby's Adventure (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-11",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Who sculpted the statue of David?",
-      "options": [
-        "Gian Lorenzo Bernini",
-        "Michelangelo",
-        "Auguste Rodin",
-        "Donatello"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Michelangelo (Topic: Art).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-12",
+      "id": "web-wiki-2027-01-01-1",
       "category": "history",
-      "difficulty": "easy",
-      "question": "What is widely considered to be the oldest civilization known to mankind?",
-      "options": [
-        "Babylon",
-        "Phoenicia",
-        "Sumeria",
-        "Assyria"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Sumeria (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-13",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "Which genre of music is John Coltrane primarily associated with?",
-      "options": [
-        "Folk",
-        "Death Metal",
-        "Jazz",
-        "Rock and Roll"
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Jazz (Topic: Entertainment: Music).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-14",
-      "category": "geography",
-      "difficulty": "easy",
-      "question": "Which of these places is a location in Cornwall?",
-      "options": [
-        "Madrid",
-        "Barcelona",
-        "Lisbon",
-        "Alicante"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Barcelona (Topic: Geography).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-15",
-      "category": "tech",
-      "difficulty": "hard",
-      "question": "Which round does a WW2 M1 Garand fire?",
-      "options": [
-        ".308",
-        ".30-06",
-        "7.62",
-        "7.62x51mm"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: .30-06 (Topic: Science: Gadgets).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-16",
-      "category": "history",
-      "difficulty": "hard",
-      "question": "On which day did ARPANET suffer a 4 hour long network crash?",
-      "options": [
-        "November 21, 1969",
-        "October 27, 1980",
-        "October 29, 1969",
-        "December 9, 1991"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: October 27, 1980 (Topic: History).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-17",
-      "category": "culture",
       "difficulty": "medium",
-      "question": "Who is the main character of the game series \"Ace Attorney\" ?",
+      "question": "On January 1 in which year did this historic event happen: \"An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others.\"?",
       "options": [
-        "Dahlia Hawthorne",
-        "Ash Ketchum",
-        "Winston Payne",
-        "Phoenix Wright"
-      ],
-      "correctIndex": 3,
-      "explanation": "Correct answer: Phoenix Wright (Topic: Entertainment: Video Games).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-18",
-      "category": "sports",
-      "difficulty": "easy",
-      "question": "Which boxer was banned for taking a bite out of Evander Holyfield's ear in 1997?",
-      "options": [
-        "Lennox Lewis",
-        "Evander Holyfield",
-        "Mike Tyson",
-        "Roy Jones Jr."
-      ],
-      "correctIndex": 2,
-      "explanation": "Correct answer: Mike Tyson (Topic: Sports).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-19",
-      "category": "culture",
-      "difficulty": "easy",
-      "question": "British actor David Morrissey stars as which role in \"The Walking Dead\"?",
-      "options": [
-        "The Governor",
-        "Daryl Dixon",
-        "Negan",
-        "Rick Grimes"
-      ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: The Governor (Topic: Entertainment: Television).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-20",
-      "category": "sports",
-      "difficulty": "easy",
-      "question": "When was the FC Schalke 04 founded?",
-      "options": [
-        "1904",
-        "1909",
+        "1982",
+        "2017",
         "1999",
         "2008"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: 1904 (Topic: Sports).",
+      "correctIndex": 1,
+      "explanation": "This happened on January 1, 2017.",
       "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Istanbul_nightclub_shooting",
+      "fetchedDate": "2027-01-01"
     },
     {
-      "id": "web-otdb-2026-12-31-21",
+      "id": "web-wiki-2027-01-01-2",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On January 1 in which year did this historic event happen: \"A suicide bombing took place outside a Coptic Orthodox Church in Alexandria, Egypt, following a New Year service, killing 23 people.\"?",
+      "options": [
+        "1976",
+        "1993",
+        "2011",
+        "2002"
+      ],
+      "correctIndex": 2,
+      "explanation": "This happened on January 1, 2011.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2011_Alexandria_bombing",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-wiki-2027-01-01-3",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "On January 1 in which year did this historic event happen: \"A suicide bomber killed 105 spectators at a volleyball game in the Lakki Marwat District of Pakistan.\"?",
+      "options": [
+        "2010",
+        "2001",
+        "1992",
+        "1975"
+      ],
+      "correctIndex": 0,
+      "explanation": "This happened on January 1, 2010.",
+      "isWebFact": true,
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2010_Lakki_Marwat_suicide_bombing",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-0",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "What was the name of the national hero of the Philippines who inspired and lead the Philippine Revolution against colonial Spain?",
+      "options": [
+        "Benito Juárez",
+        "José de San Martín",
+        "Simón Bolívar",
+        "José Rizal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: José Rizal (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-1",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "What is the name of the first boss the player encounters in the 2017 game, \"Little Nightmares\"?",
+      "options": [
+        "The Warden",
+        "The Janitor",
+        "The Caretaker",
+        "The Overseer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: The Janitor (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-2",
+      "category": "history",
+      "difficulty": "hard",
+      "question": "The main objective of the German operation \"Case Blue\" during World War II was originally to capture what?",
+      "options": [
+        "Crimea",
+        "Caucasus",
+        "Stalingrad",
+        "Voronezh"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Caucasus (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-3",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "In the Yakuza series who is the Dragon of Dojima?",
+      "options": [
+        "Haruka Sawamura",
+        "Sohei Dojima",
+        "Kazuma Kiryu",
+        "Ryuji Goda"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Kazuma Kiryu (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-4",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Who is Batman?",
+      "options": [
+        "Barry Allen",
+        "Clark Kent",
+        "Tony Stark",
+        "Bruce Wayne"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Bruce Wayne (Topic: Entertainment: Comics).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-5",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "Which year was the first official Youtube Rewind released?",
+      "options": [
+        "2010",
+        "2011",
+        "2012",
+        "2013"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: 2010 (Topic: Entertainment: Film).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-6",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "The rights to the \"Rayman\" series are owned by which company?",
+      "options": [
+        "Sony",
+        "Ubisoft",
+        "EA",
+        "Nintendo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Ubisoft (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-7",
       "category": "culture",
       "difficulty": "hard",
-      "question": "Which of the following actors portrayed the Ninth Doctor in the British television show \"Doctor Who\"?",
+      "question": "What do you declare in Rīchi Mahjong when you've drawn your winning tile?",
       "options": [
-        "Tom Baker",
-        "Christopher Eccleston",
-        "Matt Smith",
-        "David Tennant"
+        "Kan",
+        "Tsumo",
+        "Ron",
+        "Rīchi"
       ],
       "correctIndex": 1,
-      "explanation": "Correct answer: Christopher Eccleston (Topic: Entertainment: Television).",
+      "explanation": "Correct answer: Tsumo (Topic: Entertainment: Board Games).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
+      "fetchedDate": "2027-01-01"
     },
     {
-      "id": "web-otdb-2026-12-31-22",
-      "category": "tech",
-      "difficulty": "medium",
-      "question": "The computer OEM manufacturer Clevo, known for its Sager notebook line, is based in which country?",
-      "options": [
-        "United States",
-        "Taiwan",
-        "China (People's Republic of)",
-        "Germany"
-      ],
-      "correctIndex": 1,
-      "explanation": "Correct answer: Taiwan (Topic: Science: Computers).",
-      "isWebFact": true,
-      "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
-    },
-    {
-      "id": "web-otdb-2026-12-31-23",
+      "id": "web-otdb-2027-01-01-8",
       "category": "culture",
       "difficulty": "medium",
-      "question": "Which of these is the only fighter in the game \"Super Smash Bros. Melee\" capable of dealing damage with their taunt animation?",
+      "question": "What studio animated Ouran High School Host Club?",
       "options": [
-        "Luigi",
-        "Jigglypuff",
-        "Pichu",
-        "Mr. Game & Watch"
+        "Kyoto Animation",
+        "Bones",
+        "xebec",
+        "Production I.G"
       ],
-      "correctIndex": 0,
-      "explanation": "Correct answer: Luigi (Topic: Entertainment: Video Games).",
+      "correctIndex": 1,
+      "explanation": "Correct answer: Bones (Topic: Entertainment: Japanese Anime & Manga).",
       "isWebFact": true,
       "source": "Open Trivia DB",
-      "fetchedDate": "2026-12-31"
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-9",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "When was the board game Twister, released to the public?",
+      "options": [
+        "January 1969",
+        "September 1965",
+        "April 1966",
+        "February 1966"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: April 1966 (Topic: Entertainment: Board Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-10",
+      "category": "tech",
+      "difficulty": "medium",
+      "question": ".at is the top-level domain for what country?",
+      "options": [
+        "Australia",
+        "Angola",
+        "Austria",
+        "Argentina"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Austria (Topic: Science: Computers).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-11",
+      "category": "history",
+      "difficulty": "medium",
+      "question": "Who was the first wife of King Henry VIII?",
+      "options": [
+        "Anne Boleyn",
+        "Jane Seymour",
+        "Catherine of Aragon",
+        "Anne of Cleves"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Catherine of Aragon (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-12",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "What is the name of Team Fortress 2's Heavy Weapons Guy's minigun?",
+      "options": [
+        "Betty",
+        "Diana",
+        "Sasha",
+        "Anna"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Sasha (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-13",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "The board game, Nightmare was released in what year?",
+      "options": [
+        "1991",
+        "1992",
+        "1989",
+        "1995"
+      ],
+      "correctIndex": 0,
+      "explanation": "Correct answer: 1991 (Topic: Entertainment: Board Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-14",
+      "category": "history",
+      "difficulty": "hard",
+      "question": "When was the \"Siege of Leningrad\" lifted during World War II?",
+      "options": [
+        "November 1943",
+        "September 1943",
+        "March 1944",
+        "January 1944"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: January 1944 (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-15",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "Who performed the hit single 'Call Me' for the 1980 film 'American Gigolo'?",
+      "options": [
+        "Madonna",
+        "Blondie",
+        "Janet Jackson",
+        "Tina Turner"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Blondie (Topic: Entertainment: Music).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-16",
+      "category": "culture",
+      "difficulty": "easy",
+      "question": "As of the year 2026, how many known moons does Jupiter have?",
+      "options": [
+        "43",
+        "104",
+        "11",
+        "97"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: 97 (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-17",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "Where is Apple Inc. headquartered?",
+      "options": [
+        "Redwood City, California",
+        "Santa Monica, CA",
+        "Redmond, Washington",
+        "Cupertino, California"
+      ],
+      "correctIndex": 3,
+      "explanation": "Correct answer: Cupertino, California (Topic: General Knowledge).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-18",
+      "category": "geography",
+      "difficulty": "easy",
+      "question": "How many countries does Mexico border?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: 3 (Topic: Geography).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-19",
+      "category": "history",
+      "difficulty": "hard",
+      "question": "Who was the first man to travel into outer space?",
+      "options": [
+        "Neil Armstrong",
+        "Virgil Ivan \"Gus\" Grissom",
+        "Yuri Gagarin",
+        "Buzz Aldrin"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Yuri Gagarin (Topic: History).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-20",
+      "category": "science",
+      "difficulty": "easy",
+      "question": "Which class of animals are newts members of?",
+      "options": [
+        "Reptiles",
+        "Fish",
+        "Amphibian",
+        "Mammals"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: Amphibian (Topic: Animals).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-21",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "The new One World Trade Center in Manhattan, New York City was designed by which architect?",
+      "options": [
+        "Michael Arad",
+        "Fumihiko Maki",
+        "David Childs",
+        "Bjarke Ingels"
+      ],
+      "correctIndex": 2,
+      "explanation": "Correct answer: David Childs (Topic: General Knowledge).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-22",
+      "category": "culture",
+      "difficulty": "hard",
+      "question": "What is the name of the virus that infected New York in Tom Clancy's The Division?",
+      "options": [
+        "Red Poison",
+        "Dollar Flu",
+        "Smallpox",
+        "Ebola"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Dollar Flu (Topic: Entertainment: Video Games).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
+    },
+    {
+      "id": "web-otdb-2027-01-01-23",
+      "category": "culture",
+      "difficulty": "medium",
+      "question": "In the DC Comics 2016 reboot, Rebirth, which speedster escaped from the Speed Force after he had been erased from existance?",
+      "options": [
+        "Johnny Quick",
+        "Wally West",
+        "Jay Garrick",
+        "Eobard Thawne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correct answer: Wally West (Topic: Entertainment: Comics).",
+      "isWebFact": true,
+      "source": "Open Trivia DB",
+      "fetchedDate": "2027-01-01"
     }
   ]
 }
